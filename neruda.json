@@ -1,0 +1,605 @@
+{
+    "tossups": [
+        {
+            "_id": "66cd4c3ec5459312fdcc5755",
+            "question": "<b>A poem by this author describes “damp flies of modest blood and marmalade” ushering in the title corporation in “The United Fruit Company.” The speaker of one work by this poet hopes that “this be the last pain she makes me suffer.” This poet celebrated the legacy of the title continent in “America, I Do Not Invoke Your Name in Vain,” a Canto from the same collection as his work (*)</b><i> The Heights of Macchu Picchu</i>. This author wrote “the night wind revolves in the sky and sings” as an example of “the saddest lines” he can write. For 10 points, name this Chilean author of<i> Twenty Love Poems and a Song of Despair</i>.",
+            "question_sanitized": "A poem by this author describes \"damp flies of modest blood and marmalade\" ushering in the title corporation in \"The United Fruit Company.\" The speaker of one work by this poet hopes that \"this be the last pain she makes me suffer.\" This poet celebrated the legacy of the title continent in \"America, I Do Not Invoke Your Name in Vain,\" a Canto from the same collection as his work (*) The Heights of Macchu Picchu. This author wrote \"the night wind revolves in the sky and sings\" as an example of \"the saddest lines\" he can write. For 10 points, name this Chilean author of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "updatedAt": "2025-02-03T23:00:13.997Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Misc Literature",
+            "number": 18,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66cd4c3ec5459312fdcc5743",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "66cd4c3dc5459312fdcc55fa",
+                "name": "2023 SHOW-ME More",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66423ff7515f1173a58a28e7",
+            "question": "<b>This poet promises to bring “rustic baskets of kisses” in a poem where the speaker declares “every day you play with the light of the universe.” This poet describes a dish in which “you may know heaven” in a poem from a collection which also claims that “what is good is doubly good.” This poet describes the “cemetery of kisses” in one poem, and also wrote (*) </b>odes to conger chowder and a pair of socks. In another poem, this poet states that “it is the hour of departure” and “in you, everything sank!” This poet of the collection <i>Canto General</i> began a poem with “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet, who wrote <i>Elemental Odes</i> and <i>Twenty Love Poems and a Song of Despair.</i>",
+            "question_sanitized": "This poet promises to bring \"rustic baskets of kisses\" in a poem where the speaker declares \"every day you play with the light of the universe.\" This poet describes a dish in which \"you may know heaven\" in a poem from a collection which also claims that \"what is good is doubly good.\" This poet describes the \"cemetery of kisses\" in one poem, and also wrote (*) odes to conger chowder and a pair of socks. In another poem, this poet states that \"it is the hour of departure\" and \"in you, everything sank!\" This poet of the collection Canto General began a poem with \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet, who wrote Elemental Odes and Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto] (The second line refers to “Ode to Conger Chowder.”)",
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto] (The second line refers to \"Ode to Conger Chowder.\")",
+            "updatedAt": "2024-05-13T16:29:43.259Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 5,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66423ff7515f1173a58a28e2",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "66423ff1515f1173a58a2733",
+                "name": "2023 Planetfall",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb748051389c667bd14e",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb738051389c667bd145",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>This poet wrote “In you the rivers sing and my soul flees in them” in “Ah Vastness of Pines.” Another poem by this author describes a “white bee” that is “drunk with honey.” This author described “white hills, white thighs” in his “Body of a Woman.” A collection by this author declares (*)</b> “Tonight I can write the saddest lines,” and he wrote several odes to everyday objects. For 10 points, name this Chilean author who wrote the collections Elemental Odes and Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "updatedAt": "2023-10-17T16:51:00.045Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 9,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "This poet wrote \"In you the rivers sing and my soul flees in them\" in \"Ah Vastness of Pines.\" Another poem by this author describes a \"white bee\" that is \"drunk with honey.\" This author described \"white hills, white thighs\" in his \"Body of a Woman.\" A collection by this author declares (*) \"Tonight I can write the saddest lines,\" and he wrote several odes to everyday objects. For 10 points, name this Chilean author who wrote the collections Elemental Odes and Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "64c4601ce6811c453d40de4a",
+            "question": "<b>In one poem by this author, the speaker proclaims that despite having “never believed in any promised heaven in the sky” he believes “in a heaven I'll never enter.” In another poem, this author of “A Dog Has Died” described a time when “there were thirst and hunger, and you were the fruit” and called one poem’s subject “deserted like the wharves at dawn.” A poem by this author repeats the refrain (*)</b> “in you everything sank!” and begins by declaring that “the memory of you emerges from the night around me.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "alternate_subcategory": "Poetry",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40de39",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.242Z",
+            "difficulty": 3,
+            "number": 17,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "In one poem by this author, the speaker proclaims that despite having \"never believed in any promised heaven in the sky\" he believes \"in a heaven I'll never enter.\" In another poem, this author of \"A Dog Has Died\" described a time when \"there were thirst and hunger, and you were the fruit\" and called one poem's subject \"deserted like the wharves at dawn.\" A poem by this author repeats the refrain (*) \"in you everything sank!\" and begins by declaring that \"the memory of you emerges from the night around me.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "64d81df703b5396be47592d9",
+            "question": "<b>This poet told the addressee “do not look for me” if the title event occurs in “If You Forget Me.” The last poem in a collection by this poet begins with the declaration “The memory of you emerges from the night around me.” That poem by this person repeats the line “In you everything sank” and ends by describing the (*)</b> “hour of departure.” This poet wrote a collection that opens with the declaration “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Neftali Ricardo <b><u>Reyes</u></b> y Basoalto]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "64d81df703b5396be47592cb",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "64d81df703b5396be47591f3",
+                "name": "2022 IQBT Regular Season Set #1",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-08-13T00:06:27.736Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 14,
+            "answer_sanitized": "Pablo Neruda [or Neftali Ricardo Reyes y Basoalto]",
+            "question_sanitized": "This poet told the addressee \"do not look for me\" if the title event occurs in \"If You Forget Me.\" The last poem in a collection by this poet begins with the declaration \"The memory of you emerges from the night around me.\" That poem by this person repeats the line \"In you everything sank\" and ends by describing the (*) \"hour of departure.\" This poet wrote a collection that opens with the declaration \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "6466620aecba4f3099064e41",
+            "question": "<b>One poem by this author describes love as both “a war of lightning” and “two bodies ruined by a single sweetness.” This author praises a “heavenly globe, platinum goblet” for its ability to “make us cry without hurting us” in his “Ode to the Onion.” In one poem, this author wrote “She loved me, sometimes I loved her too” and (*)</b> “Love is so short, forgetting is so long.” That poem is part of a collection whose final poem repeats the lines “it is the hour of departure” and “in you everything sank!”The penultimate poem in that collection begins “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064e2e",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.109Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "One poem by this author describes love as both \"a war of lightning\" and \"two bodies ruined by a single sweetness.\" This author praises a \"heavenly globe, platinum goblet\" for its ability to \"make us cry without hurting us\" in his \"Ode to the Onion.\" In one poem, this author wrote \"She loved me, sometimes I loved her too\" and (*) \"Love is so short, forgetting is so long.\" That poem is part of a collection whose final poem repeats the lines \"it is the hour of departure\" and \"in you everything sank!\"The penultimate poem in that collection begins \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "630144195c4c3a62fc38feea",
+            "question": "<b>A poem by this author describes “a fish infinitely fastened to my soul, / quick and slow in the subcelestial energy.” This author wrote “beauty is twice beauty / and what is good is doubly good” at the end of a poem addressed to a gift from Mara Mori. This author wrote of “white hills, white thighs” in “Body of a Woman.” This author of “Ode to My Socks” wrote “It is the (*)</b> hour of departure” in a poem that repeats the refrain, “in you, everything sank!” That poem is part of a collection whose twentieth poem begins, “Tonight I can write the saddest lines.” For 10 points, name this author of the Elemental Odes and Twenty Love Poems and a Song of Despair, a Chilean poet.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc38fee4",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "subcategory": "World Literature",
+            "number": 6,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "A poem by this author describes \"a fish infinitely fastened to my soul, / quick and slow in the subcelestial energy.\" This author wrote \"beauty is twice beauty / and what is good is doubly good\" at the end of a poem addressed to a gift from Mara Mori. This author wrote of \"white hills, white thighs\" in \"Body of a Woman.\" This author of \"Ode to My Socks\" wrote \"It is the (*) hour of departure\" in a poem that repeats the refrain, \"in you, everything sank!\" That poem is part of a collection whose twentieth poem begins, \"Tonight I can write the saddest lines.\" For 10 points, name this author of the Elemental Odes and Twenty Love Poems and a Song of Despair, a Chilean poet."
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd6132",
+            "question": "<b>In one poem, this author called the reader to “give me silence, water, hope” and “speak through my words and my blood.” This poet stated “but now the hour of revenge falls, and I love you” and described “white hills, white (*)</b> thighs” in “Body of a Woman.” In another poem, this poet defined the “hard cold hour / which the night fastens to all the timetables” as the “hour of departure,” and exclaimed “in you everything sank!” That poem ends a collection that also includes a poem beginning “Tonight I can write the saddest lines.” For 10 points, name this poet of The Heights of Machu Picchu and Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd6126",
+                "name": "Tiebreakers",
+                "number": 15
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 12,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "In one poem, this author called the reader to \"give me silence, water, hope\" and \"speak through my words and my blood.\" This poet stated \"but now the hour of revenge falls, and I love you\" and described \"white hills, white (*) thighs\" in \"Body of a Woman.\" In another poem, this poet defined the \"hard cold hour / which the night fastens to all the timetables\" as the \"hour of departure,\" and exclaimed \"in you everything sank!\" That poem ends a collection that also includes a poem beginning \"Tonight I can write the saddest lines.\" For 10 points, name this poet of The Heights of Machu Picchu and Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b529a6",
+            "question": "<b>This poet wrote, “The river mingles its stubborn lament with the sea” in a poem declaring that he is “deserted like the wharves at dawn.” Another poem by this author describes the subject as “a solitary man of war among these frail vegetables.” This poet wrote many odes to everyday objects like tuna and socks in his collection (*)</b> Elemental Odes and wrote, “It is the hour of departure,” in a poem that repeats, “In you, everything sank!” In one of this author’s poems, he declares, “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [accept Ricardo Eliecer Naftali Reyes <b><u>Basoalto</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52998",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.386Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 14,
+            "answer_sanitized": "Pablo Neruda [accept Ricardo Eliecer Naftali Reyes Basoalto]",
+            "question_sanitized": "This poet wrote, \"The river mingles its stubborn lament with the sea\" in a poem declaring that he is \"deserted like the wharves at dawn.\" Another poem by this author describes the subject as \"a solitary man of war among these frail vegetables.\" This poet wrote many odes to everyday objects like tuna and socks in his collection (*) Elemental Odes and wrote, \"It is the hour of departure,\" in a poem that repeats, \"In you, everything sank!\" In one of this author's poems, he declares, \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62e0023a69364e383bef695f",
+            "question": "<b>The speaker of one poem by this author states, “the rivers sing and my soul flees in them as you desire” after exclaiming, “Ah vastness of pines.” The speaker of another poem by this author tells the addressee, “To survive I forged you like a weapon” after describing her body as “white (*)</b> hills, white thighs.” One poem by this author opens, “The memory of you emerges from the night around me” before the speaker declares “in you everything sank!” That poem by this author ends a collection after following a poem that begins, “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef694f",
+                "name": "RAFT Packet 01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.217Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 16,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "The speaker of one poem by this author states, \"the rivers sing and my soul flees in them as you desire\" after exclaiming, \"Ah vastness of pines.\" The speaker of another poem by this author tells the addressee, \"To survive I forged you like a weapon\" after describing her body as \"white (*) hills, white thighs.\" One poem by this author opens, \"The memory of you emerges from the night around me\" before the speaker declares \"in you everything sank!\" That poem by this author ends a collection after following a poem that begins, \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b527f4",
+            "question": "<b>This poet compared his feet to “two fish,” “two long sharks,” “two immense blackbirds” and “two cannons” in one poem, in which he later declares “what is good is doubly good” when it comes to the title clothing item. That poem is “Ode to My (*)</b> Socks.” A poem by this writer begins by telling the addressee “the memory of you emerges from the night around me.” That poem, which concludes this poet’s most famous collection, ends by declaring “It is the hour of departure” after repeating the line “In you, everything sank!” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b527f2",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2024-04-01T19:38:37.233Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "subcategory": "World Literature",
+            "number": 2,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "This poet compared his feet to \"two fish,\" \"two long sharks,\" \"two immense blackbirds\" and \"two cannons\" in one poem, in which he later declares \"what is good is doubly good\" when it comes to the title clothing item. That poem is \"Ode to My (*) Socks.\" A poem by this writer begins by telling the addressee \"the memory of you emerges from the night around me.\" That poem, which concludes this poet's most famous collection, ends by declaring \"It is the hour of departure\" after repeating the line \"In you, everything sank!\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52287",
+            "question": "<b>This poet asks “What guides autumn’s singing leaf into your golden hand?” in a collection of his lost poems, Then Come Back. In another work, the title entity “look[s] like a world, lying in surrender.” This poet wrote “cold stars heave up, black birds migrate” and “deserted like the wharves at dawn” in another poem. That poem by this poet repeats the phrase (*)</b> “In you everything sank!” This author wrote poems about chowder, tomatoes, a tuna in the market, and artichokes in Elemental Odes. This poet wrote “Arise to birth with me, my brother” in “The Heights of Machu Picchu.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair and Canto General.",
+            "answer": "Pablo <b><u>Neruda</u></b> [accept Ricardo Eliécer Neftalí Reyes <b><u>Basoalto</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52276",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b521a8",
+                "name": "2019 ATHENA II",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.395Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 17,
+            "answer_sanitized": "Pablo Neruda [accept Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "This poet asks \"What guides autumn's singing leaf into your golden hand?\" in a collection of his lost poems, Then Come Back. In another work, the title entity \"look[s] like a world, lying in surrender.\" This poet wrote \"cold stars heave up, black birds migrate\" and \"deserted like the wharves at dawn\" in another poem. That poem by this poet repeats the phrase (*) \"In you everything sank!\" This author wrote poems about chowder, tomatoes, a tuna in the market, and artichokes in Elemental Odes. This poet wrote \"Arise to birth with me, my brother\" in \"The Heights of Machu Picchu.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair and Canto General."
+        },
+        {
+            "_id": "62f743b20e8b632d5cf140be",
+            "question": "<b>This poet states, “Still it would be marvelous / to terrify a law clerk with a cut lily, / or kill a nun with a blow on the ear” in a poem titled “Walking Around.” In another poem by this poet, he addresses the title entity as “the only / true / machine / of the sea: unflawed, / undefiled.” That poem is part of this poet’s (*)</b> Elemental Odes. Another poem by this author states that “it is the hour of departure.” That poem appears in a collection containing the lines, “In you everything sank” and “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Canto General and Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f743b20e8b632d5cf140bc",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62f743b20e8b632d5cf13fe4",
+                "name": "2018 MBAT",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.425Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 2,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "This poet states, \"Still it would be marvelous / to terrify a law clerk with a cut lily, / or kill a nun with a blow on the ear\" in a poem titled \"Walking Around.\" In another poem by this poet, he addresses the title entity as \"the only / true / machine / of the sea: unflawed, / undefiled.\" That poem is part of this poet's (*) Elemental Odes. Another poem by this author states that \"it is the hour of departure.\" That poem appears in a collection containing the lines, \"In you everything sank\" and \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Canto General and Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "639f7290036417219c961e6e",
+            "question": "<b>In one of his best-known works, this poet repeated the line “it is the hour of departure” and remarked “The memory of you emerges from the night around me.” In another poem, this man wrote “she loved me, (*)</b> sometimes I loved her too.” He concludes by saying “my soul is not satisfied that it has lost her,” wrapping up his famous opening: “tonight I can write the saddest lines.” For 10 points, name Chilean poet who wrote Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "639f7290036417219c961e61",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "639f7290036417219c961c3e",
+                "name": "2017 RMBCT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.504Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 13,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "In one of his best-known works, this poet repeated the line \"it is the hour of departure\" and remarked \"The memory of you emerges from the night around me.\" In another poem, this man wrote \"she loved me, (*) sometimes I loved her too.\" He concludes by saying \"my soul is not satisfied that it has lost her,\" wrapping up his famous opening: \"tonight I can write the saddest lines.\" For 10 points, name Chilean poet who wrote Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31b79",
+            "question": "A sonnet by this author compares his love to a “salt rose” and a “topaz”. This author mentions a “crystal moon” and a “red branch” in a poem where the speaker threatens not to love his lover if she stops loving him. In the Felstiner translation, the beginning of a poem by this author says “From the air to the air, like an empty net”. In that same poem, this author asks his brother “rise to be born with me”. This poet of “If You Forget Me” and “The Heights of Macchu Picchu” said “tonight I write the saddest lines” in another poem. For 10 points, identify this Chilean poet of The Canto General and Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> (or Ricardo Eliécer Neftalí Reyes <b><u>Basoalto</u></b>)",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31b64",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.494Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 21,
+            "answer_sanitized": "Pablo Neruda (or Ricardo Eliecer Neftali Reyes Basoalto)",
+            "question_sanitized": "A sonnet by this author compares his love to a \"salt rose\" and a \"topaz\". This author mentions a \"crystal moon\" and a \"red branch\" in a poem where the speaker threatens not to love his lover if she stops loving him. In the Felstiner translation, the beginning of a poem by this author says \"From the air to the air, like an empty net\". In that same poem, this author asks his brother \"rise to be born with me\". This poet of \"If You Forget Me\" and \"The Heights of Macchu Picchu\" said \"tonight I write the saddest lines\" in another poem. For 10 points, identify this Chilean poet of The Canto General and Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b53375",
+            "question": "<b>The title objects of a poem by this author are “knitted with threads of twilight and goatskin.” This poet always wrote in green ink, as he considered it the color of hope. This man wrote “I want to do with you what spring does with the cherry trees” in a poem that is part of a collection whose final poem includes the line “In (*)</b> you everything sank!” This poet addressed everyday objects like socks, clam chowder, and “a large tuna in the market” in his <i>Elemental Odes</i>. This poet described a “tall city of stepped stone” in “The Heights of Macchu Picchu.” For 10 points, name this poet who wrote <i>Canto General</i> and <i>Twenty Love Poems and a Song of Despair</i>.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b53366",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:09.742Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 15,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "The title objects of a poem by this author are \"knitted with threads of twilight and goatskin.\" This poet always wrote in green ink, as he considered it the color of hope. This man wrote \"I want to do with you what spring does with the cherry trees\" in a poem that is part of a collection whose final poem includes the line \"In (*) you everything sank!\" This poet addressed everyday objects like socks, clam chowder, and \"a large tuna in the market\" in his Elemental Odes. This poet described a \"tall city of stepped stone\" in \"The Heights of Macchu Picchu.\" For 10 points, name this poet who wrote Canto General and Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a5988",
+            "question": "<b>A poem by this man describes how the title object’s “petals throb against the world / your submarine crops tremble.” Another poem by this man talks about a person who looks “like a world, lying in surrender” and describes “white hills, white thighs”. This author of “Body of a Woman” described objects that are “soft as rabbits” and “made of wool in winter” in his “Ode to My Socks”. A poem by this author has a narrator who climbs the (*)</b> “ladder of the earth” in order to reach the title location. For ten points, name this author who included “The Heights of Macchu Picchu” in his Canto General and lamented that “Tonight I can write the saddest lines” in his Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliecer Neftali Reyes <b><u>Basoalto</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a5983",
+                "name": "5",
+                "number": 5
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a5847",
+                "name": "2017 LIST",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.374Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 5,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "A poem by this man describes how the title object's \"petals throb against the world / your submarine crops tremble.\" Another poem by this man talks about a person who looks \"like a world, lying in surrender\" and describes \"white hills, white thighs\". This author of \"Body of a Woman\" described objects that are \"soft as rabbits\" and \"made of wool in winter\" in his \"Ode to My Socks\". A poem by this author has a narrator who climbs the (*) \"ladder of the earth\" in order to reach the title location. For ten points, name this author who included \"The Heights of Macchu Picchu\" in his Canto General and lamented that \"Tonight I can write the saddest lines\" in his Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a533d",
+            "question": "<b>One poem by this author describes how a slab of wood can be made into “a road, a bell, a machine, a kiss [or] a book,” and commands the reader to “Clutch it. / Tie it.” The title object of another one of this author’s poems is “a solitary man of war / among these frail (*) </b>vegetables”. <b>This poet described an object</b> given to the speaker by Maru Mori as knitted with “threads of twilight and goatskin”. Poems often addressed to ordinary things like “A Large Tuna in the Market” and “My Socks” were collected in, for 10 points, what Chilean poet’s <i>Elemental Odes</i>?",
+            "answer": "Pablo <b><u>Neruda</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a532f",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a532e",
+                "name": "2017 GSAC",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-01T23:57:59.797Z",
+            "difficulty": 3,
+            "number": 14,
+            "answer_sanitized": "Pablo Neruda",
+            "question_sanitized": "One poem by this author describes how a slab of wood can be made into \"a road, a bell, a machine, a kiss [or] a book,\" and commands the reader to \"Clutch it. / Tie it.\" The title object of another one of this author's poems is \"a solitary man of war / among these frail (*) vegetables\". This poet described an object given to the speaker by Maru Mori as knitted with \"threads of twilight and goatskin\". Poems often addressed to ordinary things like \"A Large Tuna in the Market\" and \"My Socks\" were collected in, for 10 points, what Chilean poet's Elemental Odes?",
+            "alternate_subcategory": "Poetry"
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6bbf2",
+            "question": "<b>This writer originally handwrote his collection of 100 love sonnets in his signature green ink. The speaker of a poem by this author “went on through streets and thin air, arriving and departing” and asks the reader to “arise to birth with me, my brother.” This poet of “The Heights of </b>(*) Machu Picchu” declared that “the memory of you emerges from the night around me” in a poem that appears in a collection with “Twenty Love Poems.” For 10 points, name the Chilean poet who penned <i>Canto General</i> and the aforementioned “Song of Despair.”",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Neftali Ricardo <b><u>Reyes</u></b> Basoalto]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6bbf1",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6baca",
+                "name": "2016 WHAQ",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:36.017Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 1,
+            "answer_sanitized": "Pablo Neruda [or Neftali Ricardo Reyes Basoalto]",
+            "question_sanitized": "This writer originally handwrote his collection of 100 love sonnets in his signature green ink. The speaker of a poem by this author \"went on through streets and thin air, arriving and departing\" and asks the reader to \"arise to birth with me, my brother.\" This poet of \"The Heights of (*) Machu Picchu\" declared that \"the memory of you emerges from the night around me\" in a poem that appears in a collection with \"Twenty Love Poems.\" For 10 points, name the Chilean poet who penned Canto General and the aforementioned \"Song of Despair.\""
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6b8ca",
+            "question": "This man first gained fame at age 13 for an essay published in a local newspaper and entitled “Enthusiasm and Perseverance.” Later works by this author include “The Attempt of the Infinite Man” and “The Inhabitant and His Hope.” He wrote about an object “girded for battle” which “scale by scale / we undress” in his Elemental Odes. In his most famous collection, this man proclaims, “I want / To do with you what spring does with the cherry trees,” and, “Tonight I can write the saddest lines / I loved her, and sometimes she loved me too.” For 10 points, name this recipient of the International Peace Prize and poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [accept either part of Neftalí Ricardo <b><u>ReyesBasoalto</u></b>] <CL>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6b8c6",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6b89a",
+                "name": "2016 Prison Bowl",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.365Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 4,
+            "answer_sanitized": "Pablo Neruda [accept either part of Neftali Ricardo ReyesBasoalto] <CL>",
+            "question_sanitized": "This man first gained fame at age 13 for an essay published in a local newspaper and entitled \"Enthusiasm and Perseverance.\" Later works by this author include \"The Attempt of the Infinite Man\" and \"The Inhabitant and His Hope.\" He wrote about an object \"girded for battle\" which \"scale by scale / we undress\" in his Elemental Odes. In his most famous collection, this man proclaims, \"I want / To do with you what spring does with the cherry trees,\" and, \"Tonight I can write the saddest lines / I loved her, and sometimes she loved me too.\" For 10 points, name this recipient of the International Peace Prize and poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d8b2",
+            "question": "One of this author's poems begins \"It so happens I am sick of being a man.\" This author of \"Walking Around\" addressed poems \"to a naked beauty\" and \"to a large tuna in the market\" in one collection. One of this author's poems ends with the line “It is the hour of departure. Oh, abandoned one!” and contains the line “in you everything sank!” This author of Elemental Odes addressed a \"mason high on your treacherous scaffolding\" and a \"potter wasted among his clays\" in \"The Heights of Machu Picchu,\" which appears in his Canto General. For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Ricardo Eliécer Neftalí <b><u>Reyes</u></b> Basoalto]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d89f",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d71b",
+                "name": "2015 VTACO",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.477Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "Pablo Neruda [or Ricardo Eliecer Neftali Reyes Basoalto]",
+            "question_sanitized": "One of this author's poems begins \"It so happens I am sick of being a man.\" This author of \"Walking Around\" addressed poems \"to a naked beauty\" and \"to a large tuna in the market\" in one collection. One of this author's poems ends with the line \"It is the hour of departure. Oh, abandoned one!\" and contains the line \"in you everything sank!\" This author of Elemental Odes addressed a \"mason high on your treacherous scaffolding\" and a \"potter wasted among his clays\" in \"The Heights of Machu Picchu,\" which appears in his Canto General. For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62eec31bb669367617b8c935",
+            "question": "<b>This poet writes “your presence is foreign, as strange to me as a thing” in a poem that ends with its narrator asking, “who are you, who are you?” This man wrote of “love’s lashed and insatiable essences, sodden with fragrance” in a poem addressed to a lemon. This diplomat and politician wrote (*) </b>“United Fruit Company” and <i>A Hundred Sonnets of Love</i>. One of this man’s works contains sections titled “A Lamp on Earth” and “The Flower of Punitaqui”; that work is the <i>Canto General</i>. Another of this man’s works contains the line “In you, everything sank!” For 10 points, name this Chilean poet of <i>Twenty Love Poems and a Song of Despair</i>.",
+            "answer": "Pablo <b><u>Neruda</u></b> [accept Neftalí Ricardo <b><u>Reyes</u> <u>Basoalto</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62eec31bb669367617b8c925",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62eec31bb669367617b8c7d4",
+                "name": "2015 GSAC",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2025-08-01T15:42:58.794Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 16,
+            "answer_sanitized": "Pablo Neruda [accept Neftali Ricardo Reyes Basoalto]",
+            "question_sanitized": "This poet writes \"your presence is foreign, as strange to me as a thing\" in a poem that ends with its narrator asking, \"who are you, who are you?\" This man wrote of \"love's lashed and insatiable essences, sodden with fragrance\" in a poem addressed to a lemon. This diplomat and politician wrote (*) \"United Fruit Company\" and A Hundred Sonnets of Love. One of this man's works contains sections titled \"A Lamp on Earth\" and \"The Flower of Punitaqui\"; that work is the Canto General. Another of this man's works contains the line \"In you, everything sank!\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62f745d63ec41269ea99124e",
+            "question": "<b>This poet described a speaker’s love as more “obscure” than “an arrow of carnations, propagating fire” in one of his one hundred love sonnets. This poet wrote that “the night is starry/ and the stars are blue and shiver in the distance” in the poem “Tonight I can write.” Another of this man’s poems repeatedly intones “In you everything sank!” This poet included the sections “The Sand Betrayed” and “The (*)</b> Heights of Macchu Picchu” in his collection Canto General. For 10 points, name this poet of the collection Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [accept Neftalí Ricardo <b><u>Reyes</u></b> Basoalto]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f745d63ec41269ea991241",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f745d63ec41269ea99119c",
+                "name": "2015 BASK",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.434Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 13,
+            "answer_sanitized": "Pablo Neruda [accept Neftali Ricardo Reyes Basoalto]",
+            "question_sanitized": "This poet described a speaker's love as more \"obscure\" than \"an arrow of carnations, propagating fire\" in one of his one hundred love sonnets. This poet wrote that \"the night is starry/ and the stars are blue and shiver in the distance\" in the poem \"Tonight I can write.\" Another of this man's poems repeatedly intones \"In you everything sank!\" This poet included the sections \"The Sand Betrayed\" and \"The (*) Heights of Macchu Picchu\" in his collection Canto General. For 10 points, name this poet of the collection Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a1be",
+            "question": "The title object of one of this author’s poems is “dressed up like a warrior” and stripped “scale by scale” before being eaten. The speaker of another of this author’s poems “[looks] at the crystal moon” and “[touches] the impalpable ash” in a poem that mourns his exile, “If You Forget Me.” This poet of the collection Elemental Odes concluded one work with “speak through my words and my blood.” That poem is “The Heights of Macchu Picchu” and appears in his collection Canto General. In another collection this poet laments, “Tonight I can write the saddest lines.” For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <b><u>Neruda</u></b> [or Neftalí Ricardo <b><u>Reyes Basoalto</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a1b8",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a139",
+                "name": "2014 BELLOCO",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.442Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "answer_sanitized": "Pablo Neruda [or Neftali Ricardo Reyes Basoalto]",
+            "question_sanitized": "The title object of one of this author's poems is \"dressed up like a warrior\" and stripped \"scale by scale\" before being eaten. The speaker of another of this author's poems \"[looks] at the crystal moon\" and \"[touches] the impalpable ash\" in a poem that mourns his exile, \"If You Forget Me.\" This poet of the collection Elemental Odes concluded one work with \"speak through my words and my blood.\" That poem is \"The Heights of Macchu Picchu\" and appears in his collection Canto General. In another collection this poet laments, \"Tonight I can write the saddest lines.\" For 10 points, name this Chilean poet of Twenty Love Poems and a Song of Despair."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a96b",
+            "question": "<b>In one work, this poet calls the addressee a \"subtle visitor\" and says \"Every day you play with the light of the universe.\" Gabriela Mistral mentored this poet who used the phrase \"white hills, white thighs\" to describe the \"body of a woman\" in opening a poetry collection. One of this author's poems in which he declares \"In everything you sank!\" and \"It is the hour of departure\" follows a poem opening (*)</b> \"Tonight I can write the saddest lines.\" He included the section \"The Heights of Macchu Picchu\" in his longer work Canto General. For 10 points, name this Chilean poet who wrote Twenty Love Poems and a Song of Despair.",
+            "answer": "Pablo <u>Neruda</u> (or Neftalí- Ricardo <u>Reyes</u> Basoalto)",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a964",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 7,
+            "answer_sanitized": "Pablo Neruda (or Neftali- Ricardo Reyes Basoalto)",
+            "question_sanitized": "In one work, this poet calls the addressee a \"subtle visitor\" and says \"Every day you play with the light of the universe.\" Gabriela Mistral mentored this poet who used the phrase \"white hills, white thighs\" to describe the \"body of a woman\" in opening a poetry collection. One of this author's poems in which he declares \"In everything you sank!\" and \"It is the hour of departure\" follows a poem opening (*) \"Tonight I can write the saddest lines.\" He included the section \"The Heights of Macchu Picchu\" in his longer work Canto General. For 10 points, name this Chilean poet who wrote Twenty Love Poems and a Song of Despair."
+        }
+    ],
+    "bonuses": []
+}

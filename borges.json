@@ -1,0 +1,605 @@
+{
+    "tossups": [
+        {
+            "_id": "69db1d8e4eb60d043c821c14",
+            "question": "<b>One of this author’s works critiques Nils Runeberg’s theory that Judas was the human incarnation of God. In another story by this author, Richard Madden tracks the protagonist while the latter discusses a book that does not contain the word</b> <b>“time.” In that same story, the sinologist Stephen Albert is killed by (*) </b>Yu Tsun. Another work by this author describes a spot that shows all places in the universe, and another is set in infinitely many hexagonal rooms filled with books. For ten points, name this Argentine author of the <i>Ficciones</i>, which includes stories like “The Library of Babel” and “The Garden of Forking Paths.”",
+            "question_sanitized": "One of this author's works critiques Nils Runeberg's theory that Judas was the human incarnation of God. In another story by this author, Richard Madden tracks the protagonist while the latter discusses a book that does not contain the word \"time.\" In that same story, the sinologist Stephen Albert is killed by (*) Yu Tsun. Another work by this author describes a spot that shows all places in the universe, and another is set in infinitely many hexagonal rooms filled with books. For ten points, name this Argentine author of the Ficciones, which includes stories like \"The Library of Babel\" and \"The Garden of Forking Paths.\"",
+            "answer": "Jorge Luis <b><u>Borges</u></b> [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "answer_sanitized": "Jorge Luis Borges [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "updatedAt": "2026-04-12T04:20:30.890Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 13,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69db1d8e4eb60d043c821c07",
+                "name": "12 _Ken Burn_s Civil War_",
+                "number": 12
+            },
+            "set": {
+                "_id": "69db1d8b4eb60d043c821a2d",
+                "name": "2025 GSAC",
+                "year": 2025,
+                "standard": true
+            }
+        },
+        {
+            "_id": "689206ac282b420d4a198ae6",
+            "question": "<b>This author remarked that \"I do not know which of us has written this page\" in a story from his collection </b><i><b> Dreamtigers</b></i><b> . A failed poet describes \"a small iridescent sphere of almost unbearable brilliance\" in another story by this author. Purifiers destroy works in a place with (*)</b> all texts possible in hexagonal rooms in a story from his collection Ficciones <b> (“feek-SYOH-nehs”) </b> . In a story by this man, the basement of Carlos Daneri is the site of a location where every single point in the universe can be found. For 10 points, name this blind Argentinian author whose stories include “The Aleph” and “The Library of Babel.”",
+            "question_sanitized": "This author remarked that \"I do not know which of us has written this page\" in a story from his collection Dreamtigers . A failed poet describes \"a small iridescent sphere of almost unbearable brilliance\" in another story by this author. Purifiers destroy works in a place with (*) all texts possible in hexagonal rooms in a story from his collection Ficciones (\"feek-SYOH-nehs\") . In a story by this man, the basement of Carlos Daneri is the site of a location where every single point in the universe can be found. For 10 points, name this blind Argentinian author whose stories include \"The Aleph\" and \"The Library of Babel.\"",
+            "answer": "Jorge Luis <b><u>Borges</u> (“BOR-hess”) </b>",
+            "answer_sanitized": "Jorge Luis Borges (\"BOR-hess\")",
+            "updatedAt": "2025-08-05T13:27:08.576Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 11,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689206ac282b420d4a198adb",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "689206aa282b420d4a198a5f",
+                "name": "2024 FARSI",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68b8fc8c3c4c0515ae31d99a",
+            "question": "<b>Gods such as Janus and Thoth are shot at the end of this author’s story “Ragnarok.” This author described a cult “lacking a common memory” in “The Sect of the Phoenix.” A story about Erik Lönnrot titled “Death and the Compass” appears in </b><i><b>Artifices</b></i><b>, the second part of this author’s collection (*) </b><i>Ficciones</i>. In a short story, this author described four walls of bookshelves in hexagonal rooms containing unreadable books. For ten points, what Argentinian author wrote “The Library of Babel?”",
+            "question_sanitized": "Gods such as Janus and Thoth are shot at the end of this author's story \"Ragnarok.\" This author described a cult \"lacking a common memory\" in \"The Sect of the Phoenix.\" A story about Erik Lonnrot titled \"Death and the Compass\" appears in Artifices, the second part of this author's collection (*) Ficciones. In a short story, this author described four walls of bookshelves in hexagonal rooms containing unreadable books. For ten points, what Argentinian author wrote \"The Library of Babel?\"",
+            "answer": "Jorge Luis <b><u>Borges</u></b> (accept Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo)",
+            "answer_sanitized": "Jorge Luis Borges (accept Jorge Francisco Isidoro Luis Borges Acevedo)",
+            "updatedAt": "2025-09-04T02:42:20.759Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 3,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b8fc8c3c4c0515ae31d997",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "68b8fc893c4c0515ae31d7d3",
+                "name": "2024 CARD",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "69390702f4e555b637421106",
+            "question": "<b>This author used the style of the </b><i><b>1001 Nights</b></i><b> for a story in which the King of Babylonia is brought to the desert and dies. In a story by this author, a man’s claim that “mirrors and copulation are abominable” leads to the discovery of a constructed world whose language lacks nouns. In another story by this author, a sinologist notes the absence of the word “time” in the book written by Ts’ui Pen before he is killed by Ts’ui Pen’s descendant, the spy Yu Tsun. This author of (*)</b> “Tlön, Uqbar, Orbis Tertius” wrote a story in which a network of hexagonal rooms contains all possible 410-page books. For 10 points, name this Argentine author of “The Garden of Forking Paths” and “The Library of Babel.”",
+            "question_sanitized": "This author used the style of the 1001 Nights for a story in which the King of Babylonia is brought to the desert and dies. In a story by this author, a man's claim that \"mirrors and copulation are abominable\" leads to the discovery of a constructed world whose language lacks nouns. In another story by this author, a sinologist notes the absence of the word \"time\" in the book written by Ts'ui Pen before he is killed by Ts'ui Pen's descendant, the spy Yu Tsun. This author of (*) \"Tlon, Uqbar, Orbis Tertius\" wrote a story in which a network of hexagonal rooms contains all possible 410-page books. For 10 points, name this Argentine author of \"The Garden of Forking Paths\" and \"The Library of Babel.\"",
+            "answer": "Jorge Luis <b><u>Borges</u></b> [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "answer_sanitized": "Jorge Luis Borges [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "updatedAt": "2025-12-10T05:37:06.558Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 16,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69390702f4e555b6374210f6",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "69390700f4e555b637420fad",
+                "name": "2024 CALISTO",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338da63ef71fce09df971",
+            "question": "<b>This author wrote about a fictionalized version of himself obsessed over a twenty-centavo coin in one story. Another story by this author contains a footnote with Letizia Alvarz de Toledo’s claim that the main location is “pointless.” This author of “The Zahir” wrote a story in which Captain Richard Madden stalks a spy named (*)</b> Yu Tsun. This author created a location with infinite hexagonal rooms that contains all possible text in the universe. For 10 points, name this Argentinian author whose short stories “The Garden of Forking Paths” and “The Library of Babel” are collected in <i>Ficciones</i>.",
+            "question_sanitized": "This author wrote about a fictionalized version of himself obsessed over a twenty-centavo coin in one story. Another story by this author contains a footnote with Letizia Alvarz de Toledo's claim that the main location is \"pointless.\" This author of \"The Zahir\" wrote a story in which Captain Richard Madden stalks a spy named (*) Yu Tsun. This author created a location with infinite hexagonal rooms that contains all possible text in the universe. For 10 points, name this Argentinian author whose short stories \"The Garden of Forking Paths\" and \"The Library of Babel\" are collected in Ficciones.",
+            "answer": "Jorge Luis <b><u>Borges</u></b> <i>[“BOR-hays”]</i> (Second line references “The Library of Babel.”)",
+            "answer_sanitized": "Jorge Luis Borges [\"BOR-hays\"] (Second line references \"The Library of Babel.\")",
+            "updatedAt": "2025-03-25T23:14:34.001Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 13,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d963ef71fce09df964",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb758051389c667bd190",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb758051389c667bd184",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>One work by this author centers around the crescent-shaped scar on an Irishman’s forehead. This author created a narrator in his likeness in Funes the Memorious. A short story by this author describes a point that allows people to (*)</b> see everything in the universe at every angle simultaneously. He created the characters Doctor Yu Tsun and Richard Madden in The Garden of Forking Paths, and describes a space consisting of infinite hexagonal rooms. For 10 points, name this blind Argentinian author of The Library of Babel.",
+            "answer": "Jorge Luis <b><u>Borges</u></b> [boar-hase]",
+            "updatedAt": "2023-10-17T16:51:01.348Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Misc Literature",
+            "number": 12,
+            "answer_sanitized": "Jorge Luis Borges [boar-hase]",
+            "question_sanitized": "One work by this author centers around the crescent-shaped scar on an Irishman's forehead. This author created a narrator in his likeness in Funes the Memorious. A short story by this author describes a point that allows people to (*) see everything in the universe at every angle simultaneously. He created the characters Doctor Yu Tsun and Richard Madden in The Garden of Forking Paths, and describes a space consisting of infinite hexagonal rooms. For 10 points, name this blind Argentinian author of The Library of Babel."
+        },
+        {
+            "_id": "635b5bc633afc95b57f7e74d",
+            "question": "One story by this writer is about a wizard’s attempt to dream a man into reality, but when the wizard is not burned by a flame, he realizes that he is another person’s dream. This author of “The Circular Ruins” wrote a story that ends “My solitude is gladdened by this elegant hope.” That story is about a place this author describes as “illuminated, solitary, infinite, perfectly motionless, equipped with precious volumes, useless, incorruptible, secret” and as having adjacent hexagonal rooms. For 10 points, name this author whose story “The Library of Babel” is in his collections The Garden of Forking Paths and Ficciones [feek-see-“OWN-ace”].",
+            "answer": "Jorge (Francisco Isidoro) Luis <b><u>Borges</u></b> [<b><u>BOR-hayss</u></b><u>]</u> (Acevedo)",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "635b5bc633afc95b57f7e749",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "635b5bc633afc95b57f7e58d",
+                "name": "2022 Reinstein",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.495Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 4,
+            "answer_sanitized": "Jorge (Francisco Isidoro) Luis Borges [BOR-hayss] (Acevedo)",
+            "question_sanitized": "One story by this writer is about a wizard's attempt to dream a man into reality, but when the wizard is not burned by a flame, he realizes that he is another person's dream. This author of \"The Circular Ruins\" wrote a story that ends \"My solitude is gladdened by this elegant hope.\" That story is about a place this author describes as \"illuminated, solitary, infinite, perfectly motionless, equipped with precious volumes, useless, incorruptible, secret\" and as having adjacent hexagonal rooms. For 10 points, name this author whose story \"The Library of Babel\" is in his collections The Garden of Forking Paths and Ficciones [feek-see-\"OWN-ace\"]."
+        },
+        {
+            "_id": "64d81df703b5396be4759258",
+            "question": "<b>A short story by this author features the question, “In a riddle whose answer is chess, what is the only prohibited word?” A character in a story by this author describes knowing “the Secret,” which is a “British artillery park on the Ancre” (AHN-kur). A story by this author features a hunt by the “Purifiers” through (*)</b> infinite hexagonal rooms. Richard Madden kills sinologist Stephen Albert to signal the Germans in a story by this author. For 10 points, name this author whose Ficciones (FEEK-see-OH-nays) includes “The Library of Babel” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b><b> (BOR-hays)</b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "64d81df703b5396be475924a",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "64d81df703b5396be47591f3",
+                "name": "2022 IQBT Regular Season Set #1",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-08-13T00:06:27.736Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 14,
+            "answer_sanitized": "Jorge Luis Borges (BOR-hays)",
+            "question_sanitized": "A short story by this author features the question, \"In a riddle whose answer is chess, what is the only prohibited word?\" A character in a story by this author describes knowing \"the Secret,\" which is a \"British artillery park on the Ancre\" (AHN-kur). A story by this author features a hunt by the \"Purifiers\" through (*) infinite hexagonal rooms. Richard Madden kills sinologist Stephen Albert to signal the Germans in a story by this author. For 10 points, name this author whose Ficciones (FEEK-see-OH-nays) includes \"The Library of Babel\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d912a",
+            "question": "<b>In a short story by this author, the decree that chance should intervene in every aspect of the title drawing is made by the Company. Another story by this author ends with Juan Dahlmann dying in a knife fight on the plains. The narrator of one story by this author finds references to fictional worlds within the Anglo-American Cyclopaedia’s pages. In addition to \"The (*)</b> South,\" this author wrote a story describing Purifiers’ search for a Crimson structure and an omnipotent Book Man. This creator of Tlon suggested the title structure is \"unlimited but periodic\" in its array of infinite books in infinite hexagonal rooms. For 10 points, name this Argentinian author whose collection Ficciones includes \"The Library of Babel.\"",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d911c",
+                "name": "Finals 2",
+                "number": 8
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.373Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 14,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "In a short story by this author, the decree that chance should intervene in every aspect of the title drawing is made by the Company. Another story by this author ends with Juan Dahlmann dying in a knife fight on the plains. The narrator of one story by this author finds references to fictional worlds within the Anglo-American Cyclopaedia's pages. In addition to \"The (*) South,\" this author wrote a story describing Purifiers' search for a Crimson structure and an omnipotent Book Man. This creator of Tlon suggested the title structure is \"unlimited but periodic\" in its array of infinite books in infinite hexagonal rooms. For 10 points, name this Argentinian author whose collection Ficciones includes \"The Library of Babel.\""
+        },
+        {
+            "_id": "62ec2b2977063e8d403f08ee",
+            "question": "<b>In a story by this author, a man misquotes a Gnostic theologian by stating, “mirrors and copulation are abominable, for they multiply the number of men.” In that story, this author and his friend Bioy-Casares discover a conspiracy that has inserted a false article about Uqbar into a copy of the Anglo-American Cyclopedia. In another story by this author, Don Quixote is rewritten without changes by (*)</b> Pierre Menard. This author wrote a story in which an almost-infinite number of hexagonal rooms make up a library containing every possible book. For 10 points, name this Argentinian author of “The Library of Babel” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "subcategory": "Other Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f08db",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.296Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "In a story by this author, a man misquotes a Gnostic theologian by stating, \"mirrors and copulation are abominable, for they multiply the number of men.\" In that story, this author and his friend Bioy-Casares discover a conspiracy that has inserted a false article about Uqbar into a copy of the Anglo-American Cyclopedia. In another story by this author, Don Quixote is rewritten without changes by (*) Pierre Menard. This author wrote a story in which an almost-infinite number of hexagonal rooms make up a library containing every possible book. For 10 points, name this Argentinian author of \"The Library of Babel\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "62e1531ffa61a9ba79f35bc6",
+            "question": "<b>The narrator of a short story by this author describes being “proconsul” and “slave.” In that story by this author, “losers” forced to pay fines choose jail instead, as the title process is run by “The Company.” In another story by this author, characters search for the “Man of the Book,” who has read a full catalog about the title structure. Captain Richard Madden pursues a Chinese (*)</b> spy in a story by this author whose title refers to a novel describing all possible timelines of events. Doctor Albert explains the contents of Ts'ui Pen’s novel to Yu Tsun in that story by this author. For 10 points, name this author of “The Lottery in Babylon,” “The Library of Babel,” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e1531ffa61a9ba79f35bc5",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "62e1531ffa61a9ba79f35aa6",
+                "name": "2021 AQBL February Set",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.273Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 1,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "The narrator of a short story by this author describes being \"proconsul\" and \"slave.\" In that story by this author, \"losers\" forced to pay fines choose jail instead, as the title process is run by \"The Company.\" In another story by this author, characters search for the \"Man of the Book,\" who has read a full catalog about the title structure. Captain Richard Madden pursues a Chinese (*) spy in a story by this author whose title refers to a novel describing all possible timelines of events. Doctor Albert explains the contents of Ts'ui Pen's novel to Yu Tsun in that story by this author. For 10 points, name this author of \"The Lottery in Babylon,\" \"The Library of Babel,\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "62eeaca03c2fca34d39eda00",
+            "question": "<b>A Scottish Presbyterian gives the narrator of a short story by this author a book titled “Holy Writ.” This author of “The Book of Sand” wrote about a librarian cult named the Purifiers, who search for the Crimson Hexagon. In another short story by this author, a German (*)</b> spy murders Dr. Albert to relay the location of a British artillery battery; that character, Yu Tsun, encounters an indecipherable book he nicknamed “the labyrinth.” For 10 points, name this Argentinian author whose collection Ficciones includes “The Library of Babel” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62eeaca03c2fca34d39ed9fb",
+                "name": "Tiebreakers",
+                "number": 15
+            },
+            "set": {
+                "_id": "62eeaca03c2fca34d39ed7bc",
+                "name": "2020-2021 Matt Cvijanovich Memorial Tournament",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.288Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 5,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "A Scottish Presbyterian gives the narrator of a short story by this author a book titled \"Holy Writ.\" This author of \"The Book of Sand\" wrote about a librarian cult named the Purifiers, who search for the Crimson Hexagon. In another short story by this author, a German (*) spy murders Dr. Albert to relay the location of a British artillery battery; that character, Yu Tsun, encounters an indecipherable book he nicknamed \"the labyrinth.\" For 10 points, name this Argentinian author whose collection Ficciones includes \"The Library of Babel\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "63e3f13e1843aa59132017b1",
+            "question": "<b>This author wrote a story in which a Czech playwright is given a year by God to finish a play before being killed by firing squad. This writer described meeting a younger version of himself in The Other , part of his collection The Book of Sand . This writer’s (*)</b> Ficciones includes a short story in which an unfinished novel representing an infinite labyrinth where every possible outcome of an event occurs simultaneously is discovered by Dr. Yu Tsun. For 10 points, name this Argentinian author of The Aleph and The Garden of Forking Paths .",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "63e3f13e1843aa59132017a9",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "63e3f13e1843aa5913201699",
+                "name": "2020 TAPIR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.573Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 8,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "This author wrote a story in which a Czech playwright is given a year by God to finish a play before being killed by firing squad. This writer described meeting a younger version of himself in The Other , part of his collection The Book of Sand . This writer's (*) Ficciones includes a short story in which an unfinished novel representing an infinite labyrinth where every possible outcome of an event occurs simultaneously is discovered by Dr. Yu Tsun. For 10 points, name this Argentinian author of The Aleph and The Garden of Forking Paths ."
+        },
+        {
+            "_id": "630144195c4c3a62fc39000e",
+            "question": "<b>This author argued that “every writer creates his own precursors” in an essay on Kafka. In a story by this author, the narrator trades a Wycliffe Bible for the title book, which he hides behind some volumes of the Thousand and One Nights. A book that does not mention time and a book with (*)</b> infinitely many pages are discussed in two of this author’s many stories centered on fictional books. In a story by this author, the German spy Yu Tsun murders Stephen Albert after Albert identifies a convoluted book as Ts’ui Pen’s legendary labyrinth. For 10 points, name this blind Argentinian author of “The Book of Sand” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b> (BOR-hess) [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc390003",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "World Literature",
+            "number": 11,
+            "answer_sanitized": "Jorge Luis Borges (BOR-hess) [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "question_sanitized": "This author argued that \"every writer creates his own precursors\" in an essay on Kafka. In a story by this author, the narrator trades a Wycliffe Bible for the title book, which he hides behind some volumes of the Thousand and One Nights. A book that does not mention time and a book with (*) infinitely many pages are discussed in two of this author's many stories centered on fictional books. In a story by this author, the German spy Yu Tsun murders Stephen Albert after Albert identifies a convoluted book as Ts'ui Pen's legendary labyrinth. For 10 points, name this blind Argentinian author of \"The Book of Sand\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "62e0023a69364e383bef69fd",
+            "question": "<b>One story by this author opens with an epigram from Robert Burton’s The Anatomy of Melancholy and ends after citing Bonaventura Cavalieri’s theory of solid bodies. In another story by this author, Red Scharlach uses a puzzle involving the Tetragrammaton to lure Erik Lönnrot to his death. After asking to see a letter written by (*)</b> Ts'ui Pên, the narrator of a story by this author kills Doctor Albert while spying for the Germans. A more characteristic story by this author of “Death and the Compass” is titled after a structure with infinite hexagonal rooms. For 10 points, name this author of “The Garden of Forking Paths” and “The Library of Babel.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b> [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef69f7",
+                "name": "RAFT Packet 05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.218Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 6,
+            "answer_sanitized": "Jorge Luis Borges [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "question_sanitized": "One story by this author opens with an epigram from Robert Burton's The Anatomy of Melancholy and ends after citing Bonaventura Cavalieri's theory of solid bodies. In another story by this author, Red Scharlach uses a puzzle involving the Tetragrammaton to lure Erik Lonnrot to his death. After asking to see a letter written by (*) Ts'ui Pen, the narrator of a story by this author kills Doctor Albert while spying for the Germans. A more characteristic story by this author of \"Death and the Compass\" is titled after a structure with infinite hexagonal rooms. For 10 points, name this author of \"The Garden of Forking Paths\" and \"The Library of Babel.\""
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52787",
+            "question": "<b>In one story by this author, the narrator discusses a novel with 13 chapters and 5 separate novels within, called April-March. This author of “A Survey of the Works of Herbert Quain” wrote a short story that presents a guessing game whose answer is chess. In that story, a man sets out to write a book and create a (*)</b> labyrinth, only to combine the two. Another story by this author is titled for a structure consisting of infinite hexagonal rooms containing all possible books. For 10 points, name this Argentinian author of “The Garden of Forking Paths” and “The Library of Babel.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b> [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52777",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.395Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "World Literature",
+            "number": 16,
+            "answer_sanitized": "Jorge Luis Borges [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "question_sanitized": "In one story by this author, the narrator discusses a novel with 13 chapters and 5 separate novels within, called April-March. This author of \"A Survey of the Works of Herbert Quain\" wrote a short story that presents a guessing game whose answer is chess. In that story, a man sets out to write a book and create a (*) labyrinth, only to combine the two. Another story by this author is titled for a structure consisting of infinite hexagonal rooms containing all possible books. For 10 points, name this Argentinian author of \"The Garden of Forking Paths\" and \"The Library of Babel.\""
+        },
+        {
+            "_id": "63167de399ac1f87e75a5404",
+            "question": "<b>In one story by this author, the killing in Ashgrove serves as a signal to Berlin of an attack on the city of Albert. Murders that seem to spell out the name of God lead Scharlach to capture the detective Lonnrot in this author’s “Death and the Compass.” In a story by this author, Captain Richard Madden chases down Dr. Yu (*)</b> Tsun after Tsun learns his ancestor’s labyrinth is really a book that represents infinity. “The Library of Babel” and “The Garden of Forking Paths” are by, for 10 points, what Argentinian author of the short-story collection Ficciones?",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a53ff",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 5,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "In one story by this author, the killing in Ashgrove serves as a signal to Berlin of an attack on the city of Albert. Murders that seem to spell out the name of God lead Scharlach to capture the detective Lonnrot in this author's \"Death and the Compass.\" In a story by this author, Captain Richard Madden chases down Dr. Yu (*) Tsun after Tsun learns his ancestor's labyrinth is really a book that represents infinity. \"The Library of Babel\" and \"The Garden of Forking Paths\" are by, for 10 points, what Argentinian author of the short-story collection Ficciones?"
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b5346f",
+            "question": "<b>A story by this author consists of a quote by “Suarez Miranda” about a group of cartographers who create a map of their empire that is an exact, to-scale replica of it. This author of “On Exactitude in Science” wrote a short story in which the terrible poet Carlos Daneri tries to prevent the destruction of his cellar to save a spot that contains (*)</b> all other places in the universe. In another short story by this author, Stephen Albert is killed by a descendant of Ts’ui Pen, a Chinese magistrate who worked on a novel that doubles as an infinite labyrinth. For 10 points, “The Aleph” and “The Garden of Forking Paths” were written by what blind Argentinian author?",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b5345c",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:13.664Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "A story by this author consists of a quote by \"Suarez Miranda\" about a group of cartographers who create a map of their empire that is an exact, to-scale replica of it. This author of \"On Exactitude in Science\" wrote a short story in which the terrible poet Carlos Daneri tries to prevent the destruction of his cellar to save a spot that contains (*) all other places in the universe. In another short story by this author, Stephen Albert is killed by a descendant of Ts'ui Pen, a Chinese magistrate who worked on a novel that doubles as an infinite labyrinth. For 10 points, \"The Aleph\" and \"The Garden of Forking Paths\" were written by what blind Argentinian author?"
+        },
+        {
+            "_id": "647044202576885f91e62041",
+            "question": "<b>In one of this author’s stories, Juan Dahlmann is discharged from a sanitorium and travels to his ranch in the title place, where he is challenged to a knife fight. In another of this man’s stories, a new volume of the Anglo-American Cyclopedia with four extra pages leads to a talk of a (*)</b> fictional land whose people make duplicates called hronir. Ts’ui Pen’s infinite novel is discussed in another story by this man about the German spy Yu Tsun, who shoots the Sinologist Stephen Albert. For 10 points, name this Argentine author who included the stories “The South”, “Tlon, Uqbar, Orbis Tertius”, and “The Garden of Forking Paths” in his collection Ficciones.",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "647044202576885f91e6203f",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "647044202576885f91e61f9a",
+                "name": "2015 LIMIT",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-05-26T05:32:14.685Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "In one of this author's stories, Juan Dahlmann is discharged from a sanitorium and travels to his ranch in the title place, where he is challenged to a knife fight. In another of this man's stories, a new volume of the Anglo-American Cyclopedia with four extra pages leads to a talk of a (*) fictional land whose people make duplicates called hronir. Ts'ui Pen's infinite novel is discussed in another story by this man about the German spy Yu Tsun, who shoots the Sinologist Stephen Albert. For 10 points, name this Argentine author who included the stories \"The South\", \"Tlon, Uqbar, Orbis Tertius\", and \"The Garden of Forking Paths\" in his collection Ficciones."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d2ab",
+            "question": "<b>A story by this author begins when a real-life friend of this author remembers the phrase “mirrors and copulation are abominable.” This author imagined a novel in which each possible decision occurs, creating different paths that branch and re-converge. This author described an object in a mediocre poet’s basement which allows observers to see every point in the (*)</b> universe. He wrote about books containing every possible permutation of 25 characters, arranged on shelves in hexagonal rooms, in another story. This author of the Ficciones wrote “The Aleph” and “The Library of Babel.” For 10 points, name this blind Argentinian short story writer.",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d2a9",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d1ac",
+                "name": "2015 BISB",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-11-08T03:45:59.587Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "A story by this author begins when a real-life friend of this author remembers the phrase \"mirrors and copulation are abominable.\" This author imagined a novel in which each possible decision occurs, creating different paths that branch and re-converge. This author described an object in a mediocre poet's basement which allows observers to see every point in the (*) universe. He wrote about books containing every possible permutation of 25 characters, arranged on shelves in hexagonal rooms, in another story. This author of the Ficciones wrote \"The Aleph\" and \"The Library of Babel.\" For 10 points, name this blind Argentinian short story writer."
+        },
+        {
+            "_id": "62eec0e50657a21915d9f490",
+            "question": "One of this author’s works includes symbolic representations of the thirteen stories of Herbert Quain’s April March. Another of his stories features a Frenchman who replicates Don Quixote. Hronir begin appearing as the Earth becomes Tlon in his Tlon, Uqbar, Orbis Tertius. The narrator of one of this writer’s works admits an “innumerable contrition and weariness” after murdering Albert upon imminent capture. That character, German spy Dr. Yu Tsun, discovers that his ancestor’s complex novel is a labyrinthine courtyard. For 10 points, name this Argentinian author of Ficciones, which contains “The Garden of Forking Paths” and other meta short stories.",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f489",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.364Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 7,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "One of this author's works includes symbolic representations of the thirteen stories of Herbert Quain's April March. Another of his stories features a Frenchman who replicates Don Quixote. Hronir begin appearing as the Earth becomes Tlon in his Tlon, Uqbar, Orbis Tertius. The narrator of one of this writer's works admits an \"innumerable contrition and weariness\" after murdering Albert upon imminent capture. That character, German spy Dr. Yu Tsun, discovers that his ancestor's complex novel is a labyrinthine courtyard. For 10 points, name this Argentinian author of Ficciones, which contains \"The Garden of Forking Paths\" and other meta short stories."
+        },
+        {
+            "_id": "63a5146d0af62c61193495f8",
+            "question": "<b>One story by this author ends “Glory to him who does not die” and describes an Arabian king who leaves a Babylonian king in the middle of the desert. In another of his stories, a detective finds a dead rabbi in a hotel room and is lured Triste-le-Roi by Red Scharlach. The protagonist of one of this author’s stories is told of his ancestor’s work in the Pavilion of the Limpid Solitude by a man whom he (*)</b> murders to send the name of a city to The Chief. In that story, Yu Tsun, a spy for Germany, learns of the title book from Doctor Albert. For 10 points, name this author of the short stories “Death and the Compass” and “The Garden of Forking Paths,” a blind Argentinian.",
+            "answer": "Jorge Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "63a5146d0af62c61193495e5",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "63a5146d0af62c61193495bb",
+                "name": "2014 Maryland Spring",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.498Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "One story by this author ends \"Glory to him who does not die\" and describes an Arabian king who leaves a Babylonian king in the middle of the desert. In another of his stories, a detective finds a dead rabbi in a hotel room and is lured Triste-le-Roi by Red Scharlach. The protagonist of one of this author's stories is told of his ancestor's work in the Pavilion of the Limpid Solitude by a man whom he (*) murders to send the name of a city to The Chief. In that story, Yu Tsun, a spy for Germany, learns of the title book from Doctor Albert. For 10 points, name this author of the short stories \"Death and the Compass\" and \"The Garden of Forking Paths,\" a blind Argentinian."
+        },
+        {
+            "_id": "62fdc23fc76481561474a011",
+            "question": "<b>In one of this author’s works, an Irishman marks a moon-shaped scar on John’s forehead before he escapes with “Judas’ money.” In another of his works, the protagonist develops perfect memory after falling from a horse. This author of “The Form of the Sword” and (*)</b> “Funes, the Memorious” detailed the life of a Chinese spy working for the Germans, Dr. Yu Tsun, who murders Stephen Albert. His most famous story is set in an enormous expanse of hexagonal rooms with books that contain all the characters necessary to create any literary work. For 10 points, identify this Argentinian author of “The Garden of Forking Paths” and “The Library of Babel.”",
+            "answer": "Jorge Francisco Isidoro Luis <b><u>Borges</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fdc23fc76481561474a007",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2024-01-02T23:28:54.544Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 10,
+            "answer_sanitized": "Jorge Francisco Isidoro Luis Borges",
+            "question_sanitized": "In one of this author's works, an Irishman marks a moon-shaped scar on John's forehead before he escapes with \"Judas' money.\" In another of his works, the protagonist develops perfect memory after falling from a horse. This author of \"The Form of the Sword\" and (*) \"Funes, the Memorious\" detailed the life of a Chinese spy working for the Germans, Dr. Yu Tsun, who murders Stephen Albert. His most famous story is set in an enormous expanse of hexagonal rooms with books that contain all the characters necessary to create any literary work. For 10 points, identify this Argentinian author of \"The Garden of Forking Paths\" and \"The Library of Babel.\""
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a8e0",
+            "question": "<b>This author wrote a story in which a woodsman kills a king to steal the title one-sided object, \"The Disc,\" and in another story by this writer, the detective Erik Lonnrot is led into a trap by three kabbalistic murders. This author of \"Death and the Compass\" wrote about a single point that contains (*)</b> all of the universe in the story \"The Aleph\" and he described Dr. Albert's murder by the German spy Yu Tsun in another story. In another story, the title location contains hexagonal rooms and every possible 410 page book. For 10 points, what Argentinian writer's collection Ficciones contains the stories \"The Garden of Forking Paths\" and \"The Library of Babel\"?",
+            "answer": "Jorge Luis <u>Borges</u>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a8dd",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 3,
+            "answer_sanitized": "Jorge Luis Borges",
+            "question_sanitized": "This author wrote a story in which a woodsman kills a king to steal the title one-sided object, \"The Disc,\" and in another story by this writer, the detective Erik Lonnrot is led into a trap by three kabbalistic murders. This author of \"Death and the Compass\" wrote about a single point that contains (*) all of the universe in the story \"The Aleph\" and he described Dr. Albert's murder by the German spy Yu Tsun in another story. In another story, the title location contains hexagonal rooms and every possible 410 page book. For 10 points, what Argentinian writer's collection Ficciones contains the stories \"The Garden of Forking Paths\" and \"The Library of Babel\"?"
+        },
+        {
+            "_id": "62fdc240c76481561474a7f7",
+            "question": "<b>In one of this man’s work, an Irishman explains to the author that he received the title scar after betraying John Vincent Moon, while in another, the title character is able to give the exact time of day after being thrown from a horse. In addition to “The Shape of the Sword” and (*)</b> “Funes the Memorious,” which are found in his collection Artifices, this man wrote a story about the title group of hexagonal rooms, which contains every book ever written, and another story about a point from which one can see everything in the universe. For 10 points, identify this Argentine author whose Ficciones includes stories like “The Libary of Babel,” “The Aleph,” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a7e9",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a761",
+                "name": "2012 LIST",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.435Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 14,
+            "answer_sanitized": "Jorge Francisco Isidoro Luis Borges Acevedo",
+            "question_sanitized": "In one of this man's work, an Irishman explains to the author that he received the title scar after betraying John Vincent Moon, while in another, the title character is able to give the exact time of day after being thrown from a horse. In addition to \"The Shape of the Sword\" and (*) \"Funes the Memorious,\" which are found in his collection Artifices, this man wrote a story about the title group of hexagonal rooms, which contains every book ever written, and another story about a point from which one can see everything in the universe. For 10 points, identify this Argentine author whose Ficciones includes stories like \"The Libary of Babel,\" \"The Aleph,\" and \"The Garden of Forking Paths.\""
+        }
+    ],
+    "bonuses": []
+}

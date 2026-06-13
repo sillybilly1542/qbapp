@@ -1,0 +1,149 @@
+{
+    "tossups": [
+        {
+            "_id": "676f7239f56e0dff73abec47",
+            "question": "<b>One of these literary devices is set up by characters pranking Christopher Sly in</b><i><b> The Taming of the </b><b>Shrew.</b></i><b> After setting up one of these devices, a character calls it “the thing / in which I’ll catch the conscience” of another man. The <u>General</u> Prologue sets up one of these devices by introducing patrons of the Tabard Inn. The Host sets up one of these literary devices by promising free meals to whoever (*)</b> tells the best story on the way to Beckett’s grave. A doctor sends Robert Walton letters, a form of these devices, which the<i> Canterbury Tales</i> are told through. A storytelling contest is a form of, for 10 points, what narrative devices used to create a plot within a plot?",
+            "question_sanitized": "One of these literary devices is set up by characters pranking Christopher Sly in The Taming of the Shrew. After setting up one of these devices, a character calls it \"the thing / in which I'll catch the conscience\" of another man. The General Prologue sets up one of these devices by introducing patrons of the Tabard Inn. The Host sets up one of these literary devices by promising free meals to whoever (*) tells the best story on the way to Beckett's grave. A doctor sends Robert Walton letters, a form of these devices, which the Canterbury Tales are told through. A storytelling contest is a form of, for 10 points, what narrative devices used to create a plot within a plot?",
+            "answer": "<b><u>frame stories</u></b> [accept word forms; accept specific instances like “the <b><u>play within a play</u></b> from Hamlet” or “the <b><u>storytelling competition</u></b> from the Canterbury Tales”; prompt on <u>play</u>s or <u>story</u> or <u>stories</u>; prompt on <u>induction</u> before “General”]",
+            "answer_sanitized": "frame stories [accept word forms; accept specific instances like \"the play within a play from Hamlet\" or \"the storytelling competition from the Canterbury Tales\"; prompt on plays or story or stories; prompt on induction before \"General\"]",
+            "updatedAt": "2024-12-28T03:36:25.044Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Misc Literature",
+            "number": 13,
+            "difficulty": 3,
+            "packet": {
+                "_id": "676f7238f56e0dff73abec3a",
+                "name": "Finals 2",
+                "number": 12
+            },
+            "set": {
+                "_id": "676f7233f56e0dff73abea76",
+                "name": "2023 SWAMP",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "630144195c4c3a62fc390017",
+            "question": "<b>In this play, a character compares “that was, to this / Hyperion to a Satyr.” In a later speech, that character declares, “my thoughts be bloody, or be nothing worth” after being inspired by a passing army. A soliloquy in this play begins, “O that this too too solid flesh would melt.” In this play, a character remarks that “conscience does make cowards of us all” after musing, “to (*)</b> die, to sleep; / To sleep, perchance to dream.” In this play, Fortinbras becomes king when the title character dies after killing Laertes and Claudius. For 10 points, name this Shakespeare tragedy about a Prince of Denmark who asks, “to be, or not to be.”",
+            "answer": "<b><u>Hamlet</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc390003",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "subcategory": "British Literature",
+            "number": 20,
+            "answer_sanitized": "Hamlet",
+            "question_sanitized": "In this play, a character compares \"that was, to this / Hyperion to a Satyr.\" In a later speech, that character declares, \"my thoughts be bloody, or be nothing worth\" after being inspired by a passing army. A soliloquy in this play begins, \"O that this too too solid flesh would melt.\" In this play, a character remarks that \"conscience does make cowards of us all\" after musing, \"to (*) die, to sleep; / To sleep, perchance to dream.\" In this play, Fortinbras becomes king when the title character dies after killing Laertes and Claudius. For 10 points, name this Shakespeare tragedy about a Prince of Denmark who asks, \"to be, or not to be.\""
+        },
+        {
+            "_id": "647044212576885f91e6248a",
+            "question": "<b>In a T.S. Eliot critique, this work was considered an “artistic failure” and that the true meaning of the work was “the effect of a mother’s guilt upon her son”. In a scene from this work, Reynaldo is sent to France in order inquire about the dealings of his master’s son, (*)</b> Laertes. While meditating on his potential suicide, the main protagonist contemplates about life beyond death in this play's most famous soliloquy, “To be or not to be”. For ten points, name this Shakespeare play about the titular prince and his struggle to murder his treacherous uncle King Claudius.",
+            "answer": "<i>The Tragedy of <b><u>Hamlet</u></b>, Prince of Denmark</i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "647044212576885f91e62486",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "647044212576885f91e6245a",
+                "name": "2017 BASQT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-05-26T05:32:18.534Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 4,
+            "answer_sanitized": "The Tragedy of Hamlet, Prince of Denmark",
+            "question_sanitized": "In a T.S. Eliot critique, this work was considered an \"artistic failure\" and that the true meaning of the work was \"the effect of a mother's guilt upon her son\". In a scene from this work, Reynaldo is sent to France in order inquire about the dealings of his master's son, (*) Laertes. While meditating on his potential suicide, the main protagonist contemplates about life beyond death in this play's most famous soliloquy, \"To be or not to be\". For ten points, name this Shakespeare play about the titular prince and his struggle to murder his treacherous uncle King Claudius."
+        },
+        {
+            "_id": "63a5146d0af62c6119349692",
+            "question": "<b>This character admits that “man delights not me; no, nor woman neither.” Later, he claims that “there’s special providence in the fall of a sparrow.” In one scene, this character declares “Now I am alone. Oh what a rogue and peasant slave am I” shortly after giving a speech advising some (*)</b> actors to “speak the speech… as I pronounced it to you.” This character laments a “fellow of infinite jest” in a scene where he contemplates Yorick’s skull. For 10 points, name this man who wonders “to be or not to be,” a prince of Denmark created by William Shakespeare.",
+            "answer": "Prince <b><u>Hamlet</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63a5146d0af62c6119349689",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "63a5146d0af62c61193495bb",
+                "name": "2014 Maryland Spring",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.499Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 9,
+            "answer_sanitized": "Prince Hamlet",
+            "question_sanitized": "This character admits that \"man delights not me; no, nor woman neither.\" Later, he claims that \"there's special providence in the fall of a sparrow.\" In one scene, this character declares \"Now I am alone. Oh what a rogue and peasant slave am I\" shortly after giving a speech advising some (*) actors to \"speak the speech... as I pronounced it to you.\" This character laments a \"fellow of infinite jest\" in a scene where he contemplates Yorick's skull. For 10 points, name this man who wonders \"to be or not to be,\" a prince of Denmark created by William Shakespeare."
+        },
+        {
+            "_id": "62fdc23fc764815614749fb3",
+            "question": "<b>One character in this play demands that he be covered as well in his father’s funeral, and commands, “Now pile your dust upon the quick and dead.” Another character in this play mourns how his mother had “followed my poor father’s body Like Niobe” before remarking, “frailty, thy name is woman.” The central character swaps execution letters before entering England, leading to the deaths of two friends from Wittenberg, (*)</b> Rosencrantz and Guildenstern. During his duel with Laertes, the title character kills his uncle Claudius. For 10 points, name this Shakespearean tragedy about a Prince of Denmark who asks, “to be or not to be.”",
+            "answer": "The Tragedy of <b><u>Hamlet</u></b>: Prince of Denmark",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fdc23fc764815614749fad",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.744Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 6,
+            "answer_sanitized": "The Tragedy of Hamlet: Prince of Denmark",
+            "question_sanitized": "One character in this play demands that he be covered as well in his father's funeral, and commands, \"Now pile your dust upon the quick and dead.\" Another character in this play mourns how his mother had \"followed my poor father's body Like Niobe\" before remarking, \"frailty, thy name is woman.\" The central character swaps execution letters before entering England, leading to the deaths of two friends from Wittenberg, (*) Rosencrantz and Guildenstern. During his duel with Laertes, the title character kills his uncle Claudius. For 10 points, name this Shakespearean tragedy about a Prince of Denmark who asks, \"to be or not to be.\""
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe640",
+            "question": "This character states that his thoughts have “one part wisdom and ever three parts coward” after meeting a captain leading an invasion against Poland. Earlier, he compares his mother to “a beast that wants a discourse of reason” after remarking that “frailty, thy name is woman.” This character falsifies execution letters calling for the death of two close friends before he is exiled to England. At the end of the play in which he appears in, he kills his uncle Claudius in revenge for the murder of his father and usurpation of the Danish throne. For 10 points, name this Shakespearean tragic hero who delivers the famous “to be or not to be” soliloquy.",
+            "answer": "<b><u>Hamlet</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe630",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe558",
+                "name": "2012 GSAC",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.518Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 16,
+            "answer_sanitized": "Hamlet",
+            "question_sanitized": "This character states that his thoughts have \"one part wisdom and ever three parts coward\" after meeting a captain leading an invasion against Poland. Earlier, he compares his mother to \"a beast that wants a discourse of reason\" after remarking that \"frailty, thy name is woman.\" This character falsifies execution letters calling for the death of two close friends before he is exiled to England. At the end of the play in which he appears in, he kills his uncle Claudius in revenge for the murder of his father and usurpation of the Danish throne. For 10 points, name this Shakespearean tragic hero who delivers the famous \"to be or not to be\" soliloquy."
+        }
+    ],
+    "bonuses": []
+}

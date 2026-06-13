@@ -1,0 +1,840 @@
+{
+    "tossups": [
+        {
+            "_id": "6983ff71ebb0dabe802521a3",
+            "question": "<b>A character in this play hints that “something glorious is going to happen” before declaring that she has “thirty-one hours to live.” To hide her job as a copyist, a character in this play lies about staying up late to make Christmas ornaments. In this play, cards marked with black crosses foretell the death of the</b> (*) syphilitic Dr. Rank. A character in this play dances the tarantella to distract her husband from reading a letter sent by Krogstad. This play ends with the slamming of a door after that character leaves Torvald. For 10 points, name this play about Nora Helmer, by Henrik Ibsen.",
+            "question_sanitized": "A character in this play hints that \"something glorious is going to happen\" before declaring that she has \"thirty-one hours to live.\" To hide her job as a copyist, a character in this play lies about staying up late to make Christmas ornaments. In this play, cards marked with black crosses foretell the death of the (*) syphilitic Dr. Rank. A character in this play dances the tarantella to distract her husband from reading a letter sent by Krogstad. This play ends with the slamming of a door after that character leaves Torvald. For 10 points, name this play about Nora Helmer, by Henrik Ibsen.",
+            "answer": "<i>A</i> <i><b><u>Doll’s House</u></b></i> [or <i>Et</i> <i><b><u>dukkehjem</u></b></i>]",
+            "answer_sanitized": "A Doll's House [or Et dukkehjem]",
+            "updatedAt": "2026-02-05T02:24:49.764Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "number": 18,
+            "difficulty": 3,
+            "packet": {
+                "_id": "6983ff71ebb0dabe80252191",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "6983ff6febb0dabe80252071",
+                "name": "2024 SITH",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "69390702f4e555b6374210fe",
+            "question": "<b>At the end of this play, a man asks, “The most wonderful thing of all—?” after his wife tells him she no longer believes in wonderful things happening. A man in this play sends a card with a black cross over his name to announce his impending death from syphilis. A woman in this play often referred to as “squirrel” and “skylark” is angered when (*)</b> Dr. Rank implies that he would give his life for her. In this play, Mrs. Linde convinces Krogstad to stop blackmailing a character who forged her father’s signature on a 250-pound loan. For 10 points, name this play that ends with the sound of a door shutting as Nora leaves her husband Torvald, written by Henrik Ibsen.",
+            "question_sanitized": "At the end of this play, a man asks, \"The most wonderful thing of all-?\" after his wife tells him she no longer believes in wonderful things happening. A man in this play sends a card with a black cross over his name to announce his impending death from syphilis. A woman in this play often referred to as \"squirrel\" and \"skylark\" is angered when (*) Dr. Rank implies that he would give his life for her. In this play, Mrs. Linde convinces Krogstad to stop blackmailing a character who forged her father's signature on a 250-pound loan. For 10 points, name this play that ends with the sound of a door shutting as Nora leaves her husband Torvald, written by Henrik Ibsen.",
+            "answer": "<i>A</i> <i><b><u>Doll’s House</u></b></i>",
+            "answer_sanitized": "A Doll's House",
+            "updatedAt": "2025-12-10T05:37:06.558Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "number": 8,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69390702f4e555b6374210f6",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "69390700f4e555b637420fad",
+                "name": "2024 CALISTO",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338d963ef71fce09df849",
+            "question": "<b>One character in this play asks for help rehearsing a dance she had prepared for a costume party. The Porter delivers a Christmas tree at the start of this play, in which the widow Kristine comes searching for a job. Two cards with black crosses that are mailed to the main character in this play signify (*) </b>Dr. Rank’s syphilis<b>. </b>Krogstad blackmails the main character for forging her father’s signature in this play. This play ends with the main character slamming the door on her husband. Torvald and Nora Helmer appear in, for 10 points, what play by Henrik Ibsen?",
+            "question_sanitized": "One character in this play asks for help rehearsing a dance she had prepared for a costume party. The Porter delivers a Christmas tree at the start of this play, in which the widow Kristine comes searching for a job. Two cards with black crosses that are mailed to the main character in this play signify (*) Dr. Rank's syphilis. Krogstad blackmails the main character for forging her father's signature in this play. This play ends with the main character slamming the door on her husband. Torvald and Nora Helmer appear in, for 10 points, what play by Henrik Ibsen?",
+            "answer": "<i>A</i> <i><b><u>Doll’s House</u></b></i> [or <i>Et</i> <i><b><u>Dukkehjem</u></b></i>; accept <i>A</i> <i><b><u>Doll House</u></b></i>] (The first line clues <i>What Happened After Nora Left Her Husband</i>; <i>or, The Pillars of Society</i>.)",
+            "answer_sanitized": "A Doll's House [or Et Dukkehjem; accept A Doll House] (The first line clues What Happened After Nora Left Her Husband; or, The Pillars of Society.)",
+            "updatedAt": "2025-03-25T23:14:33.197Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "number": 4,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d963ef71fce09df845",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb748051389c667bd172",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb748051389c667bd16f",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>The protagonist of this play is forbidden to eat sweets, but still sneaks macaroons behind one character’s back. That character also calls the protagonist several nicknames such as “little squirrel” and “little skylark”. The protagonist of this play dances the Tarantella, and receives a love confession from the syphilis inflicted (*)</b> Dr. Rank. Krogstad blackmails the protagonist of this play for illegally taking out a loan, and it ends with the protagonist slamming the door on her husband Torvald. For 10 points, Nora Helmer compares her life to the title toy structure in what play by Henrik Ibsen?",
+            "answer": "<b><u>A Doll’s House</u></b>",
+            "updatedAt": "2023-10-17T16:51:00.938Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "number": 3,
+            "answer_sanitized": "A Doll's House",
+            "question_sanitized": "The protagonist of this play is forbidden to eat sweets, but still sneaks macaroons behind one character's back. That character also calls the protagonist several nicknames such as \"little squirrel\" and \"little skylark\". The protagonist of this play dances the Tarantella, and receives a love confession from the syphilis inflicted (*) Dr. Rank. Krogstad blackmails the protagonist of this play for illegally taking out a loan, and it ends with the protagonist slamming the door on her husband Torvald. For 10 points, Nora Helmer compares her life to the title toy structure in what play by Henrik Ibsen?"
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d90b4",
+            "question": "<b>One character in this play is chastised after spending three weeks making Christmas decorations. That character, nicknamed \"little squirrel\" and \"skylark,\" is forbidden from eating macaroons. Another character in this play mails two cards with black crosses on them to announce his self-diagnosis of spinal syphilis. This play ends with a husband musing on \"The most wonderful thing of all,\" followed by a (*)</b> door slam. Dr. Rank is a character in this play, and another character in this play is blackmailed by Krogstad for forging her dead father’s signature to fund a vacation to Italy. For 10 points, name this play where Nora Helmer leaves Torvald because she feels that she is trapped in the title structure, written by Henrik Ibsen.",
+            "answer": "A <b><u>Doll’s House</u></b> [or <b><u>Et dukkehjem</u></b>]",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d90b3",
+                "name": "3",
+                "number": 3
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.372Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 1,
+            "answer_sanitized": "A Doll's House [or Et dukkehjem]",
+            "question_sanitized": "One character in this play is chastised after spending three weeks making Christmas decorations. That character, nicknamed \"little squirrel\" and \"skylark,\" is forbidden from eating macaroons. Another character in this play mails two cards with black crosses on them to announce his self-diagnosis of spinal syphilis. This play ends with a husband musing on \"The most wonderful thing of all,\" followed by a (*) door slam. Dr. Rank is a character in this play, and another character in this play is blackmailed by Krogstad for forging her dead father's signature to fund a vacation to Italy. For 10 points, name this play where Nora Helmer leaves Torvald because she feels that she is trapped in the title structure, written by Henrik Ibsen."
+        },
+        {
+            "_id": "62eeaca03c2fca34d39ed7cc",
+            "question": "<b>This play ends as “hope flashes across” a character’s face before he asks “the most wonderful thing of all?” One character in this play tries to distract her husband from opening a letter by dancing the tarantella. Two cards with black crosses on them in this play signal Dr. Rank’s forthcoming death. A “morally sick” character in this work (*)</b> blackmails a couple over an illegal loan so they could tour Italy; that character is the bank teller Krogstad. This play ends as a door slams, representing a woman walking out on her abrasive husband Torvald. Nora Helmer appears in, for 10 points, what play by Henrik Ibsen?",
+            "answer": "A <b><u>Doll’s House</u></b> [or Et <b><u>Dukkehjem</u></b>]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62eeaca03c2fca34d39ed7bd",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62eeaca03c2fca34d39ed7bc",
+                "name": "2020-2021 Matt Cvijanovich Memorial Tournament",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.287Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 15,
+            "answer_sanitized": "A Doll's House [or Et Dukkehjem]",
+            "question_sanitized": "This play ends as \"hope flashes across\" a character's face before he asks \"the most wonderful thing of all?\" One character in this play tries to distract her husband from opening a letter by dancing the tarantella. Two cards with black crosses on them in this play signal Dr. Rank's forthcoming death. A \"morally sick\" character in this work (*) blackmails a couple over an illegal loan so they could tour Italy; that character is the bank teller Krogstad. This play ends as a door slams, representing a woman walking out on her abrasive husband Torvald. Nora Helmer appears in, for 10 points, what play by Henrik Ibsen?"
+        },
+        {
+            "_id": "63080c092e43e86a5be1a982",
+            "question": "<b>A character in this play fell ill after a year of overworking himself and was sent to spend a year recuperating in Italy just after the birth of his son Ivar. Another character in this play is called a “spendthrift” by both her husband and her old friend Christine Linde on Christmas Eve. The protagonist of this play is blackmailed for forging a signature on a fraudulent (*)</b> loan by the former bank employee Krogstad. The sound of a shutting door ends, for 10 points, what play about Torvald and Nora Helmer’s doomed marriage by Henrik Ibsen?",
+            "answer": "A <b><u>Doll’s House</u></b> [or Et <b><u>dukkehjem</u></b>]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "63080c092e43e86a5be1a96f",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63080c092e43e86a5be1a8ca",
+                "name": "2020 LONE STAR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 19,
+            "answer_sanitized": "A Doll's House [or Et dukkehjem]",
+            "question_sanitized": "A character in this play fell ill after a year of overworking himself and was sent to spend a year recuperating in Italy just after the birth of his son Ivar. Another character in this play is called a \"spendthrift\" by both her husband and her old friend Christine Linde on Christmas Eve. The protagonist of this play is blackmailed for forging a signature on a fraudulent (*) loan by the former bank employee Krogstad. The sound of a shutting door ends, for 10 points, what play about Torvald and Nora Helmer's doomed marriage by Henrik Ibsen?"
+        },
+        {
+            "_id": "630144195c4c3a62fc390081",
+            "question": "<b>A character in this play says that she had never “talked seriously” with her husband despite being married to him for eight years. That character in this play is called a “little skylark” by her husband, who bars her from buying macaroons. A man with “tuberculosis of the spine” watches a character in this play rehearse the (*)</b> tarantella. In this play, a letter marked with a black cross signifies the impending death by syphilis of Dr. Rank. A woman is blackmailed by Krogstad after she forges her father’s signature on a loan in this play, which ends with its title character slamming the door on her husband Torvald. For 10 points, name this play about Nora Helmer by Henrik Ibsen.",
+            "answer": "A <b><u>Doll’s House</u></b> [or Et <b><u>dukkehjem</u></b>]",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc39007e",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "subcategory": "European Literature",
+            "number": 3,
+            "answer_sanitized": "A Doll's House [or Et dukkehjem]",
+            "question_sanitized": "A character in this play says that she had never \"talked seriously\" with her husband despite being married to him for eight years. That character in this play is called a \"little skylark\" by her husband, who bars her from buying macaroons. A man with \"tuberculosis of the spine\" watches a character in this play rehearse the (*) tarantella. In this play, a letter marked with a black cross signifies the impending death by syphilis of Dr. Rank. A woman is blackmailed by Krogstad after she forges her father's signature on a loan in this play, which ends with its title character slamming the door on her husband Torvald. For 10 points, name this play about Nora Helmer by Henrik Ibsen."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b529ef",
+            "question": "<b>The name of this play partially titles Claire Bloom’s memoir about her relationship with ex-husband Philip Roth. In this play, the main character is affectionately called a little squirrel by her husband; that woman dances the tarantella as a distraction and is sent cards with black crosses in the mail by the syphilitic (*)</b> Dr. Rank. This play ends as the protagonist, a childhood friend of Christine Linde, slams a door. Krogstad blackmails the protagonist of this play after her husband, Torvald, fires him from his job at the bank. For 10 points, name this play about Nora Helmer, written by Henrik Ibsen.",
+            "answer": "A <b><u>Doll’s House</u></b> [accept Leaving a <b><u>Doll’s House</u></b>]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b529ec",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.386Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 3,
+            "answer_sanitized": "A Doll's House [accept Leaving a Doll's House]",
+            "question_sanitized": "The name of this play partially titles Claire Bloom's memoir about her relationship with ex-husband Philip Roth. In this play, the main character is affectionately called a little squirrel by her husband; that woman dances the tarantella as a distraction and is sent cards with black crosses in the mail by the syphilitic (*) Dr. Rank. This play ends as the protagonist, a childhood friend of Christine Linde, slams a door. Krogstad blackmails the protagonist of this play after her husband, Torvald, fires him from his job at the bank. For 10 points, name this play about Nora Helmer, written by Henrik Ibsen."
+        },
+        {
+            "_id": "62f743b20e8b632d5cf140ef",
+            "question": "<b>In the final scene of this play, the protagonist says that she has survived by “performing tricks” all her life. Another character in this play, Mrs. Linde, explains that she had to care for her sick mother and brothers. The protagonist of this play (*)</b> borrowed money from a man called “morally sick” by Dr. Rank, Krogstad, in order to finance a trip to Italy, and is blackmailed by Krogstad so he can keep his job at the bank where the protagonist’s husband, Torvald, works. For 10 points, name this play that ends with Nora Helmer slamming the door behind her, written by Henrik Ibsen.",
+            "answer": "<b><u>A Doll’s House</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62f743b20e8b632d5cf140e7",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62f743b20e8b632d5cf13fe4",
+                "name": "2018 MBAT",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.425Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 8,
+            "answer_sanitized": "A Doll's House",
+            "question_sanitized": "In the final scene of this play, the protagonist says that she has survived by \"performing tricks\" all her life. Another character in this play, Mrs. Linde, explains that she had to care for her sick mother and brothers. The protagonist of this play (*) borrowed money from a man called \"morally sick\" by Dr. Rank, Krogstad, in order to finance a trip to Italy, and is blackmailed by Krogstad so he can keep his job at the bank where the protagonist's husband, Torvald, works. For 10 points, name this play that ends with Nora Helmer slamming the door behind her, written by Henrik Ibsen."
+        },
+        {
+            "_id": "639f7290036417219c961c70",
+            "question": "<b>In an alternate ending to this play, a character is led to her children, after which she collapses, and the curtain falls down. In this play’s first scene, a character is called “Miss Sweet Tooth” by her husband for eating forbidden sweets. In this play, a tarantella-dancing character shocks (*)</b> Kristine Linde because she knows of Dr. Rank’s inherited syphilis. Throughout this play, the protagonist is blackmailed by Krogstad for having once committed a forgery. For 10 points, name this Henrik Ibsen play in which Nora Helmer leaves her husband, Torvald.",
+            "answer": "A <b><u>Doll’s House</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "639f7290036417219c961c69",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "639f7290036417219c961c3e",
+                "name": "2017 RMBCT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.504Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "A Doll's House",
+            "question_sanitized": "In an alternate ending to this play, a character is led to her children, after which she collapses, and the curtain falls down. In this play's first scene, a character is called \"Miss Sweet Tooth\" by her husband for eating forbidden sweets. In this play, a tarantella-dancing character shocks (*) Kristine Linde because she knows of Dr. Rank's inherited syphilis. Throughout this play, the protagonist is blackmailed by Krogstad for having once committed a forgery. For 10 points, name this Henrik Ibsen play in which Nora Helmer leaves her husband, Torvald."
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31b99",
+            "question": "<b>A character in this play says he is on “tenterhooks” in anticipation for tomorrow’s ball. The central character of this play is juxtaposed against the childless and widowed Mrs. Linde. A black cross on a calling card will indicate that a doctor’s death is imminent in this play. A character in this play wishes “To be free. Absolutely free.” This can occur after she ensures the bank still employs the morally questionable (*)</b> Krogstad. A trip to Italy was financed by a forged signature in of this play and causes the main actions in it. For 10 points, name this play in which Nora slams the door on Torvald that was written by Henrik Ibsen.",
+            "answer": "<b><u>A Doll’s House</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31b90",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.494Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 9,
+            "answer_sanitized": "A Doll's House",
+            "question_sanitized": "A character in this play says he is on \"tenterhooks\" in anticipation for tomorrow's ball. The central character of this play is juxtaposed against the childless and widowed Mrs. Linde. A black cross on a calling card will indicate that a doctor's death is imminent in this play. A character in this play wishes \"To be free. Absolutely free.\" This can occur after she ensures the bank still employs the morally questionable (*) Krogstad. A trip to Italy was financed by a forged signature in of this play and causes the main actions in it. For 10 points, name this play in which Nora slams the door on Torvald that was written by Henrik Ibsen."
+        },
+        {
+            "_id": "63a5146d0af62c6119349638",
+            "question": "<b>This play opens with a porter delivering a christmas tree, and this play features a man who refers to his wife as a “little squirrel.” One character in this play is dying of “tuberculosis of the spine,” a euphemism for syphilis. Near the end of this play’s second act, a woman in an Italian costume dances the tarantella to distract another character from (*)</b> opening his locked letterbox, which contains a letter from a bank employee revealing the protagonist’s forgery of her father’s signature. This play ends with the sound of a door slamming as the main character leaves her family. For 10 points, name this play featuring Nora Helmer by Henrik Ibsen.",
+            "answer": "A <b><u>Doll</u></b>’s <b><u>House</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "63a5146d0af62c6119349637",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "63a5146d0af62c61193495bb",
+                "name": "2014 Maryland Spring",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.499Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 1,
+            "answer_sanitized": "A Doll's House",
+            "question_sanitized": "This play opens with a porter delivering a christmas tree, and this play features a man who refers to his wife as a \"little squirrel.\" One character in this play is dying of \"tuberculosis of the spine,\" a euphemism for syphilis. Near the end of this play's second act, a woman in an Italian costume dances the tarantella to distract another character from (*) opening his locked letterbox, which contains a letter from a bank employee revealing the protagonist's forgery of her father's signature. This play ends with the sound of a door slamming as the main character leaves her family. For 10 points, name this play featuring Nora Helmer by Henrik Ibsen."
+        },
+        {
+            "_id": "62fdc240c76481561474a6e1",
+            "question": "<b>One character in this play claims that “nearly all young criminals have had lying mothers,” and is himself lied to when he asks his wife if she ate any macaroons. This play’s character of Dr. Rank is dying of syphilis, and Christine Linde used to be in love with (*)</b> Krogstad, who blackmails the protagonist to save his job at the bank before ultimately burning the incriminating loan documents. This play’s protagonist forged her father’s signature to pay for treatment for her husband Torvald. For 10 points, identify this play which ends with Nora Helmer slamming a door, written by Henrik Ibsen.",
+            "answer": "A <b><u>Doll</u></b>’s<b><u> House</u></b> (or Et <b><u>Dukkehjem</u></b>)",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a6da",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a490",
+                "name": "2013 LIST",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.419Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "A Doll's House (or Et Dukkehjem)",
+            "question_sanitized": "One character in this play claims that \"nearly all young criminals have had lying mothers,\" and is himself lied to when he asks his wife if she ate any macaroons. This play's character of Dr. Rank is dying of syphilis, and Christine Linde used to be in love with (*) Krogstad, who blackmails the protagonist to save his job at the bank before ultimately burning the incriminating loan documents. This play's protagonist forged her father's signature to pay for treatment for her husband Torvald. For 10 points, identify this play which ends with Nora Helmer slamming a door, written by Henrik Ibsen."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a93f",
+            "question": "<b>This play's author created an alternate German ending which he called a \"barbaric outrage\" in which the protagonist faints after being made to see her children. One character in this play uses cards with black crosses to announce his coming death from tuberculosis of the spine; that character is (*)</b> Dr. Rank. The protagonist had financed a trip to Italy by borrowing money from the lover of Ms. Linde and that man, Krogstad, had tried to obtain a bank position through blackmail. For 10 points, Nora Helmer discovers her husband's true personality and leaves the title construct in what play by Henrik Ibsen?",
+            "answer": "A <u>Doll's House</u> (or <u>Et dukkehjem</u>)",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a937",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 8,
+            "answer_sanitized": "A Doll's House (or Et dukkehjem)",
+            "question_sanitized": "This play's author created an alternate German ending which he called a \"barbaric outrage\" in which the protagonist faints after being made to see her children. One character in this play uses cards with black crosses to announce his coming death from tuberculosis of the spine; that character is (*) Dr. Rank. The protagonist had financed a trip to Italy by borrowing money from the lover of Ms. Linde and that man, Krogstad, had tried to obtain a bank position through blackmail. For 10 points, Nora Helmer discovers her husband's true personality and leaves the title construct in what play by Henrik Ibsen?"
+        },
+        {
+            "_id": "63d895987a0d8ea074be7704",
+            "question": "<b>One character in this play compares herself to a “shipwrecked woman clinging to a spar,” and that character later admits to not believe in miracles anymore. Before that, the protagonist of this play eats some macaroons and causes one character to grow angry after she dances the (*)</b> tarantella in front of Dr. Rank. After the central character, a “little skylark,” is discovered to have forged a signature, she slams the door in front of Torvald. For 10 points, name this play about Nora Helmer written by Henrik Ibsen.",
+            "answer": "<i><b><u>A Doll’s House</u></b></i> (or <i>A</i> <i><b><u>Doll House</u></b></i> or <i>Et</i> <i><b><u>dukkehjem</u></b></i>)",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "63d895987a0d8ea074be76f6",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63d895987a0d8ea074be769f",
+                "name": "2012 BDAT",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.560Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 14,
+            "answer_sanitized": "A Doll's House (or A Doll House or Et dukkehjem)",
+            "question_sanitized": "One character in this play compares herself to a \"shipwrecked woman clinging to a spar,\" and that character later admits to not believe in miracles anymore. Before that, the protagonist of this play eats some macaroons and causes one character to grow angry after she dances the (*) tarantella in front of Dr. Rank. After the central character, a \"little skylark,\" is discovered to have forged a signature, she slams the door in front of Torvald. For 10 points, name this play about Nora Helmer written by Henrik Ibsen."
+        }
+    ],
+    "bonuses": [
+        {
+            "_id": "68b2ff0d8940d9f7c563a1e7",
+            "leadin": "In Act Three of this play, the protagonist tells her husband that throughout their eight-year marriage, they had “never exchanged a word on any serious subject”. For 10 points each:",
+            "leadin_sanitized": "In Act Three of this play, the protagonist tells her husband that throughout their eight-year marriage, they had \"never exchanged a word on any serious subject\". For 10 points each:",
+            "parts": [
+                "Name this unintentionally feminist Scandinavian play about the main character’s marriage to the bank manager Torvald.",
+                "<i>A Doll’s House</i> was written by this Norwegian playwright who collaborated with Edvard Grieg (“GREEG”) on <i>Peer Gynt</i>.",
+                "In this later Ibsen play, Dr. Stockmann’s house is attacked by the townspeople after he discovers that the local spa is contaminated."
+            ],
+            "parts_sanitized": [
+                "Name this unintentionally feminist Scandinavian play about the main character's marriage to the bank manager Torvald.",
+                "A Doll's House was written by this Norwegian playwright who collaborated with Edvard Grieg (\"GREEG\") on Peer Gynt.",
+                "In this later Ibsen play, Dr. Stockmann's house is attacked by the townspeople after he discovers that the local spa is contaminated."
+            ],
+            "answers": [
+                "<i>A</i> <i><b><u>Doll’s House</u></b></i> [or <i>A</i> <i><b><u>Doll House</u></b></i> or <i><b><u>Et dukkehjem</u></b></i>]",
+                "Henrik Johan <b><u>Ibsen</u></b>",
+                "<i>An</i> <i><b><u>Enemy of the People</u></b></i> [or <i><b><u>En folkenfiende</u></b></i>]"
+            ],
+            "answers_sanitized": [
+                "A Doll's House [or A Doll House or Et dukkehjem]",
+                "Henrik Johan Ibsen",
+                "An Enemy of the People [or En folkenfiende]"
+            ],
+            "updatedAt": "2025-08-30T13:39:25.963Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "difficultyModifiers": [
+                "m",
+                "e",
+                "h"
+            ],
+            "number": 16,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b2ff0d8940d9f7c563a1c2",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "68b2ff0c8940d9f7c563a115",
+                "name": "2024 Satellite",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "676f7237f56e0dff73abebaf",
+            "leadin": "Answer the following about violence in Henrik Ibsen’s plays, for 10 points each:",
+            "leadin_sanitized": "Answer the following about violence in Henrik Ibsen's plays, for 10 points each:",
+            "parts": [
+                "This wife of George Tesman kills herself with a pistol from her father. This title character of a play burns Eilert’s manuscript shortly before committing suicide, to secure her husband’s job prospects.",
+                "At the end of this Ibsen play, Nora Helmer violently slams the door on her abusive and controlling husband Torvald.",
+                "At the end of Ibsen’s<i> When We Dead Awaken</i>, Arnold and Irene die in one of these events. A nun says “Pax vobiscum!” after witnessing their deaths during one of these events."
+            ],
+            "parts_sanitized": [
+                "This wife of George Tesman kills herself with a pistol from her father. This title character of a play burns Eilert's manuscript shortly before committing suicide, to secure her husband's job prospects.",
+                "At the end of this Ibsen play, Nora Helmer violently slams the door on her abusive and controlling husband Torvald.",
+                "At the end of Ibsen's When We Dead Awaken, Arnold and Irene die in one of these events. A nun says \"Pax vobiscum!\" after witnessing their deaths during one of these events."
+            ],
+            "answers": [
+                "<b><u>Hedda</u></b> Gabler [prompt on <u>Gabler</u> alone, prompt on <u>Tesman</u>]",
+                "<i> A</i> <i><b><u>Doll’s House</u> </b></i>",
+                "<b><u>avalanche</u></b>s"
+            ],
+            "answers_sanitized": [
+                "Hedda Gabler [prompt on Gabler alone, prompt on Tesman]",
+                "A Doll's House",
+                "avalanches"
+            ],
+            "updatedAt": "2024-12-28T03:36:23.190Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Drama",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "difficultyModifiers": [
+                "m",
+                "e",
+                "h"
+            ],
+            "number": 5,
+            "difficulty": 3,
+            "packet": {
+                "_id": "676f7237f56e0dff73abeb96",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "676f7233f56e0dff73abea76",
+                "name": "2023 SWAMP",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "64c4601ce6811c453d40ddb2",
+            "leadin": "This character is compared to a singing skylark and a rummaging squirrel before being called “a little bird [that’s] always spending [its] money… a spendthrift.” For 10 points each:",
+            "parts": [
+                "Name this character in a Henrik Ibsen play who forges her father’s signature after he dies, which Krogstad later uses to blackmail her.",
+                "At the end of the play in which she appears, Nora claims that she has been living like a “frail and fragile” one of these toys, a “House” for which titles the play.",
+                "It’s not playing an instrument, but Nora distracts her husband Torvald from reading a letter from Krogstad by doing this specific action. Torvald cries out “not so violent” as Nora performs this action with “increasing wildness.”"
+            ],
+            "answers": [
+                "<b><u>Nora</u></b> Helmer [prompt on <u>Helmer</u>]",
+                "<b><u>doll</u></b>s [accept<i> A</i> <i><b><u>Doll</u></b></i>’s<i> House</i>]",
+                "dancing the <b><u>tarantella</u></b> [prompt on <u>dance</u> or <u>dancing</u>]"
+            ],
+            "alternate_subcategory": "Drama",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40dd95",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.608Z",
+            "difficulty": 3,
+            "number": 9,
+            "answers_sanitized": [
+                "Nora Helmer [prompt on Helmer]",
+                "dolls [accept A Doll's House]",
+                "dancing the tarantella [prompt on dance or dancing]"
+            ],
+            "leadin_sanitized": "This character is compared to a singing skylark and a rummaging squirrel before being called \"a little bird [that's] always spending [its] money... a spendthrift.\" For 10 points each:",
+            "parts_sanitized": [
+                "Name this character in a Henrik Ibsen play who forges her father's signature after he dies, which Krogstad later uses to blackmail her.",
+                "At the end of the play in which she appears, Nora claims that she has been living like a \"frail and fragile\" one of these toys, a \"House\" for which titles the play.",
+                "It's not playing an instrument, but Nora distracts her husband Torvald from reading a letter from Krogstad by doing this specific action. Torvald cries out \"not so violent\" as Nora performs this action with \"increasing wildness.\""
+            ],
+            "difficultyModifiers": [
+                "m",
+                "e",
+                "h"
+            ]
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52241",
+            "leadin": "The protagonist of this story, who also appears in \"Her First Ball,\" stammers \"Isn't life, isn't life\" at its end to her brother Laurie, who replies \"Isn't it, darling?\" For 10 points each:",
+            "parts": [
+                "Name this story in which Laura Sheridan delivers a basket of food from the title event to the Scott family after Mr. Scott is thrown off his horse and dies.",
+                "This New Zealander wrote \"Bliss\" and \"The Garden Party.\"",
+                "The Burnells invite the Kelveys to their house to see one of these objects gifted to them in another Mansfield story. Lu Xun 's essay \"What Happens After Nora Leaves Home?\" is about a Henrik Ibsen play titled for one."
+            ],
+            "answers": [
+                "\"The <b><u>Garden Party</u></b>\" [or \"The <b><u>Garden-Party</u></b>\"]",
+                "Katherine <b><u>Mansfield</u></b> [or Katherine (Mansfield) <b><u>Beauchamp</u></b>; or Katherine <b><u>Murry</u></b>; or Lili <b><u>Heron</u></b>]",
+                "a <b><u>dollhouse</u></b> [or \"The <b><u>Doll's House</u></b>\"; or A <b><u>Doll's House</u></b>; prompt on <u>house</u>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52224",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b521a8",
+                "name": "2019 ATHENA II",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2025-05-07T04:48:33.071Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 9,
+            "answers_sanitized": [
+                "\"The Garden Party\" [or \"The Garden-Party\"]",
+                "Katherine Mansfield [or Katherine (Mansfield) Beauchamp; or Katherine Murry; or Lili Heron]",
+                "a dollhouse [or \"The Doll's House\"; or A Doll's House; prompt on house]"
+            ],
+            "leadin_sanitized": "The protagonist of this story, who also appears in \"Her First Ball,\" stammers \"Isn't life, isn't life\" at its end to her brother Laurie, who replies \"Isn't it, darling?\" For 10 points each:",
+            "parts_sanitized": [
+                "Name this story in which Laura Sheridan delivers a basket of food from the title event to the Scott family after Mr. Scott is thrown off his horse and dies.",
+                "This New Zealander wrote \"Bliss\" and \"The Garden Party.\"",
+                "The Burnells invite the Kelveys to their house to see one of these objects gifted to them in another Mansfield story. Lu Xun 's essay \"What Happens After Nora Leaves Home?\" is about a Henrik Ibsen play titled for one."
+            ]
+        },
+        {
+            "_id": "62edc1ba974521c293e495cc",
+            "leadin": "A character in this work dances the Tarantella with her husband Torvald. For 10 points each:",
+            "parts": [
+                "Name this play in which Krogstad blackmails Nora Helmer for taking a loan.",
+                "A Doll’s House was written by this Norwegian playwright. He also wrote about Eilert Lovborg’s manuscript being incinerated in Hedda Gabler.",
+                "This Ibsen play sees Oswald have an unknowingly incestuos relationship with Regina. He also confesses to his mother that he suffers from syphilis and asks to be euthanized."
+            ],
+            "answers": [
+                "<b><u>A Doll’s House</u></b>",
+                "Henrik <b><u>Ibsen</u></b>",
+                "<b><u>Ghosts</u></b> [accept <b><u>Gengangere</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62edc1ba974521c293e495b7",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "62edc1ba974521c293e493ca",
+                "name": "2018 Glasgow Scottie",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.274Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 1,
+            "answers_sanitized": [
+                "A Doll's House",
+                "Henrik Ibsen",
+                "Ghosts [accept Gengangere]"
+            ],
+            "leadin_sanitized": "A character in this work dances the Tarantella with her husband Torvald. For 10 points each:",
+            "parts_sanitized": [
+                "Name this play in which Krogstad blackmails Nora Helmer for taking a loan.",
+                "A Doll's House was written by this Norwegian playwright. He also wrote about Eilert Lovborg's manuscript being incinerated in Hedda Gabler.",
+                "This Ibsen play sees Oswald have an unknowingly incestuos relationship with Regina. He also confesses to his mother that he suffers from syphilis and asks to be euthanized."
+            ]
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a5459",
+            "leadin": "The protagonist of this play convinces a character to “die beautifully” and is pressured by Judge Brack concerning the cause of that death. For 10 points each:",
+            "answers": [
+                "<i><b><u>Hedda Gabler</u></b></i>",
+                "<i><b><u>A Doll’s House</u></b></i>",
+                "<b><u>Dr. Rank</u></b>"
+            ],
+            "parts": [
+                "Name this play in which the title character commits suicide after burning Lovborg’s manuscript.",
+                "In this other play by Henrik Ibsen, the protagonist Nora leaves and slams the door on her husband Torvald, after proclaiming that she does not “believe any longer in wonderful things happening.”",
+                "In <i>A Doll’s House</i>, this character places two cards with a black cross over the name in a mailbox, after confessing his love for Nora and revealing that he is dying of “tuberculosis of the spine.”"
+            ],
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a5431",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a532e",
+                "name": "2017 GSAC",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-01T23:58:00.570Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 19,
+            "answers_sanitized": [
+                "Hedda Gabler",
+                "A Doll's House",
+                "Dr. Rank"
+            ],
+            "leadin_sanitized": "The protagonist of this play convinces a character to \"die beautifully\" and is pressured by Judge Brack concerning the cause of that death. For 10 points each:",
+            "parts_sanitized": [
+                "Name this play in which the title character commits suicide after burning Lovborg's manuscript.",
+                "In this other play by Henrik Ibsen, the protagonist Nora leaves and slams the door on her husband Torvald, after proclaiming that she does not \"believe any longer in wonderful things happening.\"",
+                "In A Doll's House, this character places two cards with a black cross over the name in a mailbox, after confessing his love for Nora and revealing that he is dying of \"tuberculosis of the spine.\""
+            ],
+            "values": [
+                10,
+                10,
+                10
+            ]
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d1f6",
+            "leadin": "All three acts of this play have the same setting--a room furnished “comfortably and tastefully, but not decoratively.” For 10 points each:",
+            "parts": [
+                "Name this realist play that famously ends with the protagonist slamming the door in her husband Torvald’s face.",
+                "This Norwegian playwright scandalized audiences with his play A Doll’s House.",
+                "Nora gets into her legal difficulties after forging this character’s signature on a bank loan to take Torvald to Italy. Nora complains that both Torvald and this character treated her like she was living in a doll’s house."
+            ],
+            "answers": [
+                "A <b><u>Doll’s House</u></b> [or <b><u>Et</u></b> <b><u>dukkehjem</u></b>]",
+                "Henrik <b><u>Ibsen</u></b>",
+                "her <b><u>father</u></b> [or Mr. <b><u>Helmer</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d1d7",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d1ac",
+                "name": "2015 BISB",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 10,
+            "answers_sanitized": [
+                "A Doll's House [or Et dukkehjem]",
+                "Henrik Ibsen",
+                "her father [or Mr. Helmer]"
+            ],
+            "leadin_sanitized": "All three acts of this play have the same setting--a room furnished \"comfortably and tastefully, but not decoratively.\" For 10 points each:",
+            "parts_sanitized": [
+                "Name this realist play that famously ends with the protagonist slamming the door in her husband Torvald's face.",
+                "This Norwegian playwright scandalized audiences with his play A Doll's House.",
+                "Nora gets into her legal difficulties after forging this character's signature on a bank loan to take Torvald to Italy. Nora complains that both Torvald and this character treated her like she was living in a doll's house."
+            ]
+        },
+        {
+            "_id": "62f745d63ec41269ea99139f",
+            "leadin": "Answer some questions about the movies of Woody Allen, for 10 points each:",
+            "parts": [
+                "Allen’s Love and Death heavily parodies the literature of this modern day country. Pierre Bezhukov concocts a plan to assassinate Napoleon in War and Peace, a novel by Leo Tolstoy, who was a native of this country.",
+                "Along with F. Scott Fitzgerald, the protagonist of Allen’s Midnight in Paris also meets this author, whose real life works include The Killers and A Moveable Feast.",
+                "The title character of Allen’s Hannah and Her Sisters plays the lead role in this Henrik Ibsen play. This play ends with a famous door slam as Nora decides to leave her husband, Torvald."
+            ],
+            "answers": [
+                "<b><u>Russia</u></b> [do not accept “USSR”]",
+                "Ernest <b><u>Hemingway</u></b>",
+                "A <b><u>Doll’s House</u></b> [or <b><u>Et dukkehjem</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62f745d63ec41269ea991389",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "62f745d63ec41269ea99119c",
+                "name": "2015 BASK",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.434Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 2,
+            "answers_sanitized": [
+                "Russia [do not accept \"USSR\"]",
+                "Ernest Hemingway",
+                "A Doll's House [or Et dukkehjem]"
+            ],
+            "leadin_sanitized": "Answer some questions about the movies of Woody Allen, for 10 points each:",
+            "parts_sanitized": [
+                "Allen's Love and Death heavily parodies the literature of this modern day country. Pierre Bezhukov concocts a plan to assassinate Napoleon in War and Peace, a novel by Leo Tolstoy, who was a native of this country.",
+                "Along with F. Scott Fitzgerald, the protagonist of Allen's Midnight in Paris also meets this author, whose real life works include The Killers and A Moveable Feast.",
+                "The title character of Allen's Hannah and Her Sisters plays the lead role in this Henrik Ibsen play. This play ends with a famous door slam as Nora decides to leave her husband, Torvald."
+            ]
+        },
+        {
+            "_id": "62fdc23fc76481561474a059",
+            "leadin": "One of his characters, Halvard Solness, dies after he attaches a garland to a tower. For 10 points each:",
+            "parts": [
+                "Name this Norwegian playwright of The Master Builder and a work in which the wife of Jurgen Tesman commits suicide, Hedda Gabler.",
+                "Henrik Ibsen also wrote this play, in which Krogstad writes a letter about the forgery of a character who, in the end, slams the door and leaves her wedding ring behind, ending Torvald’s marriage to Nora Helmer.",
+                "This other Ibsen play opens with a dinner party hosted by Hakon Werle, whose son Gregors gradually discovers truths in the Ekdal family. It ends with Hedvig using the pistol to shoot himself rather the title animal."
+            ],
+            "answers": [
+                "Henrik Johan <b><u>Ibsen</u></b>",
+                "A <b><u>Doll’s House</u></b> [accept <b><u>Et dukkehjem</u></b>]",
+                "The <b><u>Wild Duck</u></b> [accept <b><u>Vildanden</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62fdc23fc76481561474a034",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.745Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 15,
+            "answers_sanitized": [
+                "Henrik Johan Ibsen",
+                "A Doll's House [accept Et dukkehjem]",
+                "The Wild Duck [accept Vildanden]"
+            ],
+            "leadin_sanitized": "One of his characters, Halvard Solness, dies after he attaches a garland to a tower. For 10 points each:",
+            "parts_sanitized": [
+                "Name this Norwegian playwright of The Master Builder and a work in which the wife of Jurgen Tesman commits suicide, Hedda Gabler.",
+                "Henrik Ibsen also wrote this play, in which Krogstad writes a letter about the forgery of a character who, in the end, slams the door and leaves her wedding ring behind, ending Torvald's marriage to Nora Helmer.",
+                "This other Ibsen play opens with a dinner party hosted by Hakon Werle, whose son Gregors gradually discovers truths in the Ekdal family. It ends with Hedvig using the pistol to shoot himself rather the title animal."
+            ]
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe95d",
+            "leadin": "In this play, Christine Linde is hired at a bank after Krogstad is fired, who later delivers a letter containing details of a forgery. For 10 points each:",
+            "parts": [
+                "Name this play in which Nora forges a loan from her father so that she could afford a trip to Italy when her husband Torvald was sick.",
+                "A Doll’s House is a work of this Norwegian playwright, who wrote about Eilert Lovborg’s suicide in Hedda Gabler.",
+                "In this Ibsen play, Dr. Thomas Stockmann discovers waste contaminating the town’s baths, but his attempts to publicize his findings lead to his being labeled the title designation."
+            ],
+            "answers": [
+                "A <b><u>Doll’s House</u></b> [accept Et <b><u>dukkehjem</u></b>]",
+                "Henrik Johan <b><u>Ibsen</u></b>",
+                "An <b><u>Enemy of the People</u></b>"
+            ],
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe937",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe7b3",
+                "name": "2013 GSAC",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.491Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 17,
+            "answers_sanitized": [
+                "A Doll's House [accept Et dukkehjem]",
+                "Henrik Johan Ibsen",
+                "An Enemy of the People"
+            ],
+            "leadin_sanitized": "In this play, Christine Linde is hired at a bank after Krogstad is fired, who later delivers a letter containing details of a forgery. For 10 points each:",
+            "parts_sanitized": [
+                "Name this play in which Nora forges a loan from her father so that she could afford a trip to Italy when her husband Torvald was sick.",
+                "A Doll's House is a work of this Norwegian playwright, who wrote about Eilert Lovborg's suicide in Hedda Gabler.",
+                "In this Ibsen play, Dr. Thomas Stockmann discovers waste contaminating the town's baths, but his attempts to publicize his findings lead to his being labeled the title designation."
+            ]
+        }
+    ]
+}

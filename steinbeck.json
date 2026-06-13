@@ -1,0 +1,557 @@
+{
+    "tossups": [
+        {
+            "_id": "69db1d8e4eb60d043c821bbb",
+            "question": "<b>This author wrote about a man called Shark Wicks who deceives his neighbors into thinking he was incredibly wealthy in </b><i><b>The Pastures of Heaven</b></i><b>. In one work by this author, he tries to save his boat from Hurricane Donna before leaving on a road trip. That work is </b><i><b>Travels with </b></i><b>(*)</b> <i>Charley</i>. In one work, this author compared the twins Caleb and Aaron to Cain and Abel. In that same work, he detailed the histories of the Hamilton and Trask families. In another work set in the Salinas Valley, this author chronicled the friendship between George and Lennie. For ten points, name this author of <i>East of Eden</i>, <i>Of Mice and Men</i>, and <i>The Grapes of Wrath</i>.",
+            "question_sanitized": "This author wrote about a man called Shark Wicks who deceives his neighbors into thinking he was incredibly wealthy in The Pastures of Heaven. In one work by this author, he tries to save his boat from Hurricane Donna before leaving on a road trip. That work is Travels with (*) Charley. In one work, this author compared the twins Caleb and Aaron to Cain and Abel. In that same work, he detailed the histories of the Hamilton and Trask families. In another work set in the Salinas Valley, this author chronicled the friendship between George and Lennie. For ten points, name this author of East of Eden, Of Mice and Men, and The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b> [accept John Ernst <b><u>Steinbeck</u></b>, Jr.]",
+            "answer_sanitized": "John Steinbeck [accept John Ernst Steinbeck, Jr.]",
+            "updatedAt": "2026-04-12T04:20:30.306Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 10,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69db1d8e4eb60d043c821bb1",
+                "name": "10 _The God Emperor_ Defender of The Faith,  Packet_",
+                "number": 10
+            },
+            "set": {
+                "_id": "69db1d8b4eb60d043c821a2d",
+                "name": "2025 GSAC",
+                "year": 2025,
+                "standard": true
+            }
+        },
+        {
+            "_id": "69390702f4e555b63742112e",
+            "question": "<b>A novel by this author features a character who uses chicken blood to fake her own death while setting her house on fire to kill her parents. At the end of a novel by this author, Adam Trask utters “timshel!” to forgive his son Cal. This author described a truck driver swerving to hit a turtle struggling to cross the road in a novel which ends with a (*)</b> starving old man being breastfed by Rose of Sharon. A peach orchard strike is led by the preacher Jim Casy in that novel by this author. For 10 points, name this author who wrote <i>East of Eden</i> and depicted the Joad family in <i>The Grapes of Wrath</i>.",
+            "question_sanitized": "A novel by this author features a character who uses chicken blood to fake her own death while setting her house on fire to kill her parents. At the end of a novel by this author, Adam Trask utters \"timshel!\" to forgive his son Cal. This author described a truck driver swerving to hit a turtle struggling to cross the road in a novel which ends with a (*) starving old man being breastfed by Rose of Sharon. A peach orchard strike is led by the preacher Jim Casy in that novel by this author. For 10 points, name this author who wrote East of Eden and depicted the Joad family in The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b> [or John Ernst <b><u>Steinbeck</u></b>, Jr.]",
+            "answer_sanitized": "John Steinbeck [or John Ernst Steinbeck, Jr.]",
+            "updatedAt": "2025-12-10T05:37:06.840Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69390702f4e555b63742111f",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "69390700f4e555b637420fad",
+                "name": "2024 CALISTO",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338d963ef71fce09df8ef",
+            "question": "<b>This author described collecting marine specimens in </b><i><b>The Log From the Sea of Cortez</b></i><b>. This author made that trip with Ed Ricketts, who inspired the character Doc in a novel that centers on workers in the sardine industry. Another novel by this author describes the story of a turtle crossing a road and getting hit by a truck. That novel ends with a starving man being breastfed by (*)</b> Rose of Sharon. Jim Casy is killed leading a farmer's strike in that novel by this author in which the Joad family moves to California to escape the Dust Bowl. For 10 points, name this author of <i>The Grapes of Wrath</i>.",
+            "question_sanitized": "This author described collecting marine specimens in The Log From the Sea of Cortez. This author made that trip with Ed Ricketts, who inspired the character Doc in a novel that centers on workers in the sardine industry. Another novel by this author describes the story of a turtle crossing a road and getting hit by a truck. That novel ends with a starving man being breastfed by (*) Rose of Sharon. Jim Casy is killed leading a farmer's strike in that novel by this author in which the Joad family moves to California to escape the Dust Bowl. For 10 points, name this author of The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b> [or John Ernst <b><u>Steinbeck</u></b>, Jr.]",
+            "answer_sanitized": "John Steinbeck [or John Ernst Steinbeck, Jr.]",
+            "updatedAt": "2025-03-25T23:14:33.684Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 6,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d963ef71fce09df8e9",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb768051389c667bd1b0",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb768051389c667bd1ae",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>The main characters of this novel have to flee after one of them grabbs onto a young woman’s skirt and is accused of rape after not letting go. One character has his skills complimented after a game of horseshoe. In this novel, Carlson is convinced to have his dog put down and is later gifted a new (*)</b> puppy, whom he shares with another character. After attempting to seduce one of this novel’s protagonists, one character’s wife has her neck broken. George is forced to shoot one of this novel’s characters, who dreams of raising rabbits. For 10 points, name this John Steinbeck novel about Curley and Lennie’s experiences working on a ranch in California.",
+            "answer": "<b><u>Of Mice and Men</u></b>",
+            "updatedAt": "2023-10-17T16:51:02.478Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "Of Mice and Men",
+            "question_sanitized": "The main characters of this novel have to flee after one of them grabbs onto a young woman's skirt and is accused of rape after not letting go. One character has his skills complimented after a game of horseshoe. In this novel, Carlson is convinced to have his dog put down and is later gifted a new (*) puppy, whom he shares with another character. After attempting to seduce one of this novel's protagonists, one character's wife has her neck broken. George is forced to shoot one of this novel's characters, who dreams of raising rabbits. For 10 points, name this John Steinbeck novel about Curley and Lennie's experiences working on a ranch in California."
+        },
+        {
+            "_id": "6466620aecba4f3099064eb4",
+            "question": "<b>A character in this novel is disappointed when he doesn’t have any ketchup to go with his baked beans. The primary antagonist of this novel wears a glove filled with vaseline to keep his hand soft. This novel’s ending is foreshadowed when Carlson convinces the elderly Candy to allow him to shoot his old dog. While (*)</b> Curley is distracted playing horseshoes, one of the protagonists of this novel accidentally strangles his wife. That character, who had always wanted to pet rabbits and “live off the fatta the lan,” is shot by his best friend to prevent him from being lynched at the end of this novel. For 10 points, name this novella about the farm workers George and Lennie, written by John Steinbeck.",
+            "answer": "<i></i> <i><b><u>Of Mice and Men</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064ea9",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.109Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 11,
+            "answer_sanitized": " Of Mice and Men",
+            "question_sanitized": "A character in this novel is disappointed when he doesn't have any ketchup to go with his baked beans. The primary antagonist of this novel wears a glove filled with vaseline to keep his hand soft. This novel's ending is foreshadowed when Carlson convinces the elderly Candy to allow him to shoot his old dog. While (*) Curley is distracted playing horseshoes, one of the protagonists of this novel accidentally strangles his wife. That character, who had always wanted to pet rabbits and \"live off the fatta the lan,\" is shot by his best friend to prevent him from being lynched at the end of this novel. For 10 points, name this novella about the farm workers George and Lennie, written by John Steinbeck."
+        },
+        {
+            "_id": "62ec2b2977063e8d403f0838",
+            "question": "<b>In a novel, this author wrote a chapter from the perspective of crooked car salesmen who sell malfunctioning “jalopies.” In a work subtitled “In Search of America,” this author recounted his journey in a camper he named Rocinante. In a novel by this author, a truck driver deliberately hits a turtle as it crosses a highway. This author wrote a travelogue in which he goes on a road trip with his (*)</b> dog Charley. In a novel by this author, police officers murder the preacher Jim Casy after he attempts to organize a migrant workers union. For 10 points, name this author who detailed the Joad family’s migration to California during the Great Depression in The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f0837",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.296Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "American Literature",
+            "number": 1,
+            "answer_sanitized": "John Steinbeck",
+            "question_sanitized": "In a novel, this author wrote a chapter from the perspective of crooked car salesmen who sell malfunctioning \"jalopies.\" In a work subtitled \"In Search of America,\" this author recounted his journey in a camper he named Rocinante. In a novel by this author, a truck driver deliberately hits a turtle as it crosses a highway. This author wrote a travelogue in which he goes on a road trip with his (*) dog Charley. In a novel by this author, police officers murder the preacher Jim Casy after he attempts to organize a migrant workers union. For 10 points, name this author who detailed the Joad family's migration to California during the Great Depression in The Grapes of Wrath."
+        },
+        {
+            "_id": "63080c092e43e86a5be1a91e",
+            "question": "<b>One character in this novel wears high-heeled boots to make up for his short stature. Two characters in this novel left the town of Weed after one was accused of rape after grabbing a woman’s dress. Characters in this novel include a stable buck whose name comes from the shape of his spine, Crooks, and a character who puts down an aging (*)</b> sheepdog, Carlson. A character in this novel accidentally kills Curley’s wife and has a dream of raising rabbits on a farm with his friend. George and Lennie feature in, for 10 points, what John Steinbeck novel set during the Great Depression?",
+            "answer": "<b><u>Of Mice and Men</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63080c092e43e86a5be1a91d",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63080c092e43e86a5be1a8ca",
+                "name": "2020 LONE STAR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "answer_sanitized": "Of Mice and Men",
+            "question_sanitized": "One character in this novel wears high-heeled boots to make up for his short stature. Two characters in this novel left the town of Weed after one was accused of rape after grabbing a woman's dress. Characters in this novel include a stable buck whose name comes from the shape of his spine, Crooks, and a character who puts down an aging (*) sheepdog, Carlson. A character in this novel accidentally kills Curley's wife and has a dream of raising rabbits on a farm with his friend. George and Lennie feature in, for 10 points, what John Steinbeck novel set during the Great Depression?"
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd6113",
+            "question": "<b>In one chapter of this novel, a car swerves to avoid a turtle in the road, though that turtle is later clipped by a truck. A preacher in this novel is self-described as “lousy with the spirit” but considered an analogue to Jesus, and gives himself up after one character trips a cop chasing Floyd Knowles, who had asked for a (*)</b> written contract. The protagonists of this novel are paid five cents per box while picking peaches as Jim Casy leads a strike outside the farm. Rose of Sharon gives birth to a stillborn baby at the end of, for 10 points, what John Steinbeck novel following the Joad family’s voyage to California during the Dust Bowl?",
+            "answer": "<i>The</i> <i><b><u>Grapes of Wrath</u></b></i>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd6111",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "In one chapter of this novel, a car swerves to avoid a turtle in the road, though that turtle is later clipped by a truck. A preacher in this novel is self-described as \"lousy with the spirit\" but considered an analogue to Jesus, and gives himself up after one character trips a cop chasing Floyd Knowles, who had asked for a (*) written contract. The protagonists of this novel are paid five cents per box while picking peaches as Jim Casy leads a strike outside the farm. Rose of Sharon gives birth to a stillborn baby at the end of, for 10 points, what John Steinbeck novel following the Joad family's voyage to California during the Dust Bowl?"
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52a4f",
+            "question": "<b>This author wrote about local townspeople like Mayor Orden and Dr. Winter resisting invading Nazis in the novel The Moon Is Down. In another novel by this writer, Dora Flood runs the Bear Flag Restaurant in a town whose inhabitants also include Lee Chong and Doc. In a novella by this author of (*)</b> Cannery Row, Carlson shoots the cripple Candy's old dog and the two protagonists dream of living “off the fatta the lan’.” This author wrote a novel about Jim Casy and the Joad family facing the Dust Bowl. For 10 points, name this American author of Of Mice and Men and The Grapes of Wrath.",
+            "answer": "John Ernst <b><u>Steinbeck</u></b> Jr.",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52a40",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.386Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "answer_sanitized": "John Ernst Steinbeck Jr.",
+            "question_sanitized": "This author wrote about local townspeople like Mayor Orden and Dr. Winter resisting invading Nazis in the novel The Moon Is Down. In another novel by this writer, Dora Flood runs the Bear Flag Restaurant in a town whose inhabitants also include Lee Chong and Doc. In a novella by this author of (*) Cannery Row, Carlson shoots the cripple Candy's old dog and the two protagonists dream of living \"off the fatta the lan'.\" This author wrote a novel about Jim Casy and the Joad family facing the Dust Bowl. For 10 points, name this American author of Of Mice and Men and The Grapes of Wrath."
+        },
+        {
+            "_id": "62e0023a69364e383bef6aa3",
+            "question": "<b>In one novel, the protagonist takes two of these items from his wife, who herself took them from a raid, so he can give them to his concubine Lotus Blossom. In another novel, Kino throws one of these items into the sea after thieves trying to steal it kill his son Coyotito. In a novel by an author with this first name, (*)</b> O-Lan dies before her sons can split the estate of their father Wang Lung. This is the first name of the illegitimate child of Arthur Dimmesdale and Hester Prynne in The Scarlet Letter. For 10 points, a novella by John Steinbeck shares what title with the first name of the author of The Good Earth, a certain Mrs. Buck?",
+            "answer": "<b><u>pearl</u></b> [accept The <b><u>Pearl</u></b> by John Steinbeck; <b><u>Pearl</u></b> Prynne; <b><u>Pearl</u></b> S. Buck; or Sai <b><u>Zhēnzhū</u></b>; prompt on <u>jewel</u>s or <u>gem</u>s]",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef6a9d",
+                "name": "RAFT Packet 09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.218Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 6,
+            "answer_sanitized": "pearl [accept The Pearl by John Steinbeck; Pearl Prynne; Pearl S. Buck; or Sai Zhenzhu; prompt on jewels or gems]",
+            "question_sanitized": "In one novel, the protagonist takes two of these items from his wife, who herself took them from a raid, so he can give them to his concubine Lotus Blossom. In another novel, Kino throws one of these items into the sea after thieves trying to steal it kill his son Coyotito. In a novel by an author with this first name, (*) O-Lan dies before her sons can split the estate of their father Wang Lung. This is the first name of the illegitimate child of Arthur Dimmesdale and Hester Prynne in The Scarlet Letter. For 10 points, a novella by John Steinbeck shares what title with the first name of the author of The Good Earth, a certain Mrs. Buck?"
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52966",
+            "question": "<b>A poem titled for these objects opens with “a schooner beating up the Caribbean” that “could be Odysseus, / home-bound on the Aegean.” A novel titled after these objects ends with a man being breastfed by a woman who just gave birth to a stillborn baby. Derek Walcott wrote a collection titled after the “Sea” variety of these objects, and in the Count of Monte Cristo, Dantes refuses to eat these (*)</b> fruits when offered to him by Mercedes. The protagonist of a novel titled after these fruits kills a police officer after his friend Jim Casy dies during a planters’ strike. For 10 points, name these fruits that title a novel about the Joad family’s move to California by John Steinbeck.",
+            "answer": "<b><u>grape</u></b>s [accept “Sea <b><u>Grape</u></b>s” or The <b><u>Grape</u></b>s of Wrath]",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52963",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.397Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "American Literature",
+            "number": 3,
+            "answer_sanitized": "grapes [accept \"Sea Grapes\" or The Grapes of Wrath]",
+            "question_sanitized": "A poem titled for these objects opens with \"a schooner beating up the Caribbean\" that \"could be Odysseus, / home-bound on the Aegean.\" A novel titled after these objects ends with a man being breastfed by a woman who just gave birth to a stillborn baby. Derek Walcott wrote a collection titled after the \"Sea\" variety of these objects, and in the Count of Monte Cristo, Dantes refuses to eat these (*) fruits when offered to him by Mercedes. The protagonist of a novel titled after these fruits kills a police officer after his friend Jim Casy dies during a planters' strike. For 10 points, name these fruits that title a novel about the Joad family's move to California by John Steinbeck."
+        },
+        {
+            "_id": "64046cc6de59b8af97422f4e",
+            "question": "<b>In one novel by this author, a pirate followed by five dogs saves 1,000 quarters to buy a golden candlestick. That character is in a group of “paisanos” who burn down a house after their leader Danny’s death. Another novel by this author sees Kino, Juana, and </b>(*) Coyotito suffer many misfortunes while in possession of the title object. This author of <i>Tortilla Flat</i> and <i>The Pearl</i> wrote about Jim Casy’s death during a strike, while attempting to flee the Dust Bowl. For 10 points, name this author, who wrote about the Joad family in <i>The Grapes of Wrath</i>.",
+            "answer": "John <b><u>Steinbeck</u></b> [or John Ernst <b><u>Steinbeck</u></b>, Jr.]",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "64046cc6de59b8af97422f3c",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "64046cc6de59b8af97422d4f",
+                "name": "2017 WHAQ",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:44.122Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 18,
+            "answer_sanitized": "John Steinbeck [or John Ernst Steinbeck, Jr.]",
+            "question_sanitized": "In one novel by this author, a pirate followed by five dogs saves 1,000 quarters to buy a golden candlestick. That character is in a group of \"paisanos\" who burn down a house after their leader Danny's death. Another novel by this author sees Kino, Juana, and (*) Coyotito suffer many misfortunes while in possession of the title object. This author of Tortilla Flat and The Pearl wrote about Jim Casy's death during a strike, while attempting to flee the Dust Bowl. For 10 points, name this author, who wrote about the Joad family in The Grapes of Wrath."
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a553e",
+            "question": "<b>In one chapter of this book, a vignette of a turtle crossing the road is told. In this novel, Ivy and Sairy Wilson offer their tent to the protagonist’s Grandfather, who soon passes away. A service station attendant buries a dog in this novel, at the request of the pregnant wife, (*)</b> Rose of Sharon. That character is later abandoned by her husband Connie. The protagonist of this work kills a man with an axe and becomes a fugitive after witnessing the death of the preacher Jim Casey. For 10 points, name this novel about the Joad family’s journey to California during the Dust Bowl, written by John Steinbeck.",
+            "answer": "<i>The</i> <i><b><u>Grapes of Wrath</u></b></i>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a5533",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a532e",
+                "name": "2017 GSAC",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-01T23:58:03.710Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 11,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "In one chapter of this book, a vignette of a turtle crossing the road is told. In this novel, Ivy and Sairy Wilson offer their tent to the protagonist's Grandfather, who soon passes away. A service station attendant buries a dog in this novel, at the request of the pregnant wife, (*) Rose of Sharon. That character is later abandoned by her husband Connie. The protagonist of this work kills a man with an axe and becomes a fugitive after witnessing the death of the preacher Jim Casey. For 10 points, name this novel about the Joad family's journey to California during the Dust Bowl, written by John Steinbeck."
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6bb2f",
+            "question": "<b>The protagonist of this novel picks up a horned turtle whose shell was clipped by a truck while it was crossing a highway. Before he dies, a character in this novel is given “soothin’ syrup” to convince him to leave his home. Connie</b> <b>Rivers leaves his wife in this novel, who </b>(*) breastfeeds a starving man. In this novel, the former preacher Jim Casy is killed during a strike. The central family of this novel includes Rose of Sharon and Tom. For 10 points, name this John Steinbeck novel where the Joad family travels from Oklahoma to California during the Great Depression.",
+            "answer": "<i>The</i> <i><b><u>Grapes of Wrath</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6bb1f",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6baca",
+                "name": "2016 WHAQ",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:33.792Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "The protagonist of this novel picks up a horned turtle whose shell was clipped by a truck while it was crossing a highway. Before he dies, a character in this novel is given \"soothin' syrup\" to convince him to leave his home. Connie Rivers leaves his wife in this novel, who (*) breastfeeds a starving man. In this novel, the former preacher Jim Casy is killed during a strike. The central family of this novel includes Rose of Sharon and Tom. For 10 points, name this John Steinbeck novel where the Joad family travels from Oklahoma to California during the Great Depression."
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6b89f",
+            "question": "When an old man offers $350 to two men in this novel, one character says, “‘Jesus Christ! I bet we could swing her!’” A retired boxer in this novel often keeps a glove of vaseline on his left hand, and is extremely protective of his wife. In a story that one character enjoys hearing, he “lives off the fatta’ the land” and when it rains, he says “the hell with goin’ to work.” This novel’s title is based on a line from a Burns poem. The aforementioned wife “gives the eye” to many of the employees on the ranch, and her neck is accidentally broken by one of this work’s protagonists. For 10 points, name this novel by John Steinbeck that centers on George and Lennie.",
+            "answer": "<b><u>Of Mice and Men</u></b> <RY>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6b89b",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6b89a",
+                "name": "2016 Prison Bowl",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.365Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 4,
+            "answer_sanitized": "Of Mice and Men <RY>",
+            "question_sanitized": "When an old man offers $350 to two men in this novel, one character says, \"'Jesus Christ! I bet we could swing her!'\" A retired boxer in this novel often keeps a glove of vaseline on his left hand, and is extremely protective of his wife. In a story that one character enjoys hearing, he \"lives off the fatta' the land\" and when it rains, he says \"the hell with goin' to work.\" This novel's title is based on a line from a Burns poem. The aforementioned wife \"gives the eye\" to many of the employees on the ranch, and her neck is accidentally broken by one of this work's protagonists. For 10 points, name this novel by John Steinbeck that centers on George and Lennie."
+        },
+        {
+            "_id": "62eec0e50657a21915d9f417",
+            "question": "One character in this novel sells two pieces of nickel candy to a father and his sons for a penny. Another character wants to take a correspondence class to fix radios, but is intrigued by high wages as a tractor driver. In this novel, a starving man is breastfed by a woman who earlier gave birth to a stillborn child, Rose of Sharon. This novel sees the preacher Jim Casy killed in a strike for higher wages, as Tom is forced to escape the plantation. This novel follows one family’s migration from Oklahoma to California. For 10 points, name this novel about the Joad family during the Dust Bowl, written by John Steinbeck.",
+            "answer": "The <b><u>Grapes of Wrath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f408",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.363Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "One character in this novel sells two pieces of nickel candy to a father and his sons for a penny. Another character wants to take a correspondence class to fix radios, but is intrigued by high wages as a tractor driver. In this novel, a starving man is breastfed by a woman who earlier gave birth to a stillborn child, Rose of Sharon. This novel sees the preacher Jim Casy killed in a strike for higher wages, as Tom is forced to escape the plantation. This novel follows one family's migration from Oklahoma to California. For 10 points, name this novel about the Joad family during the Dust Bowl, written by John Steinbeck."
+        },
+        {
+            "_id": "62fdc23fc76481561474a00d",
+            "question": "<b>In this novel, a police officer kills one character by crushing his skull with a pick-handle, and that character was arrested due to the outspokenness of Floyd Knowles. Ivy and Sairy Wilson accompany the protagonist of this novel on a trip which Muley Graves refuses to attend. In that trip, (*)</b> Connie Rivers abandons his wife Rose of Sharon. The former preacher Jim Casy is involved in a strike, and his friend Tom becomes a fugitive at the end of this novel after committing a murder. For 10 points, name this work in which the Joad family travels to California from Oklahoma during the Great Depression, a novel written by John Steinbeck.",
+            "answer": "The <b><u>Grapes of Wrath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fdc23fc76481561474a007",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.744Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 6,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "In this novel, a police officer kills one character by crushing his skull with a pick-handle, and that character was arrested due to the outspokenness of Floyd Knowles. Ivy and Sairy Wilson accompany the protagonist of this novel on a trip which Muley Graves refuses to attend. In that trip, (*) Connie Rivers abandons his wife Rose of Sharon. The former preacher Jim Casy is involved in a strike, and his friend Tom becomes a fugitive at the end of this novel after committing a murder. For 10 points, name this work in which the Joad family travels to California from Oklahoma during the Great Depression, a novel written by John Steinbeck."
+        },
+        {
+            "_id": "62fdc240c76481561474a737",
+            "question": "<b>In one of this author’s novels, a non-functioning vacuum is given to Sweets Ramirez by Danny, the friend of Pilon. Another of his characters is based on marine biologist Ed Ricketts, and that novel sees Lee Chong, Dora Flood, and Mack help throw a party for Doc. In addition to Tortilla Flat and (*)</b> Cannery Row, this author wrote a novel in which Curley’s wife is accidentally killed by the giant, dimwitted Lennie, and in another of his works, the Joads travel west due to the Dust Bowl. For 10 points, name this American author of Of Mice and Men and The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a734",
+                "name": "16",
+                "number": 16
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a490",
+                "name": "2013 LIST",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.419Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 3,
+            "answer_sanitized": "John Steinbeck",
+            "question_sanitized": "In one of this author's novels, a non-functioning vacuum is given to Sweets Ramirez by Danny, the friend of Pilon. Another of his characters is based on marine biologist Ed Ricketts, and that novel sees Lee Chong, Dora Flood, and Mack help throw a party for Doc. In addition to Tortilla Flat and (*) Cannery Row, this author wrote a novel in which Curley's wife is accidentally killed by the giant, dimwitted Lennie, and in another of his works, the Joads travel west due to the Dust Bowl. For 10 points, name this American author of Of Mice and Men and The Grapes of Wrath."
+        },
+        {
+            "_id": "63059e1543cf020187623303",
+            "question": "A character in this novel gives candy to children and constantly runs to the doctor due to guilt over his wife’s death by appendicitis. In this book, a character vows to remain an “old graveyard ghost” before losing his home to a sadistic bulldozer driver. The off-narrative chapters in this novel include one about selling jalopies, and another about a turtle struggling to cross the road. Connie Rivers flees early in this work, which ends with a dying man being suckled by Rose of Sharon. Earlier, the protagonist witnesses the death of a preacher turned Union leader, Jim Casy. For 10 points, name this novel about the Joads during the Dust Bowl, written by John Steinbeck.",
+            "answer": "The <b><u>Grapes of Wrath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63059e1543cf0201876232ff",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63059e1543cf020187623252",
+                "name": "2013 BISB",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.478Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 4,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "A character in this novel gives candy to children and constantly runs to the doctor due to guilt over his wife's death by appendicitis. In this book, a character vows to remain an \"old graveyard ghost\" before losing his home to a sadistic bulldozer driver. The off-narrative chapters in this novel include one about selling jalopies, and another about a turtle struggling to cross the road. Connie Rivers flees early in this work, which ends with a dying man being suckled by Rose of Sharon. Earlier, the protagonist witnesses the death of a preacher turned Union leader, Jim Casy. For 10 points, name this novel about the Joads during the Dust Bowl, written by John Steinbeck."
+        },
+        {
+            "_id": "63d895987a0d8ea074be77d1",
+            "question": "<b>The main characters of this novel come across a man who sports a glove on his hand to keep it soft for his wife. One of the protagonists tells his friend to go hide in a brush if things start to get ugly, and that friend had earlier broken another person’s hand in a scuffle. In this novel, Carlson shoots (*)</b> Candy’s old dog, foreshadowing the death of a man who has a dream of raising red and yellow rabbits on a farm. In a barn, one protagonist kills Curley’s wife before being forced to run away from a mob and being shot in the back of his head by his companion. For 10 points, name this novel about George and Lennie written by John Steinbeck.",
+            "answer": "<i><b><u>Of Mice and Men</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63d895987a0d8ea074be77cd",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "63d895987a0d8ea074be769f",
+                "name": "2012 BDAT",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.560Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 4,
+            "answer_sanitized": "Of Mice and Men",
+            "question_sanitized": "The main characters of this novel come across a man who sports a glove on his hand to keep it soft for his wife. One of the protagonists tells his friend to go hide in a brush if things start to get ugly, and that friend had earlier broken another person's hand in a scuffle. In this novel, Carlson shoots (*) Candy's old dog, foreshadowing the death of a man who has a dream of raising red and yellow rabbits on a farm. In a barn, one protagonist kills Curley's wife before being forced to run away from a mob and being shot in the back of his head by his companion. For 10 points, name this novel about George and Lennie written by John Steinbeck."
+        },
+        {
+            "_id": "63d895987a0d8ea074be747c",
+            "question": "<b>One of this author's novels ends with a character receiving a blessing in the form of the word \"Timshel.\" In another novel by this author, a strike on a peach orchard leads to the death of Jim Casy, and later in that novel a man is breast-fed by Rose-of-Sharon. This author created two families, the (*)</b> Trasks and the Hamiltons, in his novel East of Eden, and many of this author's writings take place in the Salinas Valley, with the notable exception of a novel about a family whose crops were destroyed in the Dust Bowl, forcing them to journey west. For 10 points, identify this creator of the Joad family who wrote about their trek from Oklahoma to California in The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63d895987a0d8ea074be7470",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "63d895987a0d8ea074be746f",
+                "name": "2011 OLEFIN",
+                "year": 2011,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.559Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 12,
+            "answer_sanitized": "John Steinbeck",
+            "question_sanitized": "One of this author's novels ends with a character receiving a blessing in the form of the word \"Timshel.\" In another novel by this author, a strike on a peach orchard leads to the death of Jim Casy, and later in that novel a man is breast-fed by Rose-of-Sharon. This author created two families, the (*) Trasks and the Hamiltons, in his novel East of Eden, and many of this author's writings take place in the Salinas Valley, with the notable exception of a novel about a family whose crops were destroyed in the Dust Bowl, forcing them to journey west. For 10 points, identify this creator of the Joad family who wrote about their trek from Oklahoma to California in The Grapes of Wrath."
+        },
+        {
+            "_id": "63e44fc160c522c60cc7ae9a",
+            "question": "In a work by this man, a privateer named Henry Morgan sacks the city of Panama, while a paisano named Danny receives two houses from his grandfather in another. In addition to Cup of Gold and Tortilla Flat, he wrote a novel in which Coyotito is shot and the title object is thrown into the sea by Kino. This author of The Pearl created a character who envisions tending rabbits with George on their own land, and one of this man’s novels follows the Joad family during the Dust Bowl. For 10 points, name this creator of Lennie Small, who authored Of Mice and Men and The Grapes of Wrath.",
+            "answer": "John <b><u>Steinbeck</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63e44fc160c522c60cc7ae98",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "63e44fc060c522c60cc7ae97",
+                "name": "2011 GSAC",
+                "year": 2011,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.574Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "answer_sanitized": "John Steinbeck",
+            "question_sanitized": "In a work by this man, a privateer named Henry Morgan sacks the city of Panama, while a paisano named Danny receives two houses from his grandfather in another. In addition to Cup of Gold and Tortilla Flat, he wrote a novel in which Coyotito is shot and the title object is thrown into the sea by Kino. This author of The Pearl created a character who envisions tending rabbits with George on their own land, and one of this man's novels follows the Joad family during the Dust Bowl. For 10 points, name this creator of Lennie Small, who authored Of Mice and Men and The Grapes of Wrath."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfeef7",
+            "question": "In one scene in this work, yellow paint is used in an attempt to hide the poor conditions of a gas station. One character first meets up with Muley Graves; another character dies in an area belonging to Ivy and Sairy Wilson. In another chapter, a truck deliberately swerves out of its way to run over a turtle. After the death of the former Reverend Jim Casy, one character notes that whenever there is police brutality or hungry people fighting for food, “I’ll be there”. This novel ends with Rose of Sharon giving birth to a stillborn child. For 10 points, name this work that chronicles the travels of the Joad family to California, a novel by John Steinbeck.",
+            "answer": "The <b><u>Grapes of Wrath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfeef5",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfee9a",
+                "name": "2010 BATE",
+                "year": 2010,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.498Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "The Grapes of Wrath",
+            "question_sanitized": "In one scene in this work, yellow paint is used in an attempt to hide the poor conditions of a gas station. One character first meets up with Muley Graves; another character dies in an area belonging to Ivy and Sairy Wilson. In another chapter, a truck deliberately swerves out of its way to run over a turtle. After the death of the former Reverend Jim Casy, one character notes that whenever there is police brutality or hungry people fighting for food, \"I'll be there\". This novel ends with Rose of Sharon giving birth to a stillborn child. For 10 points, name this work that chronicles the travels of the Joad family to California, a novel by John Steinbeck."
+        }
+    ],
+    "bonuses": []
+}

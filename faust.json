@@ -1,0 +1,220 @@
+{
+    "tossups": [
+        {
+            "_id": "66cd4c3ec5459312fdcc57a7",
+            "question": "<b>A man in this play angrily rips a character’s leg off after a horse that he rides into a pond melts into a pile of hay. In this play, a knight in the court of Charles V grows horns after seeing Alexander the Great. Two invisible characters in this play box the ear of the Pope. After summoning Valdes and Cornelius, this play’s title character signs a contract in (*)</b> blood and later asks “Was this the face that launch’d a thousand ships” after conjuring the spirit of Helen of Troy. For 10 points, name this Christopher Marlowe play, whose title scholar makes a deal with Mephistopheles to sell his soul to Lucifer.",
+            "question_sanitized": "A man in this play angrily rips a character's leg off after a horse that he rides into a pond melts into a pile of hay. In this play, a knight in the court of Charles V grows horns after seeing Alexander the Great. Two invisible characters in this play box the ear of the Pope. After summoning Valdes and Cornelius, this play's title character signs a contract in (*) blood and later asks \"Was this the face that launch'd a thousand ships\" after conjuring the spirit of Helen of Troy. For 10 points, name this Christopher Marlowe play, whose title scholar makes a deal with Mephistopheles to sell his soul to Lucifer.",
+            "answer": "<i><b><u>Doctor Faustus</u></b></i> [or<i> The Tragical History of the Life and Death of</i> <i><b><u>Doctor Faustus</u></b></i>; reject “<i>Faust</i>”]",
+            "answer_sanitized": "Doctor Faustus [or The Tragical History of the Life and Death of Doctor Faustus; reject \"Faust\"]",
+            "updatedAt": "2024-08-27T03:47:10.694Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Drama",
+            "number": 18,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66cd4c3ec5459312fdcc5795",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "66cd4c3dc5459312fdcc55fa",
+                "name": "2023 SHOW-ME More",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66f0f7225f18a88258296c13",
+            "question": "<b>In “A Prelude to the Theater,” a poet, an actor, and a character with this profession discuss drama. A character with this title in another work claims “but there’s no author here” in response to The Father. A character with this title describes places such as [*] </b>Main Street and Town Hall at the start of one play; that character with this title officiates the wedding between George and Emily. Narration is given by, for ten points, a character with what title in Thornton Wilder’s <i>Our Town</i>?",
+            "question_sanitized": "In \"A Prelude to the Theater,\" a poet, an actor, and a character with this profession discuss drama. A character with this title in another work claims \"but there's no author here\" in response to The Father. A character with this title describes places such as [*] Main Street and Town Hall at the start of one play; that character with this title officiates the wedding between George and Emily. Narration is given by, for ten points, a character with what title in Thornton Wilder's Our Town?",
+            "answer": "<b><u>Manager</u></b> (accept <b><u>Stage Manager</u></b>; prompt on <u>director</u> or similar terms) (The first line refers to <i>Faust, Part 1</i> and the second work mentioned is <i>Six Characters in Search of an Author</i>)",
+            "answer_sanitized": "Manager (accept Stage Manager; prompt on director or similar terms) (The first line refers to Faust, Part 1 and the second work mentioned is Six Characters in Search of an Author)",
+            "updatedAt": "2024-09-23T05:05:38.472Z",
+            "category": "Literature",
+            "subcategory": "Other Literature",
+            "alternate_subcategory": "Drama",
+            "number": 5,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66f0f7225f18a88258296c0e",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "66f0f7225f18a88258296be2",
+                "name": "2023 CARD",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "64d81df703b5396be4759209",
+            "question": "<b>In this play, the title character stands on a mountain and watches clouds shaped like two women diverge. This play has both a prelude set “in the Theatre” and a prologue set in Heaven. The title character of this play and a being who earlier disguised himself as a poodle watch a performance on Walpurgis (vahl-POOR-gis) Night. In this play, (*)</b> Helen of Troy is summoned for the Emperor. The title scholar of this play signs a pact in blood with the demon Mephistopheles (meff-eye-stoff-O-leez). For 10 points, name this two-part tragedy by Johann (YO-hahn) Wolfgang von Goethe (GUR-tuh).",
+            "answer": "<i><b><u>Faust</u></b></i> [or <i><b><u>Faust</u></b>, Part One</i>; or <i><b><u>Faust</u></b>, Part Two</i>; or <i><b><u>Faustus</u></b></i>; do not accept or prompt on “Doctor Fau<u>stus”</u>]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "64d81df703b5396be47591f4",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "64d81df703b5396be47591f3",
+                "name": "2022 IQBT Regular Season Set #1",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-08-13T00:06:27.736Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 21,
+            "answer_sanitized": "Faust [or Faust, Part One; or Faust, Part Two; or Faustus; do not accept or prompt on \"Doctor Faustus\"]",
+            "question_sanitized": "In this play, the title character stands on a mountain and watches clouds shaped like two women diverge. This play has both a prelude set \"in the Theatre\" and a prologue set in Heaven. The title character of this play and a being who earlier disguised himself as a poodle watch a performance on Walpurgis (vahl-POOR-gis) Night. In this play, (*) Helen of Troy is summoned for the Emperor. The title scholar of this play signs a pact in blood with the demon Mephistopheles (meff-eye-stoff-O-leez). For 10 points, name this two-part tragedy by Johann (YO-hahn) Wolfgang von Goethe (GUR-tuh)."
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d90cf",
+            "question": "<b>One novel titled for a character with this name is narrated by Serenus Zeitblom and follows the composer Adrian Leverkuhn. One character with this name punches the Pope in the face, and sees the words \"homo, fuge\" (\"FEW-gay\") written on his arm with blood. One character with this name has his newborn child drowned by Gretchen, and another man with this name asks (*)</b> Helen of Troy \"was this the face that launch'd a thousand ships?\" A character with this name is followed home by a black poodle who turns into Mephistopheles before selling his soul to the devil. For 10 points, give this name of a German scholar whose tragedy was written about by Christopher Marlowe and Johann Wolfgang von Goethe (\"GUR-tuh\").",
+            "answer": "Heinrich <b><u>Faust</u></b> [accept <b><u>Doktor Faustus</u></b>, <b><u>Doctor Faustus</u></b>, or <b><u>Faust</u></b>; A Tragedy]",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d90c8",
+                "name": "4",
+                "number": 4
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.372Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "Heinrich Faust [accept Doktor Faustus, Doctor Faustus, or Faust; A Tragedy]",
+            "question_sanitized": "One novel titled for a character with this name is narrated by Serenus Zeitblom and follows the composer Adrian Leverkuhn. One character with this name punches the Pope in the face, and sees the words \"homo, fuge\" (\"FEW-gay\") written on his arm with blood. One character with this name has his newborn child drowned by Gretchen, and another man with this name asks (*) Helen of Troy \"was this the face that launch'd a thousand ships?\" A character with this name is followed home by a black poodle who turns into Mephistopheles before selling his soul to the devil. For 10 points, give this name of a German scholar whose tragedy was written about by Christopher Marlowe and Johann Wolfgang von Goethe (\"GUR-tuh\")."
+        },
+        {
+            "_id": "62ec2b2977063e8d403f0840",
+            "question": "<b>This character creates an illusion of the “ideal man and woman” using a brazier taken from a group of gods called the Mothers. This character decides not to commit suicide with a poisonous brown elixir after an angelic Easter chorus reminds him of his childhood. This character travels to Greece with a homunculus created by his assistant Wagner, where he has a son named Euphorion with (*)</b> Helen of Troy. This character kills the soldier Valentine after seducing Gretchen with the help of a figure who first appears in the form of a black poodle, Mephistopheles. For 10 points, name this German scholar who makes a deal with the Devil in a verse drama by Goethe (“GER-tuh”).",
+            "answer": "<b><u>Faust</u></b> [accept Heinrich <b><u>Faust</u></b>; do not accept or prompt on “Doctor Faustus”]",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f0837",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.296Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "subcategory": "European Literature",
+            "number": 9,
+            "answer_sanitized": "Faust [accept Heinrich Faust; do not accept or prompt on \"Doctor Faustus\"]",
+            "question_sanitized": "This character creates an illusion of the \"ideal man and woman\" using a brazier taken from a group of gods called the Mothers. This character decides not to commit suicide with a poisonous brown elixir after an angelic Easter chorus reminds him of his childhood. This character travels to Greece with a homunculus created by his assistant Wagner, where he has a son named Euphorion with (*) Helen of Troy. This character kills the soldier Valentine after seducing Gretchen with the help of a figure who first appears in the form of a black poodle, Mephistopheles. For 10 points, name this German scholar who makes a deal with the Devil in a verse drama by Goethe (\"GER-tuh\")."
+        },
+        {
+            "_id": "63080c092e43e86a5be1aa79",
+            "question": "<b>In one work, this character introduces paper money with images of Simon Magus and attempts to reclaim land from the sea using dykes. That work ends with this character’s soul being pleaded for by three Biblical women and a Chorus Mysticus proclaiming that the “Woman, eternal, Beckons us on.” This character has a son, (*)</b> Euphorion, with Helen of Troy and is taken to a witches’ sabbath on Walpurgis Night. Gretchen is the lover of, for 10 points, what protagonist of a Wolfgang von Goethe play, who makes a deal with Mephistopheles?",
+            "answer": "Heinrich <b><u>Faust</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "63080c092e43e86a5be1aa65",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "63080c092e43e86a5be1a8ca",
+                "name": "2020 LONE STAR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 20,
+            "answer_sanitized": "Heinrich Faust",
+            "question_sanitized": "In one work, this character introduces paper money with images of Simon Magus and attempts to reclaim land from the sea using dykes. That work ends with this character's soul being pleaded for by three Biblical women and a Chorus Mysticus proclaiming that the \"Woman, eternal, Beckons us on.\" This character has a son, (*) Euphorion, with Helen of Troy and is taken to a witches' sabbath on Walpurgis Night. Gretchen is the lover of, for 10 points, what protagonist of a Wolfgang von Goethe play, who makes a deal with Mephistopheles?"
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b5334b",
+            "question": "<b>In this non-Greek work, the characters Baucis and Philemon are murdered by guards so their house can be repossessed. Euphorion, the son of this work’s protagonist, flies off a mountain and dies in this work. The protagonist searches the Pharsalian Fields for Helen in this play’s second scene set on Walpurgis Night. In this play, angels proclaim that a character who (*)</b> drowned her baby is saved. A character in this play follows the main character home in the form of a poodle before promising to help him woo Gretchen. Mephistopheles appears in, for 10 points, what play by Johann Goethe about a scholar who makes a deal with the devil?",
+            "answer": "<i><b><u>Faust</u></b>: A Tragedy</i> [or <i><b><u>Faust</u></b>: Part One</i>; or <i><b><u>Faust</u></b>: Part Two</i>; do not accept or prompt on “Doctor Faustus”]",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b5333d",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:08.991Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 14,
+            "answer_sanitized": "Faust: A Tragedy [or Faust: Part One; or Faust: Part Two; do not accept or prompt on \"Doctor Faustus\"]",
+            "question_sanitized": "In this non-Greek work, the characters Baucis and Philemon are murdered by guards so their house can be repossessed. Euphorion, the son of this work's protagonist, flies off a mountain and dies in this work. The protagonist searches the Pharsalian Fields for Helen in this play's second scene set on Walpurgis Night. In this play, angels proclaim that a character who (*) drowned her baby is saved. A character in this play follows the main character home in the form of a poodle before promising to help him woo Gretchen. Mephistopheles appears in, for 10 points, what play by Johann Goethe about a scholar who makes a deal with the devil?"
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a1c1",
+            "question": "This character calls on Valdes and Cornelius after he is frustrated by the limits of logic, medicine, law and divinity. During Easter, this character is confused when trying to translate the first sentence of the Gospel of John, and he decides against poisoning himself after he hears church bells ring. His lover drowns their illegitimate child after this character kills her brother. This lover of Gretchen was granted unconditional service from another character for the remaining twenty-four years of his life in a pact that he signed in blood. For 10 points, name this subject of plays by Christopher Marlowe and Johann Wolfgang von Goethe, a man who sells his soul to the devil.",
+            "answer": "<b><u>Faust</u></b> [accept Doctor John <b><u>Faust</u></b>us or Heinrich <b><u>Faust</u></b>]",
+            "category": "Philosophy",
+            "subcategory": "Philosophy",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a1b8",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a139",
+                "name": "2014 BELLOCO",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.442Z",
+            "difficulty": 3,
+            "number": 9,
+            "answer_sanitized": "Faust [accept Doctor John Faustus or Heinrich Faust]",
+            "question_sanitized": "This character calls on Valdes and Cornelius after he is frustrated by the limits of logic, medicine, law and divinity. During Easter, this character is confused when trying to translate the first sentence of the Gospel of John, and he decides against poisoning himself after he hears church bells ring. His lover drowns their illegitimate child after this character kills her brother. This lover of Gretchen was granted unconditional service from another character for the remaining twenty-four years of his life in a pact that he signed in blood. For 10 points, name this subject of plays by Christopher Marlowe and Johann Wolfgang von Goethe, a man who sells his soul to the devil."
+        },
+        {
+            "_id": "62eec0e40657a21915d9f1ae",
+            "question": "This character mistakes the lemures digging his grave for workers from his land reclamation project. That vision occurs after the “Midnight” scene where Care’s breath blinds him. After this character kills Valentine and causes his lover to poison her mother, his lover drowns their newborn child. The death of Euphorion causes another of his lovers, Helen of Troy, to vanish. For seeking the \"eternal-feminine\", this character’s soul is rescued by angels and led into heaven by the soul of Gretchen. For 10 points, name this character who in search of pure happiness makes a deal with Mephistopheles in a two-part play by Goethe.",
+            "answer": "Heinrich <b><u>Faust</u></b> [accept Henry <b><u>Faust</u></b>, I suppose; do not accept “Doctor Faustus”]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62eec0e40657a21915d9f19f",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62eec0e40657a21915d9f173",
+                "name": "2013 Prison Bowl",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.298Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "answer_sanitized": "Heinrich Faust [accept Henry Faust, I suppose; do not accept \"Doctor Faustus\"]",
+            "question_sanitized": "This character mistakes the lemures digging his grave for workers from his land reclamation project. That vision occurs after the \"Midnight\" scene where Care's breath blinds him. After this character kills Valentine and causes his lover to poison her mother, his lover drowns their newborn child. The death of Euphorion causes another of his lovers, Helen of Troy, to vanish. For seeking the \"eternal-feminine\", this character's soul is rescued by angels and led into heaven by the soul of Gretchen. For 10 points, name this character who in search of pure happiness makes a deal with Mephistopheles in a two-part play by Goethe."
+        }
+    ],
+    "bonuses": []
+}

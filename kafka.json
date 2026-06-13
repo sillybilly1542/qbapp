@@ -1,0 +1,606 @@
+{
+    "tossups": [
+        {
+            "_id": "68b2ff0e8940d9f7c563a250",
+            "question": "<b>One story by this author ends with the protagonist replaced by a panther after he can’t find food he enjoys. One of this author’s characters is pelted with apples and wants to send his sister to a violin conservatory. This author of (*)</b> “A Hunger Artist” included “Before the Law” in a book in which Josef K is executed for an unnamed crime. For 10 points, name this author who described Gregor Samsa’s transformation into an insect in “The Metamorphosis”.",
+            "question_sanitized": "One story by this author ends with the protagonist replaced by a panther after he can't find food he enjoys. One of this author's characters is pelted with apples and wants to send his sister to a violin conservatory. This author of (*) \"A Hunger Artist\" included \"Before the Law\" in a book in which Josef K is executed for an unnamed crime. For 10 points, name this author who described Gregor Samsa's transformation into an insect in \"The Metamorphosis\".",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "answer_sanitized": "Franz Kafka",
+            "updatedAt": "2025-08-30T13:39:26.744Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 13,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b2ff0e8940d9f7c563a243",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "68b2ff0c8940d9f7c563a115",
+                "name": "2024 Satellite",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68d80886f2b1f8e7f39133a0",
+            "question": "<b>In a novel by this author, every predator in a zoo is shot by a man with a blue-black mark in preparation for a Soviet attack. A mystical flute is pursued by the cat-killer Johnnie Walker in a novel by this author. A novel by this author begins as the narrator cooks (*)</b> pasta while listening to <i>The Thieving Magpie</i>, and includes a soliloquy by Lieutenant Mamiya. A fifteen-year-old runaway names himself after a German author in a novel by this man. For 10 points, name this Japanese author of <i>The Wind-up Bird Chronicle</i> and <i>Kafka on the</i> <i>Shore</i>.",
+            "question_sanitized": "In a novel by this author, every predator in a zoo is shot by a man with a blue-black mark in preparation for a Soviet attack. A mystical flute is pursued by the cat-killer Johnnie Walker in a novel by this author. A novel by this author begins as the narrator cooks (*) pasta while listening to The Thieving Magpie, and includes a soliloquy by Lieutenant Mamiya. A fifteen-year-old runaway names himself after a German author in a novel by this man. For 10 points, name this Japanese author of The Wind-up Bird Chronicle and Kafka on the Shore.",
+            "answer": "Haruki <b><u>Murakami</u></b> [or <b><u>Murakami</u></b> Haruki]",
+            "answer_sanitized": "Haruki Murakami [or Murakami Haruki]",
+            "updatedAt": "2025-09-27T15:53:42.420Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 14,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68d80886f2b1f8e7f3913392",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "68d80884f2b1f8e7f391328f",
+                "name": "2024 IQBT Regular Season Set #3",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "69390700f4e555b637421007",
+            "question": "<b>In a story by this author, rice pudding is offered after six hours at the Bed of an object whose other components include the Designer and the Harrow. By observing the crew of a ship from his cage, the narrator of another story by this author adopts human behaviors despite being an ape. In a story by this author, a machine programmed to carve the words (*)</b> “BE JUST” brutally stabs the Officer to death. A character created by this author dies after an apple is lodged in his back and is cared for by Grete (“GREH-tuh”). In a book by this author, Gregor Samsa wakes up transformed into a “monstrous vermin.” For 10 points, name this author of “In the Penal Colony” and <i>The Metamorphosis.</i>",
+            "question_sanitized": "In a story by this author, rice pudding is offered after six hours at the Bed of an object whose other components include the Designer and the Harrow. By observing the crew of a ship from his cage, the narrator of another story by this author adopts human behaviors despite being an ape. In a story by this author, a machine programmed to carve the words (*) \"BE JUST\" brutally stabs the Officer to death. A character created by this author dies after an apple is lodged in his back and is cared for by Grete (\"GREH-tuh\"). In a book by this author, Gregor Samsa wakes up transformed into a \"monstrous vermin.\" For 10 points, name this author of \"In the Penal Colony\" and The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u> </b>",
+            "answer_sanitized": "Franz Kafka",
+            "updatedAt": "2025-12-10T05:37:04.878Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 7,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69390700f4e555b637421000",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "69390700f4e555b637420fad",
+                "name": "2024 CALISTO",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338d963ef71fce09df915",
+            "question": "<b>One of this author’s characters that leaves Delamarche and Robinson after becoming a lift-boy at the Hotel Occidental is named Karl Rossmann. One character created by this author covets a picture of a woman in a fur coat. The painter Titorelli tries to help a character that is told the parable “Before the Law” and dies (*) </b>“like a dog” in another novel by this author. This author of <i>Amerika</i> wrote of a character that starves themself after Grete <i>[“gree-tuh”]</i> becomes tired of taking care of them. For 10 points, name this author of <i>The Trial</i> who wrote of Gregor Samsa in <i>The Metamorphosis</i>.",
+            "question_sanitized": "One of this author's characters that leaves Delamarche and Robinson after becoming a lift-boy at the Hotel Occidental is named Karl Rossmann. One character created by this author covets a picture of a woman in a fur coat. The painter Titorelli tries to help a character that is told the parable \"Before the Law\" and dies (*) \"like a dog\" in another novel by this author. This author of Amerika wrote of a character that starves themself after Grete [\"gree-tuh\"] becomes tired of taking care of them. For 10 points, name this author of The Trial who wrote of Gregor Samsa in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "answer_sanitized": "Franz Kafka",
+            "updatedAt": "2025-03-25T23:14:33.787Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 3,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d963ef71fce09df912",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66423ff4515f1173a58a27e2",
+            "question": "<b>In a short story by this author, Georg Bendemann jumps off a bridge after his father sentences him to death by drowning for being selfish. This author wrote a story in which an officer’s face shows “no sign of the promised transfiguration” after a malfunctioning machine murders him while (*)</b> inscribing “be just” on his skin. In addition to “The Judgement” and “In the Penal Colony,” this author wrote a novella in which the protagonist is hit in the back with an apple by their father and discovers they will only eat rotten food instead of the usual milk and bread. For 10 points, name this author who wrote about Gregor Samsa becoming an insect in “The Metamorphosis.”",
+            "question_sanitized": "In a short story by this author, Georg Bendemann jumps off a bridge after his father sentences him to death by drowning for being selfish. This author wrote a story in which an officer's face shows \"no sign of the promised transfiguration\" after a malfunctioning machine murders him while (*) inscribing \"be just\" on his skin. In addition to \"The Judgement\" and \"In the Penal Colony,\" this author wrote a novella in which the protagonist is hit in the back with an apple by their father and discovers they will only eat rotten food instead of the usual milk and bread. For 10 points, name this author who wrote about Gregor Samsa becoming an insect in \"The Metamorphosis.\"",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "answer_sanitized": "Franz Kafka",
+            "updatedAt": "2024-05-13T16:29:40.077Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66423ff3515f1173a58a27e0",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "66423ff1515f1173a58a2733",
+                "name": "2023 Planetfall",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb738051389c667bd12e",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb738051389c667bd11b",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>This novel ends with a family realizing their daughter has matured and is suitable to be married. The protagonist of this novella scares off three boarders after being lured out by the sound of his sister’s violin. In a fit of anger, the protagonist of this novel is injured when his father lodges (*)</b> apples in his back, leading to his eventual death. Grete dreams of studying at the conservatory in, for 10 points, what novella in which Gregor Samsa is transformed into a giant insect, written by Franz Kafka.",
+            "answer": "The <b><u>Metamorphosis</u></b>",
+            "updatedAt": "2023-10-17T16:50:59.325Z",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "answer_sanitized": "The Metamorphosis",
+            "question_sanitized": "This novel ends with a family realizing their daughter has matured and is suitable to be married. The protagonist of this novella scares off three boarders after being lured out by the sound of his sister's violin. In a fit of anger, the protagonist of this novel is injured when his father lodges (*) apples in his back, leading to his eventual death. Grete dreams of studying at the conservatory in, for 10 points, what novella in which Gregor Samsa is transformed into a giant insect, written by Franz Kafka."
+        },
+        {
+            "_id": "64c4601ce6811c453d40dd1f",
+            "question": "<b>At the end of a work by this author, a grave is found underneath a tearoom occupied by dock workers. In a different story by this author, a man calls a gatekeeper “insatiable” after the gatekeeper says he can pass but “Not now.” In a short story by this author, the explorer and the Commandant watch the execution of a condemned man. In that work, the words (*)</b> “BE JUST” are inscribed on the Officer’s back. This author of “In the Penal Colony” wrote about the accused man Josef K as well as a character who wakes up and finds he has transformed into an insect. For 10 points, name this author of The Trial and The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40dd1a",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.242Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 5,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "At the end of a work by this author, a grave is found underneath a tearoom occupied by dock workers. In a different story by this author, a man calls a gatekeeper \"insatiable\" after the gatekeeper says he can pass but \"Not now.\" In a short story by this author, the explorer and the Commandant watch the execution of a condemned man. In that work, the words (*) \"BE JUST\" are inscribed on the Officer's back. This author of \"In the Penal Colony\" wrote about the accused man Josef K as well as a character who wakes up and finds he has transformed into an insect. For 10 points, name this author of The Trial and The Metamorphosis."
+        },
+        {
+            "_id": "635b5bc633afc95b57f7e65b",
+            "question": "In one novel by this author, the protagonist is offered a job as a school janitor but is then told to be a teacher because the school does not need a janitor. This author has his protagonist accept the job and marry Frieda, and the protagonist makes several attempts to contact Klamm. In a novella by this author, the protagonist tries to protect a picture he cut out of a magazine and framed that shows a woman wearing lots of fur. That protagonist is seen when he leaves his room to hear the violin being played by his sister Grete [GRET-tuh]. For 10 points, name this author of The Castle who wrote about Gregor Samsa becoming a giant insect in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "635b5bc633afc95b57f7e654",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "635b5bc633afc95b57f7e58d",
+                "name": "2022 Reinstein",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.495Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "In one novel by this author, the protagonist is offered a job as a school janitor but is then told to be a teacher because the school does not need a janitor. This author has his protagonist accept the job and marry Frieda, and the protagonist makes several attempts to contact Klamm. In a novella by this author, the protagonist tries to protect a picture he cut out of a magazine and framed that shows a woman wearing lots of fur. That protagonist is seen when he leaves his room to hear the violin being played by his sister Grete [GRET-tuh]. For 10 points, name this author of The Castle who wrote about Gregor Samsa becoming a giant insect in The Metamorphosis."
+        },
+        {
+            "_id": "64a0ccb31634f2d5eb7debb2",
+            "question": "<b>This character is given a bowl of sweetened milk and pieces of bread, but dislikes the taste. This character attempts to hide a picture of a lady dressed in copious fur while his furniture is being taken. After being seen by his father, this character is seriously injured after having (*)</b> apples thrown at his back. This character’s sister, Grete (“Gret-uh”), is the only one who will go to his room alone after his title transformation. For 10 points, name this protagonist of Franz Kafka’s “The Metamorphosis.”",
+            "answer": "<b><u>Gregor</u></b> <b><u>Samsa</u></b> [accept either underlined portion]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "64a0ccb31634f2d5eb7deba0",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "64a0ccb31634f2d5eb7deafb",
+                "name": "2022 KICKOFF",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-05T02:32:32.710Z",
+            "difficulty": 3,
+            "year": 2022,
+            "alternate_subcategory": "Short Fiction",
+            "number": 18,
+            "answer_sanitized": "Gregor Samsa [accept either underlined portion]",
+            "question_sanitized": "This character is given a bowl of sweetened milk and pieces of bread, but dislikes the taste. This character attempts to hide a picture of a lady dressed in copious fur while his furniture is being taken. After being seen by his father, this character is seriously injured after having (*) apples thrown at his back. This character's sister, Grete (\"Gret-uh\"), is the only one who will go to his room alone after his title transformation. For 10 points, name this protagonist of Franz Kafka's \"The Metamorphosis.\""
+        },
+        {
+            "_id": "6466620aecba4f3099064e92",
+            "question": "<b>A story by this author ends with one character threatening natives with a knotted rope to prevent them from boarding a boat. An impresario places a forty day limit on the central activity in another story by this author, which ends with the title character being replaced with a panther. This author wrote about “the Commandant,” who dies after an execution device writes (*)</b> “Be Just” on his back. This author of “A Hunger Artist” and “In the Penal Colony” wrote about Grete’s brother, who is paralyzed after his father throws an apple at his back. In that story by this author, Gregor Samsa wakes up to find himself transformed into an insect. For 10 points, name this author of The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064e80",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.109Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 18,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "A story by this author ends with one character threatening natives with a knotted rope to prevent them from boarding a boat. An impresario places a forty day limit on the central activity in another story by this author, which ends with the title character being replaced with a panther. This author wrote about \"the Commandant,\" who dies after an execution device writes (*) \"Be Just\" on his back. This author of \"A Hunger Artist\" and \"In the Penal Colony\" wrote about Grete's brother, who is paralyzed after his father throws an apple at his back. In that story by this author, Gregor Samsa wakes up to find himself transformed into an insect. For 10 points, name this author of The Metamorphosis."
+        },
+        {
+            "_id": "6466620aecba4f3099064f31",
+            "question": "<b>This author's novel Dance Dance Dance concluded his Trilogy of the Rat. In a novel by this author, fish rain down from the sky after one of the protagonists kills Johnnie Walker, who was attempting to build a flute out of the souls of a certain type of animal. Another novel by this author centers on Toru Akada, whose (*)</b> cat and wife both go missing. In another work, this author created the mentally-handicapped Nakata, who has the ability to speak with cats. For 10 points, name this Japanese magical realist author of The Wind-Up Bird Chronicle and Kafka on the Shore.",
+            "answer": "Haruki <b><u>Murakami</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064f24",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.109Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 13,
+            "answer_sanitized": "Haruki Murakami",
+            "question_sanitized": "This author's novel Dance Dance Dance concluded his Trilogy of the Rat. In a novel by this author, fish rain down from the sky after one of the protagonists kills Johnnie Walker, who was attempting to build a flute out of the souls of a certain type of animal. Another novel by this author centers on Toru Akada, whose (*) cat and wife both go missing. In another work, this author created the mentally-handicapped Nakata, who has the ability to speak with cats. For 10 points, name this Japanese magical realist author of The Wind-Up Bird Chronicle and Kafka on the Shore."
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d90eb",
+            "question": "<b>Karl Rossmann is offered a job at the Hotel Occidental in \"The Stoker,\" which was the first chapter of one of this author’s larger works. Another story by this author centers around a machine composed of the Designer, the Bed, and the Harrow, which inscribes the words \"Be Just!\" on the Officer. This author of Amerika and \"In the (*)</b> Penal Colony\" wrote about a character who dies \"like a dog\" after being arrested for an unspecified crime. The protagonist of his most famous work wishes to send his sister, Grete, to study violin at the Conservatory. For 10 points, name this Czech author who wrote about Josef K. in The Trial and Gregor Samsa’s transformation into a bug in \"The Metamorphosis.\"",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "subcategory": "Other Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d90dd",
+                "name": "5",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.372Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 14,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "Karl Rossmann is offered a job at the Hotel Occidental in \"The Stoker,\" which was the first chapter of one of this author's larger works. Another story by this author centers around a machine composed of the Designer, the Bed, and the Harrow, which inscribes the words \"Be Just!\" on the Officer. This author of Amerika and \"In the (*) Penal Colony\" wrote about a character who dies \"like a dog\" after being arrested for an unspecified crime. The protagonist of his most famous work wishes to send his sister, Grete, to study violin at the Conservatory. For 10 points, name this Czech author who wrote about Josef K. in The Trial and Gregor Samsa's transformation into a bug in \"The Metamorphosis.\""
+        },
+        {
+            "_id": "62ec2b2977063e8d403f06c8",
+            "question": "<b>This author wrote a story in which a merchant cries that he has always loved his parents before jumping off a bridge. In another story by this author, a father resolves to fire the charwoman before riding on an electric tram with his family. In that story by this author, three lodgers grow bored when the protagonist’s sister plays violin for them. In a novel by this author, a character is killed “like a dog” after being (*)</b> arrested without explanation by a mysterious bureaucracy. In a story by this author, Grete takes care of her brother after he transforms into a “monstrous vermin.” For 10 points, name this author of The Trial, who wrote about Gregor Samsa in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b> (The story in the first line is “The Judgement.”)",
+            "subcategory": "Other Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f06c6",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.295Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "answer_sanitized": "Franz Kafka (The story in the first line is \"The Judgement.\")",
+            "question_sanitized": "This author wrote a story in which a merchant cries that he has always loved his parents before jumping off a bridge. In another story by this author, a father resolves to fire the charwoman before riding on an electric tram with his family. In that story by this author, three lodgers grow bored when the protagonist's sister plays violin for them. In a novel by this author, a character is killed \"like a dog\" after being (*) arrested without explanation by a mysterious bureaucracy. In a story by this author, Grete takes care of her brother after he transforms into a \"monstrous vermin.\" For 10 points, name this author of The Trial, who wrote about Gregor Samsa in The Metamorphosis."
+        },
+        {
+            "_id": "62e1531ffa61a9ba79f35b27",
+            "question": "<b>In a novel by this author, the protagonist has sex with a girl who drops out of college to go to a mental hospital in the mountains. In that novel by this author, the protagonist is the college roommate of a geography major nicknamed “storm trooper.” Characters in another novel by this author include Colonel Sanders, who helps a character search for an “entrance stone,” and Johnny (*)</b> Walker, who attempts to create a flute out of cat souls. A sky with two moons lies above an alternate Tokyo in 1Q84, a novel by, for 10 points, what author of Norwegian Wood and Kafka on the Shore?",
+            "answer": "Haruki <b><u>Murakami</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e1531ffa61a9ba79f35b15",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62e1531ffa61a9ba79f35aa6",
+                "name": "2021 AQBL February Set",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.272Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 18,
+            "answer_sanitized": "Haruki Murakami",
+            "question_sanitized": "In a novel by this author, the protagonist has sex with a girl who drops out of college to go to a mental hospital in the mountains. In that novel by this author, the protagonist is the college roommate of a geography major nicknamed \"storm trooper.\" Characters in another novel by this author include Colonel Sanders, who helps a character search for an \"entrance stone,\" and Johnny (*) Walker, who attempts to create a flute out of cat souls. A sky with two moons lies above an alternate Tokyo in 1Q84, a novel by, for 10 points, what author of Norwegian Wood and Kafka on the Shore?"
+        },
+        {
+            "_id": "62d98019f67c8a6f6e0af184",
+            "question": "<b>This author describes a message that never reaches a subject “far from the imperial sun” due to infinite crowds in the excerpt of a story known as “A Message from the Emperor.” Another excerpt by this author features a dying man who learns that a gateway he is barred from entering was assigned only to him before it is permanently closed. This author featured that allegory, (*)</b> “Before the Law,” in a story about a man killed “like a dog” in a ditch, Josef K. This author created a salesman killed by an apple thrown by his father. For ten points, name this German author of “The Trial” and a novella in which Gregor Samsa transforms into a bug, “The Metamorphosis.”",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98019f67c8a6f6e0af17f",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62d98019f67c8a6f6e0af058",
+                "name": "2020 RAFT",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:53:31.810Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 5,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "This author describes a message that never reaches a subject \"far from the imperial sun\" due to infinite crowds in the excerpt of a story known as \"A Message from the Emperor.\" Another excerpt by this author features a dying man who learns that a gateway he is barred from entering was assigned only to him before it is permanently closed. This author featured that allegory, (*) \"Before the Law,\" in a story about a man killed \"like a dog\" in a ditch, Josef K. This author created a salesman killed by an apple thrown by his father. For ten points, name this German author of \"The Trial\" and a novella in which Gregor Samsa transforms into a bug, \"The Metamorphosis.\""
+        },
+        {
+            "_id": "630144195c4c3a62fc38ff39",
+            "question": "<b>In a novel by this author, the Head Porter fires a lift-boy at the Hotel Occidental after Robinson comes to visit. In another novel by this author, a gatekeeper tells a man that he may be able to pass a gate in the future, “but not now.” In that novel, a priest tells the parable “Before the Law” to the protagonist, who is later killed “like a dog.” A father injures his son by throwing (*)</b> apples at his back in a novella by this author in which a salesman awakes to find that he has been transformed into a “monstrous vermin.” For 10 points, name this author who wrote about the arrest of Josef K (kaw) in The Trial and described Gregor Samsa’s transformation into a giant insect in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b> (The novel in the first clue is Kafka’s unfinished novel Amerika.)",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc38ff36",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "European Literature",
+            "number": 3,
+            "answer_sanitized": "Franz Kafka (The novel in the first clue is Kafka's unfinished novel Amerika.)",
+            "question_sanitized": "In a novel by this author, the Head Porter fires a lift-boy at the Hotel Occidental after Robinson comes to visit. In another novel by this author, a gatekeeper tells a man that he may be able to pass a gate in the future, \"but not now.\" In that novel, a priest tells the parable \"Before the Law\" to the protagonist, who is later killed \"like a dog.\" A father injures his son by throwing (*) apples at his back in a novella by this author in which a salesman awakes to find that he has been transformed into a \"monstrous vermin.\" For 10 points, name this author who wrote about the arrest of Josef K (kaw) in The Trial and described Gregor Samsa's transformation into a giant insect in The Metamorphosis."
+        },
+        {
+            "_id": "630144195c4c3a62fc39000e",
+            "question": "<b>This author argued that “every writer creates his own precursors” in an essay on Kafka. In a story by this author, the narrator trades a Wycliffe Bible for the title book, which he hides behind some volumes of the Thousand and One Nights. A book that does not mention time and a book with (*)</b> infinitely many pages are discussed in two of this author’s many stories centered on fictional books. In a story by this author, the German spy Yu Tsun murders Stephen Albert after Albert identifies a convoluted book as Ts’ui Pen’s legendary labyrinth. For 10 points, name this blind Argentinian author of “The Book of Sand” and “The Garden of Forking Paths.”",
+            "answer": "Jorge Luis <b><u>Borges</u></b> (BOR-hess) [or Jorge Francisco Isidoro Luis <b><u>Borges</u></b> Acevedo]",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc390003",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "World Literature",
+            "number": 11,
+            "answer_sanitized": "Jorge Luis Borges (BOR-hess) [or Jorge Francisco Isidoro Luis Borges Acevedo]",
+            "question_sanitized": "This author argued that \"every writer creates his own precursors\" in an essay on Kafka. In a story by this author, the narrator trades a Wycliffe Bible for the title book, which he hides behind some volumes of the Thousand and One Nights. A book that does not mention time and a book with (*) infinitely many pages are discussed in two of this author's many stories centered on fictional books. In a story by this author, the German spy Yu Tsun murders Stephen Albert after Albert identifies a convoluted book as Ts'ui Pen's legendary labyrinth. For 10 points, name this blind Argentinian author of \"The Book of Sand\" and \"The Garden of Forking Paths.\""
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd6002",
+            "question": "<b>This author wrote about two people in a debate who state “I bet that is also a parable” and “in parable you have lost.” In a brief parable, this author describes a messenger’s challenge of leaving the imperial palace and the capital city, while in another parable, a man bribes a doorkeeper who still will not let him through a gate. This author of “On Parables” and “An (*)</b> Imperial Message” included “Before the Law” in a work in which a character is put on trial and executed “like a dog” for an unnamed crime. For 10 points, name this author who wrote about Josef K. in The Trial and Gregor Samsa turning into an insect in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd6000",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 2,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "This author wrote about two people in a debate who state \"I bet that is also a parable\" and \"in parable you have lost.\" In a brief parable, this author describes a messenger's challenge of leaving the imperial palace and the capital city, while in another parable, a man bribes a doorkeeper who still will not let him through a gate. This author of \"On Parables\" and \"An (*) Imperial Message\" included \"Before the Law\" in a work in which a character is put on trial and executed \"like a dog\" for an unnamed crime. For 10 points, name this author who wrote about Josef K. in The Trial and Gregor Samsa turning into an insect in The Metamorphosis."
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd603b",
+            "question": "<b>This character diverts himself from a demon who “harmed nobody,” and then follows him around and has a “great and edifying entertainment” in a parable by Franz Kafka. This character refuses to help his neighbor find a buried treasure, and is constantly parodied by the servants of a (*)</b> Duke and Duchess who award him a fake fiefdom. This character enlists the help of a priest and barber to bring his title companion home, and gets Dorotea to pretend to be a princess. This character rides a donkey after being promised an island by an hidalgo [ee-DAHL-go] from La Mancha. For 10 points, name this squire in Don Quixote.",
+            "answer": "<b><u>Sancho</u></b> <b><u>Panza</u></b> (accept either)",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd602a",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 17,
+            "answer_sanitized": "Sancho Panza (accept either)",
+            "question_sanitized": "This character diverts himself from a demon who \"harmed nobody,\" and then follows him around and has a \"great and edifying entertainment\" in a parable by Franz Kafka. This character refuses to help his neighbor find a buried treasure, and is constantly parodied by the servants of a (*) Duke and Duchess who award him a fake fiefdom. This character enlists the help of a priest and barber to bring his title companion home, and gets Dorotea to pretend to be a princess. This character rides a donkey after being promised an island by an hidalgo [ee-DAHL-go] from La Mancha. For 10 points, name this squire in Don Quixote."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b529a8",
+            "question": "<b>This character’s room is left bare after a writing desk and chest of drawers is removed. This character’s father refuses to take off his uniform after getting a job at a bank. Milk and bread are left uneaten by this character, who prizes a framed picture of a woman in a fur hat and boa. This character saves money to send his sister to a (*)</b> violin conservatory. He is seen by three lodgers who leave without paying rent and dies after being injured by an apple thrown at his back. For 10 points, name this brother of Grete who turns into a giant bug in Franz Kafka’s The Metamorphosis.",
+            "answer": "<b><u>Gregor</u></b> <b><u>Samsa</u></b> [accept either underlined part]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52998",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2024-01-02T17:48:21.019Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 16,
+            "answer_sanitized": "Gregor Samsa [accept either underlined part]",
+            "question_sanitized": "This character's room is left bare after a writing desk and chest of drawers is removed. This character's father refuses to take off his uniform after getting a job at a bank. Milk and bread are left uneaten by this character, who prizes a framed picture of a woman in a fur hat and boa. This character saves money to send his sister to a (*) violin conservatory. He is seen by three lodgers who leave without paying rent and dies after being injured by an apple thrown at his back. For 10 points, name this brother of Grete who turns into a giant bug in Franz Kafka's The Metamorphosis."
+        },
+        {
+            "_id": "62e0023a69364e383bef6a5b",
+            "question": "<b>In a novel by this author, one character finds “the entrance stone” with the aid of an abstract concept that takes the form of Colonel Sanders. Another character in that novel by this author stabs the mysterious Johnnie Walker as he is killing animals to make a flute with their souls. One character in a novel by this author remarks that the overture to (*)</b> The Thieving Magpie is the perfect amount of time to cook spaghetti. In that novel by this author, May Kasahara sends letters to Toru Okada while he is searching for his lost cat. For 10 points, name this contemporary Japanese author of Kafka on the Shore and The Wind-Up Bird Chronicle.",
+            "answer": "Haruki <b><u>Murakami</u></b> [or <b><u>Murakami</u></b> Haruki]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef6a49",
+                "name": "RAFT Packet 07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.218Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 18,
+            "answer_sanitized": "Haruki Murakami [or Murakami Haruki]",
+            "question_sanitized": "In a novel by this author, one character finds \"the entrance stone\" with the aid of an abstract concept that takes the form of Colonel Sanders. Another character in that novel by this author stabs the mysterious Johnnie Walker as he is killing animals to make a flute with their souls. One character in a novel by this author remarks that the overture to (*) The Thieving Magpie is the perfect amount of time to cook spaghetti. In that novel by this author, May Kasahara sends letters to Toru Okada while he is searching for his lost cat. For 10 points, name this contemporary Japanese author of Kafka on the Shore and The Wind-Up Bird Chronicle."
+        },
+        {
+            "_id": "62e0023a69364e383bef6a74",
+            "question": "<b>In one novel by this author, the protagonist discovers a man dressed in a leather costume whipping two police officers in the storage room of a bank. In another work by this author, one character exits his isolated room and frightens three tenants who are listening to his (*)</b> sister play the violin. One novel by this author begins with Josef K. being arrested without explanation before he eventually dies “like a dog.” In a novella by this author, the protagonist gets an apple lodged in his back after he transforms into a “monstrous vermin.” For 10 points, name this Czech author of The Trial who wrote about Gregor Samsa in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef6a73",
+                "name": "RAFT Packet 08",
+                "number": 8
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.218Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "In one novel by this author, the protagonist discovers a man dressed in a leather costume whipping two police officers in the storage room of a bank. In another work by this author, one character exits his isolated room and frightens three tenants who are listening to his (*) sister play the violin. One novel by this author begins with Josef K. being arrested without explanation before he eventually dies \"like a dog.\" In a novella by this author, the protagonist gets an apple lodged in his back after he transforms into a \"monstrous vermin.\" For 10 points, name this Czech author of The Trial who wrote about Gregor Samsa in The Metamorphosis."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b5291c",
+            "question": "<b>In one of this author’s stories, an officer watches men lick rice pudding out of an electrically heated bowl, and dodges when those men spit the pudding at his face. This author wrote about an apparatus with three parts-the Bed, the Harrow, and the Inscriber-which (*)</b> etches laws on the bodies of condemned men and the words “Be just!” on the body of the Officer. That story by this author is “In the Penal Colony.” In this author’s most famous work, the main character finds that he no longer enjoys the taste of milk after transforming into a “hideous vermin.” For 10 points, name this author, who wrote about Gregor Samsa in The Metamorphosis.",
+            "answer": "Franz <b><u>Kafka</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52911",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.397Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "subcategory": "European Literature",
+            "number": 11,
+            "answer_sanitized": "Franz Kafka",
+            "question_sanitized": "In one of this author's stories, an officer watches men lick rice pudding out of an electrically heated bowl, and dodges when those men spit the pudding at his face. This author wrote about an apparatus with three parts-the Bed, the Harrow, and the Inscriber-which (*) etches laws on the bodies of condemned men and the words \"Be just!\" on the body of the Officer. That story by this author is \"In the Penal Colony.\" In this author's most famous work, the main character finds that he no longer enjoys the taste of milk after transforming into a \"hideous vermin.\" For 10 points, name this author, who wrote about Gregor Samsa in The Metamorphosis."
+        },
+        {
+            "_id": "62edc1ba974521c293e496ba",
+            "question": "<b>In the most recent novel by this author, the title action occurs so that the protagonist can find the missing girl Mariye. Another novel by him features the illiterate man Nanaki, who finds lost cats. This author of Killing Commendatore wrote a very long novel about (*)</b> Aomame [ah-oh-MAH-meh], who grew up in a cult called “The Society of Witnesses.” The breakthrough novel of this writer of Kafka on the Shore focuses on Toru Watanabe. For 10 points, name this Japanese author of 1Q84, Norwegian Wood, and The Wind-Up Bird Chronicle.",
+            "answer": "Haruki <b><u>Murakami</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62edc1ba974521c293e496ac",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62edc1ba974521c293e49630",
+                "name": "2019 Glasgow Scottie",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.277Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 14,
+            "answer_sanitized": "Haruki Murakami",
+            "question_sanitized": "In the most recent novel by this author, the title action occurs so that the protagonist can find the missing girl Mariye. Another novel by him features the illiterate man Nanaki, who finds lost cats. This author of Killing Commendatore wrote a very long novel about (*) Aomame [ah-oh-MAH-meh], who grew up in a cult called \"The Society of Witnesses.\" The breakthrough novel of this writer of Kafka on the Shore focuses on Toru Watanabe. For 10 points, name this Japanese author of 1Q84, Norwegian Wood, and The Wind-Up Bird Chronicle."
+        },
+        {
+            "_id": "62edc1ba974521c293e497cc",
+            "question": "<b>The author of the work featuring this character argued that this protagonist should not appear on the cover and that he “is not even to be seen from a distance.” This character’s only possession is a picture of a woman “done up in a fur hat and a fur boa,” and he suffered for almost a month due to having an (*)</b> apple “embedded in his flesh.” Vladimir Nabokov, a lepidopterist as well as an author, believed him to be a winged beetle. For 10 points, name this character of a famed work by Franz Kafka, who woke up one morning to find he had been transformed into a giant insect.",
+            "answer": "<b><u>Gregor</u></b> <b><u>Samsa</u></b> [accept either name]",
+            "category": "Literature",
+            "subcategory": "European Literature",
+            "packet": {
+                "_id": "62edc1ba974521c293e497cb",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "62edc1ba974521c293e49630",
+                "name": "2019 Glasgow Scottie",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.278Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 1,
+            "answer_sanitized": "Gregor Samsa [accept either name]",
+            "question_sanitized": "The author of the work featuring this character argued that this protagonist should not appear on the cover and that he \"is not even to be seen from a distance.\" This character's only possession is a picture of a woman \"done up in a fur hat and a fur boa,\" and he suffered for almost a month due to having an (*) apple \"embedded in his flesh.\" Vladimir Nabokov, a lepidopterist as well as an author, believed him to be a winged beetle. For 10 points, name this character of a famed work by Franz Kafka, who woke up one morning to find he had been transformed into a giant insect."
+        }
+    ],
+    "bonuses": []
+}

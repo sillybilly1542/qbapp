@@ -1,0 +1,294 @@
+{
+    "tossups": [
+        {
+            "_id": "68b2ff0e8940d9f7c563a1fc",
+            "question": "<b>In this novel, Ampleforth (“AM-puhl-forth”) is unable to find a rhyme for the word “rod.” The protagonist of this novel buys a coral paperweight and rents a room from the antique shop owner Charrington (“CHAIR-ing-ton”). The protagonist of this novel has an affair with a member of the (*)</b> Junior Anti-Sex League, who he later betrays after being tortured by rats in Room 101. Oceania (“oh-SHE-uh-nee-uh”) is ruled by Big Brother in, for 10 points, what novel about Winston Smith by George Orwell?",
+            "question_sanitized": "In this novel, Ampleforth (\"AM-puhl-forth\") is unable to find a rhyme for the word \"rod.\" The protagonist of this novel buys a coral paperweight and rents a room from the antique shop owner Charrington (\"CHAIR-ing-ton\"). The protagonist of this novel has an affair with a member of the (*) Junior Anti-Sex League, who he later betrays after being tortured by rats in Room 101. Oceania (\"oh-SHE-uh-nee-uh\") is ruled by Big Brother in, for 10 points, what novel about Winston Smith by George Orwell?",
+            "answer": "<i><b><u>1984</u></b></i>",
+            "answer_sanitized": "1984",
+            "updatedAt": "2025-08-30T13:39:26.195Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b2ff0e8940d9f7c563a1ed",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "68b2ff0c8940d9f7c563a115",
+                "name": "2024 Satellite",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "64c4601ce6811c453d40dda7",
+            "question": "<b>This novel’s protagonist meets a character “In a place where there is no darkness” who helps finish a rhyme beginning “Oranges and lemons, say the bells of St Clement's.” In this novel, the protagonist hears the phrase “I sold you and you sold me” while at the Chestnut Tree Cafe. Two characters in this novel have an affair in the room above (*)</b> Mr. Charrington’s shop. A Chess Committee roster in this novel implies that Syme became an “unperson” while writing a Newspeak Dictionary. This novel’s protagonist betrays Julia while being tortured in Room 101. For 10 points, Winston questions Big Brother in what dystopian George Orwell novel?",
+            "answer": "<i><b><u>Nineteen Eighty-Four</u></b></i>",
+            "alternate_subcategory": "Long Fiction",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40dd95",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.242Z",
+            "difficulty": 3,
+            "number": 18,
+            "answer_sanitized": "Nineteen Eighty-Four",
+            "question_sanitized": "This novel's protagonist meets a character \"In a place where there is no darkness\" who helps finish a rhyme beginning \"Oranges and lemons, say the bells of St Clement's.\" In this novel, the protagonist hears the phrase \"I sold you and you sold me\" while at the Chestnut Tree Cafe. Two characters in this novel have an affair in the room above (*) Mr. Charrington's shop. A Chess Committee roster in this novel implies that Syme became an \"unperson\" while writing a Newspeak Dictionary. This novel's protagonist betrays Julia while being tortured in Room 101. For 10 points, Winston questions Big Brother in what dystopian George Orwell novel?"
+        },
+        {
+            "_id": "64a0ccb31634f2d5eb7deb03",
+            "question": "<b>One character in this novel is punished after not removing the word “God” from a Kipling poem. This work’s protagonist buys a pink coral paperweight in Mr. Charrington’s shop. One book within this novel includes the slogans “War is Peace” and “Ignorance is Strength.\" That book is given to the protagonist of this novel by (*)</b> O’Brien, who later tortures the protagonist in Room 101 with rats, leading him to exclaim “Do it to Julia!.\" For 10 points, name this dystopian novel about Winston Smith’s life under Big Brother in the title year, written by George Orwell.",
+            "answer": "<i><b><u>1984</u></b></i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "64a0ccb31634f2d5eb7deafc",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "64a0ccb31634f2d5eb7deafb",
+                "name": "2022 KICKOFF",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-05T02:32:32.710Z",
+            "difficulty": 3,
+            "year": 2022,
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "1984",
+            "question_sanitized": "One character in this novel is punished after not removing the word \"God\" from a Kipling poem. This work's protagonist buys a pink coral paperweight in Mr. Charrington's shop. One book within this novel includes the slogans \"War is Peace\" and \"Ignorance is Strength.\" That book is given to the protagonist of this novel by (*) O'Brien, who later tortures the protagonist in Room 101 with rats, leading him to exclaim \"Do it to Julia!.\" For 10 points, name this dystopian novel about Winston Smith's life under Big Brother in the title year, written by George Orwell."
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d90f1",
+            "question": "<b>While being arrested, the protagonist of this novel hears a voice say \"here comes a chopper to chop off your head,\" completing a rhyme about oranges and lemons. The protagonist of this novel reads a book comparing Death Worship and Neo-Bolshevism written about \"Oligarchical Collectivism.\" This book opens on a \"bright cold day in April\" when \"the clocks were striking (*)</b> thirteen.\" In this novel, the linguist Syme defines words such as \"doubleplusgood\" before becoming an unperson. At the end of this novel, the protagonist accepts that 2 + 2 = 5 and exclaims \"do it to Julia!\" while being tortured by O’Brien with rats in Room 101. For 10 points, name this dystopian novel about Winston Smith by George Orwell.",
+            "answer": "<b><u>1984</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d90dd",
+                "name": "5",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.372Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 20,
+            "answer_sanitized": "1984",
+            "question_sanitized": "While being arrested, the protagonist of this novel hears a voice say \"here comes a chopper to chop off your head,\" completing a rhyme about oranges and lemons. The protagonist of this novel reads a book comparing Death Worship and Neo-Bolshevism written about \"Oligarchical Collectivism.\" This book opens on a \"bright cold day in April\" when \"the clocks were striking (*) thirteen.\" In this novel, the linguist Syme defines words such as \"doubleplusgood\" before becoming an unperson. At the end of this novel, the protagonist accepts that 2 + 2 = 5 and exclaims \"do it to Julia!\" while being tortured by O'Brien with rats in Room 101. For 10 points, name this dystopian novel about Winston Smith by George Orwell."
+        },
+        {
+            "_id": "63167de399ac1f87e75a540d",
+            "question": "<b>In a diary entry in this novel, the protagonist recounts the audience laughing as a “great huge fat man” attempts to swim away from a helicopter. This novel features a story of Withers who becomes an “unperson” -- being replaced by the more ideal Ogilvy. The protagonist of this novel falls in love with (*)</b> Julia who excels at insulting Goldstein during Two Minutes Hate. In this novel, O’Brien is revealed to be an Inner Party member and tortures the protagonist in Room 101. For 10 points, name this dystopian novel that ends with Winston Smith declaring his love for Big Brother, written by George Orwell.",
+            "answer": "<b><u>Nineteen Eighty-Four</u></b> [or the various ways you could pronounce <b><u>1984</u></b>]",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a53ff",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 14,
+            "answer_sanitized": "Nineteen Eighty-Four [or the various ways you could pronounce 1984]",
+            "question_sanitized": "In a diary entry in this novel, the protagonist recounts the audience laughing as a \"great huge fat man\" attempts to swim away from a helicopter. This novel features a story of Withers who becomes an \"unperson\" -- being replaced by the more ideal Ogilvy. The protagonist of this novel falls in love with (*) Julia who excels at insulting Goldstein during Two Minutes Hate. In this novel, O'Brien is revealed to be an Inner Party member and tortures the protagonist in Room 101. For 10 points, name this dystopian novel that ends with Winston Smith declaring his love for Big Brother, written by George Orwell."
+        },
+        {
+            "_id": "62edc1ba974521c293e493d4",
+            "question": "<b>One character in this novel complains that half a pint is too little while a pint is too much. The protagonist of this novel buys a paperweight containing a piece of coral from Mr. Charrington’s shop, and later rents a room above his store. O’Brienlends a book by (*)</b> Emmanuel Goldstein to the protagonist in this novel, and later sends the protagonist to be tortured in Room 101. For 10 points, name this novel about the fictional Oceania in which Julia and Winston Smith attempt to betray Big Brother, by George Orwell.",
+            "answer": "<b><u>1984</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62edc1ba974521c293e493cb",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62edc1ba974521c293e493ca",
+                "name": "2018 Glasgow Scottie",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-10-30T06:38:05.273Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "1984",
+            "question_sanitized": "One character in this novel complains that half a pint is too little while a pint is too much. The protagonist of this novel buys a paperweight containing a piece of coral from Mr. Charrington's shop, and later rents a room above his store. O'Brienlends a book by (*) Emmanuel Goldstein to the protagonist in this novel, and later sends the protagonist to be tortured in Room 101. For 10 points, name this novel about the fictional Oceania in which Julia and Winston Smith attempt to betray Big Brother, by George Orwell."
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31b3f",
+            "question": "<b>In a scene in this novel, the protagonist lies when questioned about razor blades. The protagonist of this book mentions his friend, who is revising a reference book to be used in 2050. A character remembers a song associated with a picture that ends “Here comes the chopper to chop off your head!” in this novel. (*)</b> A hotel owner says “oranges and lemons say the bells of St. Clements” in this novel. In a place “with no darkness”, after incorrectly recognizing how many fingers O’Brian holds up, the protagonist of this novel gives up Julia. For 10 points, identify this novel where Winston Smith resists Big Brother that was written by George Orwell.",
+            "answer": "<b><u>1984</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31b38",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-10-28T23:03:54.917Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "1984",
+            "question_sanitized": "In a scene in this novel, the protagonist lies when questioned about razor blades. The protagonist of this book mentions his friend, who is revising a reference book to be used in 2050. A character remembers a song associated with a picture that ends \"Here comes the chopper to chop off your head!\" in this novel. (*) A hotel owner says \"oranges and lemons say the bells of St. Clements\" in this novel. In a place \"with no darkness\", after incorrectly recognizing how many fingers O'Brian holds up, the protagonist of this novel gives up Julia. For 10 points, identify this novel where Winston Smith resists Big Brother that was written by George Orwell."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b533c2",
+            "question": "<b>In this novel, the protagonist wakes up to see a “monstrous” woman singing, “It was only an ’opeless fancy.” While writing in his diary about how he visited a prostitute only to discover that she was old and toothless, the protagonist of this novel reminisces about his wife Katharine, a “human sound-track.” A woman in this novel is called a “rebel from the waist downwards,” despite being part of the (*)</b> Junior Anti-Sex League. That woman is betrayed by this novel’s protagonist after he is tortured by O’Brien with rats in Room 101. For 10 points, Julia and Winston Smith have an affair in what dystopian novel by George Orwell?",
+            "answer": "<i><b><u>1984</u></b></i>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b533b8",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:10.970Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 10,
+            "answer_sanitized": "1984",
+            "question_sanitized": "In this novel, the protagonist wakes up to see a \"monstrous\" woman singing, \"It was only an 'opeless fancy.\" While writing in his diary about how he visited a prostitute only to discover that she was old and toothless, the protagonist of this novel reminisces about his wife Katharine, a \"human sound-track.\" A woman in this novel is called a \"rebel from the waist downwards,\" despite being part of the (*) Junior Anti-Sex League. That woman is betrayed by this novel's protagonist after he is tortured by O'Brien with rats in Room 101. For 10 points, Julia and Winston Smith have an affair in what dystopian novel by George Orwell?"
+        },
+        {
+            "_id": "62eec31bb669367617b8c8d5",
+            "question": "<b>Komatsu is the editor of a book published in this year that depicts Little People emerging from a dead, blind goat. Tengo and Aomame travel from this year to a similar one that has a “Q” in its name in Haruki Murakami’s longest novel. Mr. Charrington rents out the room atop his shop to two lovers right before (*) </b>Hate Week in this year. O’Brien uses rats to convince an employee of the Ministry of Truth to turn on Julia in this year. For 10 points, name this year in which Winston Smith comes to love Big Brother in a George Orwell novel.",
+            "answer": "19<b><u>84</u></b> [accept “1Q84” until “Q” is read]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62eec31bb669367617b8c8d1",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62eec31bb669367617b8c7d4",
+                "name": "2015 GSAC",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2025-08-01T15:42:55.828Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 4,
+            "answer_sanitized": "1984 [accept \"1Q84\" until \"Q\" is read]",
+            "question_sanitized": "Komatsu is the editor of a book published in this year that depicts Little People emerging from a dead, blind goat. Tengo and Aomame travel from this year to a similar one that has a \"Q\" in its name in Haruki Murakami's longest novel. Mr. Charrington rents out the room atop his shop to two lovers right before (*) Hate Week in this year. O'Brien uses rats to convince an employee of the Ministry of Truth to turn on Julia in this year. For 10 points, name this year in which Winston Smith comes to love Big Brother in a George Orwell novel."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d285",
+            "question": "<b>The appendix to this novel provides sentences like “This dog is free of lice” and divides language into A, B, and C vocabulary. This novel introduced the idea of holding two contradictory ideas simultaneously, and accepting both as true. This novel’s protagonist receives a note that reads “dayorder doubleplusungood refs unpersons rewrite fullwise”, and is later told that (*)</b> two and two make five. Words like Ingsoc, Miniplenty, and crimethink are used excessively in this novel’s Newspeak dialect. Its protagonist avoids telescreens and hopes that proles will bring down Oceania and Big Brother. For 10 points, name this George Orwell dystopian novel.",
+            "answer": "<b><u>Nineteen Eighty-Four</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d27f",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d1ac",
+                "name": "2015 BISB",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 6,
+            "answer_sanitized": "Nineteen Eighty-Four",
+            "question_sanitized": "The appendix to this novel provides sentences like \"This dog is free of lice\" and divides language into A, B, and C vocabulary. This novel introduced the idea of holding two contradictory ideas simultaneously, and accepting both as true. This novel's protagonist receives a note that reads \"dayorder doubleplusungood refs unpersons rewrite fullwise\", and is later told that (*) two and two make five. Words like Ingsoc, Miniplenty, and crimethink are used excessively in this novel's Newspeak dialect. Its protagonist avoids telescreens and hopes that proles will bring down Oceania and Big Brother. For 10 points, name this George Orwell dystopian novel."
+        },
+        {
+            "_id": "63a5146d0af62c61193495c6",
+            "question": "<b>The final chapter of this novel is set at the Chestnut Tree Cafe, where a song featuring the lyrics “I sold you and you sold me” often plays. While living at Mr. Charrington’s, the protagonist reads a book on Oligarchical Collectivism to his lover, a member of the (*)</b> Anti-Sex League. That main character gives into his fear of rats by screaming “do it to Julia!” while being interrogated by O’Brien in Room 101. For 10 points, name this dystopian novel which ends with Winston Smith saying “I love Big Brother,” a work of George Orwell.",
+            "answer": "<b><u>Nineteen Eighty-Four</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63a5146d0af62c61193495bc",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "63a5146d0af62c61193495bb",
+                "name": "2014 Maryland Spring",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.498Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 10,
+            "answer_sanitized": "Nineteen Eighty-Four",
+            "question_sanitized": "The final chapter of this novel is set at the Chestnut Tree Cafe, where a song featuring the lyrics \"I sold you and you sold me\" often plays. While living at Mr. Charrington's, the protagonist reads a book on Oligarchical Collectivism to his lover, a member of the (*) Anti-Sex League. That main character gives into his fear of rats by screaming \"do it to Julia!\" while being interrogated by O'Brien in Room 101. For 10 points, name this dystopian novel which ends with Winston Smith saying \"I love Big Brother,\" a work of George Orwell."
+        },
+        {
+            "_id": "62fdc240c76481561474a580",
+            "question": "<b>A character in this novel is noticed to be no longer in Chess Club, leading the protagonist to suspect the death of the dictionary-writing Syme. This novel’s protagonist viewed sleeping with his wife as a duty and almost pushed her off a cliff before leaving her, and he makes note of his varicose veins. One book within this book discusses the saying (*)</b> “War is Peace,” and was written by the man reviled during the Hate Week, Emmanuel Goldstein. This novel’s protagonist is convinced by O’Brien to betray Julia after facing rats in Room 101. For 10 points, identify this novel in which Winston Smith winds up loving Big Brother, written by George Orwell.",
+            "answer": "<b><u>1984</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a572",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a490",
+                "name": "2013 LIST",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2024-01-02T18:51:23.686Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 14,
+            "answer_sanitized": "1984",
+            "question_sanitized": "A character in this novel is noticed to be no longer in Chess Club, leading the protagonist to suspect the death of the dictionary-writing Syme. This novel's protagonist viewed sleeping with his wife as a duty and almost pushed her off a cliff before leaving her, and he makes note of his varicose veins. One book within this book discusses the saying (*) \"War is Peace,\" and was written by the man reviled during the Hate Week, Emmanuel Goldstein. This novel's protagonist is convinced by O'Brien to betray Julia after facing rats in Room 101. For 10 points, identify this novel in which Winston Smith winds up loving Big Brother, written by George Orwell."
+        }
+    ],
+    "bonuses": []
+}

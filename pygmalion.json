@@ -1,0 +1,366 @@
+{
+    "tossups": [
+        {
+            "_id": "689a0d6e2d8608f4ad85189b",
+            "question": "<b>A character in this play “relapses” and exclaims “a-ah-ow-oo!” when her father steps in from a balcony. To keep productions from adjusting the ending, this play’s author added the postscript “What Happened Afterwards.” This play’s name was sometimes used to censor its line “Not bloody likely!”, which a girl says in a park. Before recognizing each other as eminent (*)</b> linguistic scholars, two characters in this play are referred to as “The Gentleman” and “The Note-Taker” in a conversation with “The Flower Girl.” This play begins with Freddy Eynsford Hill’s name being guessed by a Cockney girl. Henry Higgins tries to teach Eliza to be a fair lady in, for 10 points, what play by George Bernard Shaw?",
+            "question_sanitized": "A character in this play \"relapses\" and exclaims \"a-ah-ow-oo!\" when her father steps in from a balcony. To keep productions from adjusting the ending, this play's author added the postscript \"What Happened Afterwards.\" This play's name was sometimes used to censor its line \"Not bloody likely!\", which a girl says in a park. Before recognizing each other as eminent (*) linguistic scholars, two characters in this play are referred to as \"The Gentleman\" and \"The Note-Taker\" in a conversation with \"The Flower Girl.\" This play begins with Freddy Eynsford Hill's name being guessed by a Cockney girl. Henry Higgins tries to teach Eliza to be a fair lady in, for 10 points, what play by George Bernard Shaw?",
+            "answer": "<i><b><u>Pygmalion</u></b></i> (“Not bloody likely” was censored as “Not Pygmalion likely.”)",
+            "answer_sanitized": "Pygmalion (\"Not bloody likely\" was censored as \"Not Pygmalion likely.\")",
+            "updatedAt": "2025-08-11T15:34:06.231Z",
+            "category": "Literature",
+            "subcategory": "Other Literature",
+            "alternate_subcategory": "Drama",
+            "number": 9,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689a0d6e2d8608f4ad851892",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "689a0d692d8608f4ad851772",
+                "name": "2025 SHOW-ME",
+                "year": 2025,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68b2ff0e8940d9f7c563a255",
+            "question": "<b>One character in this play is sold for 5 pounds by her father, who is later called the “most original moralist”. A woman retorts, “Walk? Not bloody likely!” to the man she resolves to marry at the end of this play, (*)</b> Freddy Eynsford-Hill. This play begins in Covent Garden, where Colonel Pickering and Henry Higgins make a bet over changing another character’s accent. For 10 points, name this play about the Cockney flower girl Eliza Doolittle written by George Bernard Shaw.",
+            "question_sanitized": "One character in this play is sold for 5 pounds by her father, who is later called the \"most original moralist\". A woman retorts, \"Walk? Not bloody likely!\" to the man she resolves to marry at the end of this play, (*) Freddy Eynsford-Hill. This play begins in Covent Garden, where Colonel Pickering and Henry Higgins make a bet over changing another character's accent. For 10 points, name this play about the Cockney flower girl Eliza Doolittle written by George Bernard Shaw.",
+            "answer": "<i><b><u>Pygmalion</u></b></i>",
+            "answer_sanitized": "Pygmalion",
+            "updatedAt": "2025-08-30T13:39:26.745Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Drama",
+            "number": 18,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b2ff0e8940d9f7c563a243",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "68b2ff0c8940d9f7c563a115",
+                "name": "2024 Satellite",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb738051389c667bd12a",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb738051389c667bd11b",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>The death of a millionaire in this play allows a dustman to become a lecturer for the Wannafeller Moral Reform World League. This play’s opening scene is set in Covent Garden and features characters named “The Sarcastic Bystander” and “The Flower Girl.” The third act of this play ends with a mother exclaiming (*)</b> “Men! Men! Men!.” This play sees Professor Higgins and Colonel Pickering making a bet to pass a Cockney girl off as a duchess. For 10 points, identify this George Bernard Shaw play that inspired the musical My Fair Lady.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "updatedAt": "2023-10-17T16:50:59.325Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Drama",
+            "number": 15,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "The death of a millionaire in this play allows a dustman to become a lecturer for the Wannafeller Moral Reform World League. This play's opening scene is set in Covent Garden and features characters named \"The Sarcastic Bystander\" and \"The Flower Girl.\" The third act of this play ends with a mother exclaiming (*) \"Men! Men! Men!.\" This play sees Professor Higgins and Colonel Pickering making a bet to pass a Cockney girl off as a duchess. For 10 points, identify this George Bernard Shaw play that inspired the musical My Fair Lady."
+        },
+        {
+            "_id": "64a0ccb31634f2d5eb7debd1",
+            "question": "<b>The main character of this play is dressed in a blue kimono by the housekeeper Mrs. Pearce. Another character in this play is described as the “most original moralist in England” by a millionaire. The protagonist of this play throws slippers at a character who was mistaken for a (*)</b> Covent Garden policeman at the beginning of this play. The protagonist of this play marries Freddy Eynsford-Hill and is the subject of a bet between Colonel Pickering and Professor Higgins. For 10 points, name this play about the Cockney flower girl Eliza Doolittle, by George Bernard Shaw.",
+            "answer": "<i><b><u>Pygmalion</u></b></i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "64a0ccb31634f2d5eb7debc9",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "64a0ccb31634f2d5eb7deafb",
+                "name": "2022 KICKOFF",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-05T02:32:32.710Z",
+            "difficulty": 3,
+            "year": 2022,
+            "alternate_subcategory": "Drama",
+            "number": 8,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "The main character of this play is dressed in a blue kimono by the housekeeper Mrs. Pearce. Another character in this play is described as the \"most original moralist in England\" by a millionaire. The protagonist of this play throws slippers at a character who was mistaken for a (*) Covent Garden policeman at the beginning of this play. The protagonist of this play marries Freddy Eynsford-Hill and is the subject of a bet between Colonel Pickering and Professor Higgins. For 10 points, name this play about the Cockney flower girl Eliza Doolittle, by George Bernard Shaw."
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d90f5",
+            "question": "<b>The author of this play added the section \"What Happened Afterward\" to it to oppose Herbert Tree's alternate ending. A character in this play stuffs chocolates into his mouth to show they aren’t poisoned. A man in this play is hired to lecture for the Wannafeller Moral Reform World League after tricking a millionaire into thinking he is England’s \"most original moralist.\" A character in this play pays to work in a flower shop on (*)</b> Wimpole Street after marrying Freddy Eynsford-Hill. The protagonist of this play observes a man taking notes on her in Covent Garden. For 10 points, name this play in which Colonel Pickering makes a bet with Henry Higgins to make Eliza Doolittle seem more ladylike, by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d90f2",
+                "name": "6",
+                "number": 6
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.372Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 3,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "The author of this play added the section \"What Happened Afterward\" to it to oppose Herbert Tree's alternate ending. A character in this play stuffs chocolates into his mouth to show they aren't poisoned. A man in this play is hired to lecture for the Wannafeller Moral Reform World League after tricking a millionaire into thinking he is England's \"most original moralist.\" A character in this play pays to work in a flower shop on (*) Wimpole Street after marrying Freddy Eynsford-Hill. The protagonist of this play observes a man taking notes on her in Covent Garden. For 10 points, name this play in which Colonel Pickering makes a bet with Henry Higgins to make Eliza Doolittle seem more ladylike, by George Bernard Shaw."
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd608a",
+            "question": "<b>In this play, one character goes out in the rain to fetch a cab for his mother and sister, but it is stolen by the lead actress when they disappear. That character sticks her tongue out at her father when he appears to ask for money, and responds “not bloody likely!” to a question about walking. When her father reappears at the end of this play, that character is caught (*)</b> code-switching, and later announces that she plans on marrying Freddy. Two phonetics experts meet in Covent Garden and make a bet over teaching a flower girl to speak “properly” in, for 10 points, what George Bernard Shaw play about Henry Higgins, Colonel Pickering, and Eliza Doolittle?",
+            "answer": "<i><b><u>Pygmalion</u></b></i>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd607e",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 12,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "In this play, one character goes out in the rain to fetch a cab for his mother and sister, but it is stolen by the lead actress when they disappear. That character sticks her tongue out at her father when he appears to ask for money, and responds \"not bloody likely!\" to a question about walking. When her father reappears at the end of this play, that character is caught (*) code-switching, and later announces that she plans on marrying Freddy. Two phonetics experts meet in Covent Garden and make a bet over teaching a flower girl to speak \"properly\" in, for 10 points, what George Bernard Shaw play about Henry Higgins, Colonel Pickering, and Eliza Doolittle?"
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b529f3",
+            "question": "<b>The author of this play rejected a happier ending devised by Sir Herbert Tree, saying Tree “ought to be shot” for it. A character in this work who lives at Wimpole Place is accused of working for the police since he is taking notes. A dustman in this play becomes wealthy after he is jokingly called England’s “most original (*)</b> moralist”; that man’s daughter in this play marries a man who bumps into her at Covent Garden named Freddy Eynsford-Hill. This play centers on a bet between Henry Higgins and Colonel Pickering. For 10 points, name this play about the flower girl Eliza Doolittle, written by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b529ec",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.386Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "The author of this play rejected a happier ending devised by Sir Herbert Tree, saying Tree \"ought to be shot\" for it. A character in this work who lives at Wimpole Place is accused of working for the police since he is taking notes. A dustman in this play becomes wealthy after he is jokingly called England's \"most original (*) moralist\"; that man's daughter in this play marries a man who bumps into her at Covent Garden named Freddy Eynsford-Hill. This play centers on a bet between Henry Higgins and Colonel Pickering. For 10 points, name this play about the flower girl Eliza Doolittle, written by George Bernard Shaw."
+        },
+        {
+            "_id": "64046cc6de59b8af97422d57",
+            "question": "<b>The author of this play rejected an alternate ending written by Herbert Tree, and one character receives a fortune from Ezra Wannafeller after he is praised for being England’s “most original moralist.” The heroine of this play throws her slippers at a man who had previously passed off her comments as “the new small talk.” This play centers on a </b>(*) phonetics professor’s bet with Colonel Pickering that he can pass a Cockney flower girl off as a duchess. For 10 points, name this play about Eliza Doolittle and her teacher Henry Higgins, written by George Bernard Shaw.",
+            "answer": "<i><b><u>Pygmalion</u></b></i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "64046cc6de59b8af97422d50",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "64046cc6de59b8af97422d4f",
+                "name": "2017 WHAQ",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:39.225Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "The author of this play rejected an alternate ending written by Herbert Tree, and one character receives a fortune from Ezra Wannafeller after he is praised for being England's \"most original moralist.\" The heroine of this play throws her slippers at a man who had previously passed off her comments as \"the new small talk.\" This play centers on a (*) phonetics professor's bet with Colonel Pickering that he can pass a Cockney flower girl off as a duchess. For 10 points, name this play about Eliza Doolittle and her teacher Henry Higgins, written by George Bernard Shaw."
+        },
+        {
+            "_id": "639f7290036417219c961cd1",
+            "question": "<b>In this play, a millionaire is convinced that a man is the “most original moralist” of England and pays him to give lectures on morality. Clara is impressed with the “new small talk” of a girl who hurls slippers at another character in this play. That girl marries (*)</b> Freddy Eynsford Hill. This play has been adapted as the musical and film My Fair Lady. Professor Higgins tries to teach Eliza Doolittle to speak like a duchess in, for 10 points, what George Bernard Shaw play named after a mythical character that fell in love with one of his sculptures?",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "639f7290036417219c961cbd",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "639f7290036417219c961c3e",
+                "name": "2017 RMBCT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.504Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 20,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "In this play, a millionaire is convinced that a man is the \"most original moralist\" of England and pays him to give lectures on morality. Clara is impressed with the \"new small talk\" of a girl who hurls slippers at another character in this play. That girl marries (*) Freddy Eynsford Hill. This play has been adapted as the musical and film My Fair Lady. Professor Higgins tries to teach Eliza Doolittle to speak like a duchess in, for 10 points, what George Bernard Shaw play named after a mythical character that fell in love with one of his sculptures?"
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31c1f",
+            "question": "<b>In this play, one character makes fun of some characters for calling the police after a girl is called a “lost umbrella”. A character in this play has had six wives and becomes a morality lecturer later in the play. The daughter of that character is first seen at (*)</b> Covent Garden, and decided to open a flower shop and marry Freddy at the play’s ending. Colonel Pickering makes a bet with Henry Higgins in this play that he will teach Eliza Doolittle to speak like an educated lady. For 10 points, identify this play that inspired My Fair Lady and was written by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31c14",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.494Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 11,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "In this play, one character makes fun of some characters for calling the police after a girl is called a \"lost umbrella\". A character in this play has had six wives and becomes a morality lecturer later in the play. The daughter of that character is first seen at (*) Covent Garden, and decided to open a flower shop and marry Freddy at the play's ending. Colonel Pickering makes a bet with Henry Higgins in this play that he will teach Eliza Doolittle to speak like an educated lady. For 10 points, identify this play that inspired My Fair Lady and was written by George Bernard Shaw."
+        },
+        {
+            "_id": "62eec31bb669367617b8c8d8",
+            "question": "<b>A character in this play throws the ring he gave to a girl into a fireplace after she throws slippers at him. A central character’s father tours England giving lectures about morality after being left money by a millionaire. A character in this play eventually marries (*)</b> Freddy Eynsford Hill and was the focus of a wager following her time as a flower girl. This play begins in Covent Garden with Colonel Pickering meeting the two main characters. For 10 points, name this play in which Henry Higgins gives speaking lessons to Eliza Doolittle, by George Bernard Shaw.",
+            "answer": "<i><b><u>Pygmalion</u></b></i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62eec31bb669367617b8c8d1",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62eec31bb669367617b8c7d4",
+                "name": "2015 GSAC",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2025-08-01T15:42:55.830Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "A character in this play throws the ring he gave to a girl into a fireplace after she throws slippers at him. A central character's father tours England giving lectures about morality after being left money by a millionaire. A character in this play eventually marries (*) Freddy Eynsford Hill and was the focus of a wager following her time as a flower girl. This play begins in Covent Garden with Colonel Pickering meeting the two main characters. For 10 points, name this play in which Henry Higgins gives speaking lessons to Eliza Doolittle, by George Bernard Shaw."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d300",
+            "question": "<b>This play abruptly ends in an epilogue claiming the rest wouldn’t need to be told if people weren’t obsessed with happy endings. This play’s opening scene includes characters called “The Sarcastic Bystander” and “The Note-Taker.” A scoundrel in this play gets a fortune in a millionaire’s will, as long as he lectures about public morals. This play’s protagonist sensationally shouts “Not (*)</b> bloody likely!” which impresses Freddy Eynsford-Hill. Colonel Pickering and Professor Higgins bet that a Cockney flowergirl can pass as an English duchess in this play. For 10 points, name this play about Eliza Doolittle written by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d2fd",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d1ac",
+                "name": "2015 BISB",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 3,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "This play abruptly ends in an epilogue claiming the rest wouldn't need to be told if people weren't obsessed with happy endings. This play's opening scene includes characters called \"The Sarcastic Bystander\" and \"The Note-Taker.\" A scoundrel in this play gets a fortune in a millionaire's will, as long as he lectures about public morals. This play's protagonist sensationally shouts \"Not (*) bloody likely!\" which impresses Freddy Eynsford-Hill. Colonel Pickering and Professor Higgins bet that a Cockney flowergirl can pass as an English duchess in this play. For 10 points, name this play about Eliza Doolittle written by George Bernard Shaw."
+        },
+        {
+            "_id": "62eec0e50657a21915d9f5f1",
+            "question": "In this play, Ezra Wannafeller pays a character whom he is told is Britain’s most “original moralist” to give lectures on morality. In its first act, a notetaker in Convent Garden is accused of being a policeman. Mrs. Pearce dresses this play’s main female character in a blue kimono, while that character’s father, Alfred, asks for money downstairs. Freddy Hill is taken with the main character’s way of speaking and eventually marries her. In this play's second act, Colonel Pickering, a “student of Indian dialects,” makes a wager with a phonetics professor about a Cockney flower girl. For 10 points, name this play where Henry Higgins attempts to reform Eliza Doolittle, by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f5e1",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.364Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 16,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "In this play, Ezra Wannafeller pays a character whom he is told is Britain's most \"original moralist\" to give lectures on morality. In its first act, a notetaker in Convent Garden is accused of being a policeman. Mrs. Pearce dresses this play's main female character in a blue kimono, while that character's father, Alfred, asks for money downstairs. Freddy Hill is taken with the main character's way of speaking and eventually marries her. In this play's second act, Colonel Pickering, a \"student of Indian dialects,\" makes a wager with a phonetics professor about a Cockney flower girl. For 10 points, name this play where Henry Higgins attempts to reform Eliza Doolittle, by George Bernard Shaw."
+        },
+        {
+            "_id": "62fdc23fc76481561474a009",
+            "question": "<b>In this play, one character inherits a fortune after a millionaire is convinced that he is the “most original moralist” of England. In an earlier scene, a young lady pays a shilling in Wimpole Street to be able to work in a flower shop; that character later marries (*)</b> Freddy Eynsford Hill. This play begins in Covent Garden, where an interpreter of Indian dialect, Colonel Pickering, accepts a bet with a phonetics professor that the latter can change a cockney-speaking girl into a proper woman. For 10 points, identify this play in which Eliza Doolittle betrays Henry Higgins, written by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fdc23fc76481561474a007",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.744Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 2,
+            "answer_sanitized": "Pygmalion",
+            "question_sanitized": "In this play, one character inherits a fortune after a millionaire is convinced that he is the \"most original moralist\" of England. In an earlier scene, a young lady pays a shilling in Wimpole Street to be able to work in a flower shop; that character later marries (*) Freddy Eynsford Hill. This play begins in Covent Garden, where an interpreter of Indian dialect, Colonel Pickering, accepts a bet with a phonetics professor that the latter can change a cockney-speaking girl into a proper woman. For 10 points, identify this play in which Eliza Doolittle betrays Henry Higgins, written by George Bernard Shaw."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43aa4c",
+            "question": "<b>An epilogue to this play discusses how Clara begins reading the novels of H.G. Wells. One character in this play angrily throws a pair of slippers at another, and that character's father is jokingly recommended as a moralist to a millionaire. This play begins with a man identifying people's origins in Covent Garden, where (*)</b> Freddy Hill appears as well. Colonel Pickering makes a bet with a phonetics professor in this play that he can correct a flower girl's Cockney accent and pass her off as a duchess. For 10 points, name this play in which Professor Henry Higgins gives Eliza Doolittle elocution lessons, a work by George Bernard Shaw.",
+            "answer": "<b><u>Pygmalion</u></b> (do not accept or prompt on \"My Fair Lady\")",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43aa45",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 7,
+            "answer_sanitized": "Pygmalion (do not accept or prompt on \"My Fair Lady\")",
+            "question_sanitized": "An epilogue to this play discusses how Clara begins reading the novels of H.G. Wells. One character in this play angrily throws a pair of slippers at another, and that character's father is jokingly recommended as a moralist to a millionaire. This play begins with a man identifying people's origins in Covent Garden, where (*) Freddy Hill appears as well. Colonel Pickering makes a bet with a phonetics professor in this play that he can correct a flower girl's Cockney accent and pass her off as a duchess. For 10 points, name this play in which Professor Henry Higgins gives Eliza Doolittle elocution lessons, a work by George Bernard Shaw."
+        }
+    ],
+    "bonuses": []
+}

@@ -1,0 +1,1591 @@
+{
+    "tossups": [
+        {
+            "_id": "689a0d6d2d8608f4ad85186a",
+            "question": "<b>A novel by this author opens with a doctor investigating the poisoning of his chess partner, but soon after falling from a tree while trying to catch a parrot. In a novel by this author, a ship captain is convinced to raise a yellow flag so his cruise with Fermina is stuck in a river. Characters created by this author, including one tied to a tree and speaking Latin or another being born with a (*)</b> pig’s tail, are described in a manuscript Aureliano reads before being sucked into a whirlwind. This author created several generations of the Buendía family who reside in the village of Macondo. For 10 points, name this Colombian author of <i>Love in the Time of Cholera</i> and <i>One Hundred Years of Solitude</i>.",
+            "question_sanitized": "A novel by this author opens with a doctor investigating the poisoning of his chess partner, but soon after falling from a tree while trying to catch a parrot. In a novel by this author, a ship captain is convinced to raise a yellow flag so his cruise with Fermina is stuck in a river. Characters created by this author, including one tied to a tree and speaking Latin or another being born with a (*) pig's tail, are described in a manuscript Aureliano reads before being sucked into a whirlwind. This author created several generations of the Buendia family who reside in the village of Macondo. For 10 points, name this Colombian author of Love in the Time of Cholera and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> [prompt on <u>Márquez</u>]",
+            "answer_sanitized": "Gabriel Garcia Marquez [prompt on Marquez]",
+            "updatedAt": "2025-08-11T15:34:05.607Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689a0d6d2d8608f4ad851869",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "689a0d692d8608f4ad851772",
+                "name": "2025 SHOW-ME",
+                "year": 2025,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68b2ff0f8940d9f7c563a29a",
+            "question": "<b>A character in this novel has an idea for using a giant magnifying glass as a weapon. Ants eat a child in this novel who is the product of incest. In this novel, a man recalls the first time his father took him to discover (*) </b>ice. This novel opens with Colonel Aureliano facing a firing squad. For 10 points, name this work about generations of the Buendia (“BWEN-dia”) family in Macondo, a magical realist novel by Gabriel Garcia Marquez.",
+            "question_sanitized": "A character in this novel has an idea for using a giant magnifying glass as a weapon. Ants eat a child in this novel who is the product of incest. In this novel, a man recalls the first time his father took him to discover (*) ice. This novel opens with Colonel Aureliano facing a firing squad. For 10 points, name this work about generations of the Buendia (\"BWEN-dia\") family in Macondo, a magical realist novel by Gabriel Garcia Marquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [or <i><b><u>Cien</u></b></i> <i><b><u>Años</u></b><b><u> de Soledad</u></b></i>]",
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien Anos de Soledad]",
+            "updatedAt": "2025-08-30T13:39:27.324Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b2ff0f8940d9f7c563a299",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "68b2ff0c8940d9f7c563a115",
+                "name": "2024 Satellite",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "6983ff71ebb0dabe80252170",
+            "question": "<b>A character in this novel drinks hot chocolate and levitates to attempt to prove God’s existence; that character is Father Nicanor. One character in this novel starts speaking only in Latin and dies tied to a chestnut tree. Ash Wednesday crosses distinguish seventeen characters in this novel with the same first name. Ants eat a baby born with a (*)</b> pig’s tail in this novel, proving the warnings of Úrsula Iguarán true. Aureliano finishes reading a manuscript as a windstorm destroys Macondo at this novel’s end. For 10 points, name this novel about the Buendía family, by Gabriel García Márquez.",
+            "question_sanitized": "A character in this novel drinks hot chocolate and levitates to attempt to prove God's existence; that character is Father Nicanor. One character in this novel starts speaking only in Latin and dies tied to a chestnut tree. Ash Wednesday crosses distinguish seventeen characters in this novel with the same first name. Ants eat a baby born with a (*) pig's tail in this novel, proving the warnings of Ursula Iguaran true. Aureliano finishes reading a manuscript as a windstorm destroys Macondo at this novel's end. For 10 points, name this novel about the Buendia family, by Gabriel Garcia Marquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [or <i><b><u>Cien años de soledad</u></b></i>]",
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien anos de soledad]",
+            "updatedAt": "2026-02-05T02:24:49.421Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "difficulty": 3,
+            "packet": {
+                "_id": "6983ff71ebb0dabe80252168",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "6983ff6febb0dabe80252071",
+                "name": "2024 SITH",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68d80885f2b1f8e7f39132ee",
+            "question": "<b>A man in this novel escapes from a train carrying the corpses of thousands of </b> <b>massacred strikers. In this novel, seventeen men with Ash Wednesday crosses are shot in the forehead. This novel begins by describing a man who entered a tent owned by Melquíades (mel-kee-AHD-ays) to touch (*)</b> ice recalled the experience “Many years later, as he faced the firing squad,” Aureliano is born with a pig's tail in this novel, in which Ursula Iguaran marries José Arcadio Buendía. The town of Macondo appears in, for 10 points, what novel by Gabriel García Márquez?",
+            "question_sanitized": "A man in this novel escapes from a train carrying the corpses of thousands of massacred strikers. In this novel, seventeen men with Ash Wednesday crosses are shot in the forehead. This novel begins by describing a man who entered a tent owned by Melquiades (mel-kee-AHD-ays) to touch (*) ice recalled the experience \"Many years later, as he faced the firing squad,\" Aureliano is born with a pig's tail in this novel, in which Ursula Iguaran marries Jose Arcadio Buendia. The town of Macondo appears in, for 10 points, what novel by Gabriel Garcia Marquez?",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [or <i><b><u>Cien años de soledad</u></b></i>]",
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien anos de soledad]",
+            "updatedAt": "2025-09-27T15:53:41.247Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68d80885f2b1f8e7f39132e6",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "68d80884f2b1f8e7f391328f",
+                "name": "2024 IQBT Regular Season Set #3",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "69390703f4e555b6374211ae",
+            "question": "<b>One character in this novel is haunted by the ghost of a man who is killed by a spear after losing a cock fight. Several characters in this novel are murdered after receiving permanent Lenten crosses at an Ash Wednesday service. Another character in this novel witnesses thousands of corpses on a train after a massacre of striking (*)</b> banana workers. Ants devour the corpse of a newborn baby in this novel, fulfilling prophecies written in Sanskrit by Melquíades. This novel ends as a wind storm destroys Macondo, a town founded by Jose Arcadio Buendía. For 10 points, name this magical realist novel by Gabriel García Márquez.",
+            "question_sanitized": "One character in this novel is haunted by the ghost of a man who is killed by a spear after losing a cock fight. Several characters in this novel are murdered after receiving permanent Lenten crosses at an Ash Wednesday service. Another character in this novel witnesses thousands of corpses on a train after a massacre of striking (*) banana workers. Ants devour the corpse of a newborn baby in this novel, fulfilling prophecies written in Sanskrit by Melquiades. This novel ends as a wind storm destroys Macondo, a town founded by Jose Arcadio Buendia. For 10 points, name this magical realist novel by Gabriel Garcia Marquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [or <i><b><u>Cien años de soledad</u></b></i>]",
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien anos de soledad]",
+            "updatedAt": "2025-12-10T05:37:07.674Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 20,
+            "difficulty": 3,
+            "packet": {
+                "_id": "69390703f4e555b63742119a",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "69390700f4e555b637420fad",
+                "name": "2024 CALISTO",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66423ff1515f1173a58a2742",
+            "question": "<b>A character in this novel goes mute after guards paralyze their boyfriend, who is always followed by yellow butterflies. Yellow flowers rain from the sky when a character in this novel dies after spending the end of their life tied to a chestnut tree. It rains for five years in this novel after a massacre of striking plantation workers. Police execute seventeen illegitimate (*)</b> sons in this novel with the same name, revealed by ash crosses on their foreheads. While facing a firing squad, a character in this novel remembers when their father took them to visit Melquiades (mel-kee-AA-des) during the founding of Macondo. For 10 points, name this novel about generations of the Buendia family, by Gabriel Garcia Marquez.",
+            "question_sanitized": "A character in this novel goes mute after guards paralyze their boyfriend, who is always followed by yellow butterflies. Yellow flowers rain from the sky when a character in this novel dies after spending the end of their life tied to a chestnut tree. It rains for five years in this novel after a massacre of striking plantation workers. Police execute seventeen illegitimate (*) sons in this novel with the same name, revealed by ash crosses on their foreheads. While facing a firing squad, a character in this novel remembers when their father took them to visit Melquiades (mel-kee-AA-des) during the founding of Macondo. For 10 points, name this novel about generations of the Buendia family, by Gabriel Garcia Marquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [or <i><b><u>Cien Años de Soledad</u></b></i>]",
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien Anos de Soledad]",
+            "updatedAt": "2024-05-13T16:29:37.918Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 14,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66423ff1515f1173a58a2734",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "66423ff1515f1173a58a2733",
+                "name": "2023 Planetfall",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66f0f7235f18a88258296d4a",
+            "question": "<b>A vacationing family awakens in Ludovico’s bedchamber in one work from this author’s collection </b><i><b>Strange Pilgrims</b></i><b>. One novel by this author involves a man dying in an attempt to get his parrot out of a mango tree and features the characters [*]</b> Dr. Urbino and Fermina Daza. An incestuous relationship between Amaranta and Aureliano occurs in a novel by this author set in Macondo. For ten points, name this Colombian author who wrote about the Buendía family in <i>One Hundred Years of Solitude</i>.",
+            "question_sanitized": "A vacationing family awakens in Ludovico's bedchamber in one work from this author's collection Strange Pilgrims. One novel by this author involves a man dying in an attempt to get his parrot out of a mango tree and features the characters [*] Dr. Urbino and Fermina Daza. An incestuous relationship between Amaranta and Aureliano occurs in a novel by this author set in Macondo. For ten points, name this Colombian author who wrote about the Buendia family in One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> (prompt on partial answers like <u>García</u> or <u>Márquez</u>) (The first work mentioned is “The Ghosts of August” and the second is <i>Love in the Time of Cholera</i>)",
+            "answer_sanitized": "Gabriel Garcia Marquez (prompt on partial answers like Garcia or Marquez) (The first work mentioned is \"The Ghosts of August\" and the second is Love in the Time of Cholera)",
+            "updatedAt": "2024-09-23T05:05:39.557Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66f0f7235f18a88258296d3a",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "66f0f7225f18a88258296be2",
+                "name": "2023 CARD",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb768051389c667bd1b5",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb768051389c667bd1ae",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>One character in this novel goes crazy trying to decipher the mysteries of the universe, and starts speaking only in Latin, forcing his family to tie him to a chestnut tree. Another character in this novel is a successful revolutionary leader with 17 identically named sons, all of which are killed. In this novel, Amaranta Ursula has a child with a (*)</b> pig’s tail that is doomed to be consumed by rats. A powerful wind destroys the town of Macondo in, for 10 points, what Gabriel Garcia Marquez novel depicting the fall of the Buendia family?",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> [accept <b><u>Cien Años de Soledad</u></b>]",
+            "updatedAt": "2023-10-17T16:51:02.479Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "One Hundred Years of Solitude [accept Cien Anos de Soledad]",
+            "question_sanitized": "One character in this novel goes crazy trying to decipher the mysteries of the universe, and starts speaking only in Latin, forcing his family to tie him to a chestnut tree. Another character in this novel is a successful revolutionary leader with 17 identically named sons, all of which are killed. In this novel, Amaranta Ursula has a child with a (*) pig's tail that is doomed to be consumed by rats. A powerful wind destroys the town of Macondo in, for 10 points, what Gabriel Garcia Marquez novel depicting the fall of the Buendia family?"
+        },
+        {
+            "_id": "635b5bc633afc95b57f7e5cc",
+            "question": "In one novel by this author, a loose tile from the floor hides an account book with the strongbox combination, and it is found after a photographer commits suicide. At the end of that novel, this author wrote that the New Fidelity boat was waving the yellow plague flag after the boat is used by Florentino and Fermina [fair-MEE-nah]. In another novel by this author, the future is predicted by the gypsy Melquíades [mel-KEE-ah-dayss]. This author wrote that novel about the family started by Úrsula Iguarán [OOR-soo-lah ee-gwah-RAHN] and José Arcadio Buendía, who start the town of Macondo. For 10 points, name this Colombian author of Love in the Time of Cholera [KAH-luh-ruh] and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García</u></b> Márquez [prompt on <b><u>Márquez</u></b><u>]</u>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "635b5bc633afc95b57f7e5bf",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "635b5bc633afc95b57f7e58d",
+                "name": "2022 Reinstein",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.494Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 13,
+            "answer_sanitized": "Gabriel Garcia Marquez [prompt on Marquez]",
+            "question_sanitized": "In one novel by this author, a loose tile from the floor hides an account book with the strongbox combination, and it is found after a photographer commits suicide. At the end of that novel, this author wrote that the New Fidelity boat was waving the yellow plague flag after the boat is used by Florentino and Fermina [fair-MEE-nah]. In another novel by this author, the future is predicted by the gypsy Melquiades [mel-KEE-ah-dayss]. This author wrote that novel about the family started by Ursula Iguaran [OOR-soo-lah ee-gwah-RAHN] and Jose Arcadio Buendia, who start the town of Macondo. For 10 points, name this Colombian author of Love in the Time of Cholera [KAH-luh-ruh] and One Hundred Years of Solitude."
+        },
+        {
+            "_id": "63506cec1b4438a94f2a2acc",
+            "question": "<b>A novel by this author begins with the suicide of chess player Jerimiah de Saint-Amor. In that novel by this author, a character dies trying to grasp a parrot off a mango tree, allowing his widow to love Florentino Ariza. A character in another novel by this author goes crazy and only speaks Latin, resulting in them being chained to a (*)</b> chestnut tree. A character who is devoured by ants is born with a pig’s tail in a novel by this author. The Buendia family lives in Macondo in a novel by this author. For 10 points, name this Colombian author of Love in the Time of Cholera and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> [prompt on <u>GGM</u>]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63506cec1b4438a94f2a2ac7",
+                "name": "Packet 2 - MSQB Madness II",
+                "number": 4
+            },
+            "set": {
+                "_id": "63506cec1b4438a94f2a2a87",
+                "name": "2022 MSQB Madness",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-12-18T05:23:55.643Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 5,
+            "answer_sanitized": "Gabriel Garcia Marquez [prompt on GGM]",
+            "question_sanitized": "A novel by this author begins with the suicide of chess player Jerimiah de Saint-Amor. In that novel by this author, a character dies trying to grasp a parrot off a mango tree, allowing his widow to love Florentino Ariza. A character in another novel by this author goes crazy and only speaks Latin, resulting in them being chained to a (*) chestnut tree. A character who is devoured by ants is born with a pig's tail in a novel by this author. The Buendia family lives in Macondo in a novel by this author. For 10 points, name this Colombian author of Love in the Time of Cholera and One Hundred Years of Solitude."
+        },
+        {
+            "_id": "64a0ccb31634f2d5eb7dec4c",
+            "question": "<b>A character in this novel fails to realize “it is easier to start a war than to end it.” Despite the stench of gunpowder, no weapon was found to have murdered a character in this novel, whose blood trickles through the street. In this novel, only one man remembers the massacre of (*)</b> three hundred plantation workers. A character from this novel fears that babies born from incest will grow a pig’s tail. In this novel, Melquíades brings ice, fascinating José Arcadio, the patriarch of the Buendía family. For 10 points, name this magical realist novel set in Macondo, written by Gabriel García Márquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> [accept <i><b><u>Cien Años de Soledad</u></b></i>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "64a0ccb31634f2d5eb7dec44",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "64a0ccb31634f2d5eb7deafb",
+                "name": "2022 KICKOFF",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-05T02:32:32.710Z",
+            "difficulty": 3,
+            "year": 2022,
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "One Hundred Years of Solitude [accept Cien Anos de Soledad]",
+            "question_sanitized": "A character in this novel fails to realize \"it is easier to start a war than to end it.\" Despite the stench of gunpowder, no weapon was found to have murdered a character in this novel, whose blood trickles through the street. In this novel, only one man remembers the massacre of (*) three hundred plantation workers. A character from this novel fears that babies born from incest will grow a pig's tail. In this novel, Melquiades brings ice, fascinating Jose Arcadio, the patriarch of the Buendia family. For 10 points, name this magical realist novel set in Macondo, written by Gabriel Garcia Marquez."
+        },
+        {
+            "_id": "62ec2b2977063e8d403f0896",
+            "question": "<b>In this novel, a character escapes from a train full of “man corpses, woman corpses, child corpses” headed to the sea. A woman in this novel who corresponds with “invisible doctors” arranges for a man constantly followed by yellow butterflies to be shot. A plague of insomnia in this novel is caused by the dirt-eating orphan Rebeca. In this novel, a character who is tied to a chestnut tree befriends (*)</b> Melquíades. This novel opens with Colonel Aureliano recalling “that distant afternoon when his father took him to discover ice” as he is facing a firing squad. For 10 points, name this novel set in Macondo about the decline of the Buendía family, written by Gabriel García Márquez.",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> [or <b><u>Cien años de soledad</u></b>]",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f0889",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.296Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "World Literature",
+            "number": 13,
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien anos de soledad]",
+            "question_sanitized": "In this novel, a character escapes from a train full of \"man corpses, woman corpses, child corpses\" headed to the sea. A woman in this novel who corresponds with \"invisible doctors\" arranges for a man constantly followed by yellow butterflies to be shot. A plague of insomnia in this novel is caused by the dirt-eating orphan Rebeca. In this novel, a character who is tied to a chestnut tree befriends (*) Melquiades. This novel opens with Colonel Aureliano recalling \"that distant afternoon when his father took him to discover ice\" as he is facing a firing squad. For 10 points, name this novel set in Macondo about the decline of the Buendia family, written by Gabriel Garcia Marquez."
+        },
+        {
+            "_id": "62e1531ffa61a9ba79f35aaf",
+            "question": "<b>A character in this novel goes crazy and believes days are repeating themselves after believing he has invented perpetual motion; he then only speaks in Latin and is tied to a tree until his death. In this novel, a Colonel from a civil war crafts golden fish in his workshop and has 17 sons all sharing his name. One character in this book has an incestuous relationship that produces a child with the (*)</b> tail of a pig and leads to the death of Amaranta Ursula. A list of misfortunes predicted by the gypsy Melquiades is read by Aureliano Buendia as the town of Macondo is destroyed at the end of, for 10 points, what novel by Gabriel Garcia Marquez?",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> (or <b><u>Cien Anos de Soledad</u></b>; accept <b><u>A Hundred Years of</u></b> <b><u>Solitude</u></b>)",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e1531ffa61a9ba79f35aa7",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e1531ffa61a9ba79f35aa6",
+                "name": "2021 AQBL February Set",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.272Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "One Hundred Years of Solitude (or Cien Anos de Soledad; accept A Hundred Years of Solitude)",
+            "question_sanitized": "A character in this novel goes crazy and believes days are repeating themselves after believing he has invented perpetual motion; he then only speaks in Latin and is tied to a tree until his death. In this novel, a Colonel from a civil war crafts golden fish in his workshop and has 17 sons all sharing his name. One character in this book has an incestuous relationship that produces a child with the (*) tail of a pig and leads to the death of Amaranta Ursula. A list of misfortunes predicted by the gypsy Melquiades is read by Aureliano Buendia as the town of Macondo is destroyed at the end of, for 10 points, what novel by Gabriel Garcia Marquez?"
+        },
+        {
+            "_id": "63e3f13e1843aa59132016ac",
+            "question": "<b>This writer wrote of a man who eats gardenias and rose petals in order to show his affection for another character. That man works in the River Company in order to make money to gain the love of the woman whom he has loved for 51 years, the widower of the celebrated (*)</b> Dr. Juvenal Urbino, Fermina, on a river boat. In another work by this author, Aureliano Buendia, who loses his memory after losing 32 civil wars, is the first resident of Macondo. For 10 points, name this Colombian author of Love in the Time of Cholera and 100 Years of Solitude .",
+            "answer": "Gabriel <b><u>Garcia Marquez</u></b> (prompt on partial answer)",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "63e3f13e1843aa591320169a",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "63e3f13e1843aa5913201699",
+                "name": "2020 TAPIR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.573Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 18,
+            "answer_sanitized": "Gabriel Garcia Marquez (prompt on partial answer)",
+            "question_sanitized": "This writer wrote of a man who eats gardenias and rose petals in order to show his affection for another character. That man works in the River Company in order to make money to gain the love of the woman whom he has loved for 51 years, the widower of the celebrated (*) Dr. Juvenal Urbino, Fermina, on a river boat. In another work by this author, Aureliano Buendia, who loses his memory after losing 32 civil wars, is the first resident of Macondo. For 10 points, name this Colombian author of Love in the Time of Cholera and 100 Years of Solitude ."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52a23",
+            "question": "<b>A character in this novel travels to her relatives’ home with a bag of bones and a rocking chair and eats only dirt. A boy in this novel impregnates Pilar and runs away, causing his mother to leave home soon after the birth of Amaranta. Amaranta’s father mistakes ice for a diamond in this novel and can later speak only in Latin after he is bound to a tree. A character in this novel has 17 children all named (*)</b> Aureliano. The gypsy Melquiades amazes José Arcadio on a visit to Macondo at the beginning of this novel. For 10 points, name this novel about the Buendía family by Gabriel García Márquez.",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> [accept <b><u>Cien Años de Soledad</u></b>; accept <b><u>A Hundred Years of Solitude]</u></b>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52a16",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b52997",
+                "name": "2019 WAIT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.386Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 13,
+            "answer_sanitized": "One Hundred Years of Solitude [accept Cien Anos de Soledad; accept A Hundred Years of Solitude]",
+            "question_sanitized": "A character in this novel travels to her relatives' home with a bag of bones and a rocking chair and eats only dirt. A boy in this novel impregnates Pilar and runs away, causing his mother to leave home soon after the birth of Amaranta. Amaranta's father mistakes ice for a diamond in this novel and can later speak only in Latin after he is bound to a tree. A character in this novel has 17 children all named (*) Aureliano. The gypsy Melquiades amazes Jose Arcadio on a visit to Macondo at the beginning of this novel. For 10 points, name this novel about the Buendia family by Gabriel Garcia Marquez."
+        },
+        {
+            "_id": "62e0023a69364e383bef69cf",
+            "question": "<b>In one novel by this author, a 17-year old girl kills herself after her elderly lover dumps her around the time she fails to pass her exams and is named America. In another novel by this author, an Italian pianola instructor named Pietro Crespi kills himself after failing to court (*)</b> Rebeca and Amaranta. After a doctor in a novel by this author dies while trying to catch a parrot, his wife Fermina remarries her earlier love interest Florentino Ariza. A different novel by this author follows many characters of the Buendia family in Macondo. For 10 points, name this “magical realist” author of Love in the Time of Cholera and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> [or Gabriel José de la Concordia <b><u>García Márquez</u></b>; prompt on partial]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef69cd",
+                "name": "RAFT Packet 04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.218Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "Gabriel Garcia Marquez [or Gabriel Jose de la Concordia Garcia Marquez; prompt on partial]",
+            "question_sanitized": "In one novel by this author, a 17-year old girl kills herself after her elderly lover dumps her around the time she fails to pass her exams and is named America. In another novel by this author, an Italian pianola instructor named Pietro Crespi kills himself after failing to court (*) Rebeca and Amaranta. After a doctor in a novel by this author dies while trying to catch a parrot, his wife Fermina remarries her earlier love interest Florentino Ariza. A different novel by this author follows many characters of the Buendia family in Macondo. For 10 points, name this \"magical realist\" author of Love in the Time of Cholera and One Hundred Years of Solitude."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b527d3",
+            "question": "<b>In one novella by this author, a female character is advised by her friends to stain her sheets with Mercurochrome on her wedding night so her husband will think she is a virgin. That woman, Angela Vicario, reveals to her brothers that Santiago Nasar deflowered her. In another of this author’s novels, a Sanskrit manuscript reveals that the last member of a familial line is “being eaten by (*)</b> ants.” This author created the character Melquiades [mel-kai-uh-dees], who introduces novelties such as ice to the village of Macondo in this man’s most famous novel. For 10 points, name this Colombian author of Chronicle of a Death Foretold and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>García Márquez</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b527c9",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.396Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "World Literature",
+            "number": 10,
+            "answer_sanitized": "Gabriel Garcia Marquez",
+            "question_sanitized": "In one novella by this author, a female character is advised by her friends to stain her sheets with Mercurochrome on her wedding night so her husband will think she is a virgin. That woman, Angela Vicario, reveals to her brothers that Santiago Nasar deflowered her. In another of this author's novels, a Sanskrit manuscript reveals that the last member of a familial line is \"being eaten by (*) ants.\" This author created the character Melquiades [mel-kai-uh-dees], who introduces novelties such as ice to the village of Macondo in this man's most famous novel. For 10 points, name this Colombian author of Chronicle of a Death Foretold and One Hundred Years of Solitude."
+        },
+        {
+            "_id": "63167de399ac1f87e75a5438",
+            "question": "<b>Before consummating his wedding in this novel, one character tells his wife that “If you bear iguanas, we’ll raise iguanas.” Another character in this novel blames a priest for causing the death of seventeen children by marking them with Ash Wednesday crosses that would not wash off. The theme of time repeating itself in this novel is represented by characters sharing the same name as their ancestors-- such as Amaranta, (*)</b> Jose Arcadio, and Aureliano. Taking place in the town of Macondo is, for 10 points, what novel about the Buendia family by Gabriel Garcia Marquez?",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> [or <b><u>Cien años de soledad</u></b>]",
+            "subcategory": "European Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a5429",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien anos de soledad]",
+            "question_sanitized": "Before consummating his wedding in this novel, one character tells his wife that \"If you bear iguanas, we'll raise iguanas.\" Another character in this novel blames a priest for causing the death of seventeen children by marking them with Ash Wednesday crosses that would not wash off. The theme of time repeating itself in this novel is represented by characters sharing the same name as their ancestors-- such as Amaranta, (*) Jose Arcadio, and Aureliano. Taking place in the town of Macondo is, for 10 points, what novel about the Buendia family by Gabriel Garcia Marquez?"
+        },
+        {
+            "_id": "62d98018f67c8a6f6e0a86d7",
+            "question": "<b>In a story by this author, a fourteen-year-old girl is promised by Ulises that they’ll live off diamonds smuggled inside oranges, and in another story by this author, a person initially covered in jellyfish tentacles and seaweed is given the name Esteban. This author of “Innocent Eréndira” and a story about the (*) </b>“handsomest man” wrote a book in which Remedios the Beauty ascends to heaven and a child with a pig’s tail is devoured by ants. This author’s most famous novel opens with Colonel Aureliano Buendia reminiscing about ice and facing a firing squad in the town of Macondo. For 10 points, name this author of <i>One Hundred Years of</i> <i>Solitude</i>.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> (gently prompt on <u>Márquez</u> and tell the player that the surname involves two names)",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98018f67c8a6f6e0a86ce",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "62d98018f67c8a6f6e0a84a0",
+                "name": "2018 HFT",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T17:35:18.947Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 9,
+            "answer_sanitized": "Gabriel Garcia Marquez (gently prompt on Marquez and tell the player that the surname involves two names)",
+            "question_sanitized": "In a story by this author, a fourteen-year-old girl is promised by Ulises that they'll live off diamonds smuggled inside oranges, and in another story by this author, a person initially covered in jellyfish tentacles and seaweed is given the name Esteban. This author of \"Innocent Erendira\" and a story about the (*) \"handsomest man\" wrote a book in which Remedios the Beauty ascends to heaven and a child with a pig's tail is devoured by ants. This author's most famous novel opens with Colonel Aureliano Buendia reminiscing about ice and facing a firing squad in the town of Macondo. For 10 points, name this author of One Hundred Years of Solitude."
+        },
+        {
+            "_id": "62edc1ba974521c293e49426",
+            "question": "<b>A character in this novel buries three sacks of gold for men who brought her a statue of Saint Joseph. Seventeen brothers in this novel receive Ash Wednesday crosses that become permanent, and their father builds fishes out of (*)</b> gold in his workshop. A manuscript by Melquiades is deciphered by Aureliano in this novel as a storm destroys the city of Macondo. For 10 points, name this novel about the Buendia family written by Gabriel Garcia Marquez.",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> [or <b><u>Cien Años de Soledad</u></b>]",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62edc1ba974521c293e4941d",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62edc1ba974521c293e493ca",
+                "name": "2018 Glasgow Scottie",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.273Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "One Hundred Years of Solitude [or Cien Anos de Soledad]",
+            "question_sanitized": "A character in this novel buries three sacks of gold for men who brought her a statue of Saint Joseph. Seventeen brothers in this novel receive Ash Wednesday crosses that become permanent, and their father builds fishes out of (*) gold in his workshop. A manuscript by Melquiades is deciphered by Aureliano in this novel as a storm destroys the city of Macondo. For 10 points, name this novel about the Buendia family written by Gabriel Garcia Marquez."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a52c",
+            "question": "<b>One of this novel's chapters sees French prostitutes propose a carnival while a man in a workshop crafts golden fish. Its character Petra Cotes doesn't realize her lover is actually two similar-looking brothers. This work ends with a house in disrepair and a deformed child dying from neglect and being consumed by ants. The (*)</b> seven generations in this work begin with Úrsula Iguarán [ee-GWAR-an] and José Arcadio Buendía [bwen-DEE-ah]. The Colombian town of Macondo is the setting of—for 10 points—what Gabriel Garcia Márquez novel about a century of isolation?",
+            "answer": "One <b><u>Hundred Years of Solitude</u></b> or <b><u>Cien años de soledad</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a51c",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a386",
+                "name": "2017 PSACA",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.430Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answer_sanitized": "One Hundred Years of Solitude or Cien anos de soledad",
+            "question_sanitized": "One of this novel's chapters sees French prostitutes propose a carnival while a man in a workshop crafts golden fish. Its character Petra Cotes doesn't realize her lover is actually two similar-looking brothers. This work ends with a house in disrepair and a deformed child dying from neglect and being consumed by ants. The (*) seven generations in this work begin with Ursula Iguaran [ee-GWAR-an] and Jose Arcadio Buendia [bwen-DEE-ah]. The Colombian town of Macondo is the setting of-for 10 points-what Gabriel Garcia Marquez novel about a century of isolation?"
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31bf1",
+            "question": "<b>Supernaturally fertile livestock cause a character in this novel to be wealthy so he throws huge parties. Another character in this novel brings home seventy-two friends home from boarding school. That character is Meme. A baby is born with a pig tail and the mother dies while giving birth in this novel. The Liberal army is led during a (*)</b> Civil War by a character known as the Colonel in this novel. Leaving Riohacha with his wife Úrsula, the patriarch of a family in this novel founds a town after dreaming of a city of mirrors. For 10 points, name this novel about the Buendía family in the town of Macondo that was written by Gabriel Garcia Marquez.",
+            "answer": "<b><u>One Hundred Years of Solitude</u></b> (or <b><u>Cien</u></b> <b><u>años de soledad</u></b>)",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31be8",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-09-15T19:43:14.618Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "One Hundred Years of Solitude (or Cien anos de soledad)",
+            "question_sanitized": "Supernaturally fertile livestock cause a character in this novel to be wealthy so he throws huge parties. Another character in this novel brings home seventy-two friends home from boarding school. That character is Meme. A baby is born with a pig tail and the mother dies while giving birth in this novel. The Liberal army is led during a (*) Civil War by a character known as the Colonel in this novel. Leaving Riohacha with his wife Ursula, the patriarch of a family in this novel founds a town after dreaming of a city of mirrors. For 10 points, name this novel about the Buendia family in the town of Macondo that was written by Gabriel Garcia Marquez."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b533bd",
+            "question": "<b>In a novel by this author, a character who got a bladder infection while serving in the military rejoins the military after being acquitted of a murder. In that novel by this author, a man who buys the house of the widower Xius for his bride Angela returns her to her family on their wedding night, prompting Santiago’s murder by the (*)</b> Vicario brothers. In a novel by this author, a gypsy’s prophecy is fulfilled by the destruction of Macondo, a town founded by José Arcadio. For 10 points, name this Colombian author who followed generations of the Buendía family in the magical realist novel <i>One Hundred Years of Solitude</i>.",
+            "answer": "Gabriel <b><u>García Márquez</u></b> [prompt on partial last name; or Gabriel José de la Concordia <b><u>García Márquez</u></b>]",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b533b8",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:10.969Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 5,
+            "answer_sanitized": "Gabriel Garcia Marquez [prompt on partial last name; or Gabriel Jose de la Concordia Garcia Marquez]",
+            "question_sanitized": "In a novel by this author, a character who got a bladder infection while serving in the military rejoins the military after being acquitted of a murder. In that novel by this author, a man who buys the house of the widower Xius for his bride Angela returns her to her family on their wedding night, prompting Santiago's murder by the (*) Vicario brothers. In a novel by this author, a gypsy's prophecy is fulfilled by the destruction of Macondo, a town founded by Jose Arcadio. For 10 points, name this Colombian author who followed generations of the Buendia family in the magical realist novel One Hundred Years of Solitude."
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a5959",
+            "question": "<b>A character in a novel by this author is threatened for cheating on his fiancée with Angela, but he misses the warning from Cristo Bedoya because he is at his fiancée’s house. In that novel, the Vicario brothers visit a butcher and a milk shop before killing Santiago Nasar. In another novel by this author, a character who crafts golden fish fathers (*)</b> 17 illegitimate sons, who are all assassinated and marked with a cross. That work is set in Macondo and follows the Buendia family. For ten points, name this Colombian author of Chronicle of a Death Foretold and One Hundred Years of Solitude.",
+            "answer": "Gabriel <b><u>Garcia Marquez</u></b>",
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a5956",
+                "name": "4",
+                "number": 4
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a5847",
+                "name": "2017 LIST",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.374Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 3,
+            "answer_sanitized": "Gabriel Garcia Marquez",
+            "question_sanitized": "A character in a novel by this author is threatened for cheating on his fiancee with Angela, but he misses the warning from Cristo Bedoya because he is at his fiancee's house. In that novel, the Vicario brothers visit a butcher and a milk shop before killing Santiago Nasar. In another novel by this author, a character who crafts golden fish fathers (*) 17 illegitimate sons, who are all assassinated and marked with a cross. That work is set in Macondo and follows the Buendia family. For ten points, name this Colombian author of Chronicle of a Death Foretold and One Hundred Years of Solitude."
+        },
+        {
+            "_id": "647044212576885f91e623b5",
+            "question": "<b>In this novel, the spirit of a man murdered in a duel, Prudencio Aguilar, closes his slit throat with plugs of grass and another character sits on a lit stove after pirates attack her hometown. Mr. Herbert and Mr. Brown bring a banana plantation to the central city of this novel and the </b>(*) third character of one name is the only survivor of a massive strike. José Arcadio and Ursula Iguaran leave Riohacha in this novel to found a city “of mirrors” eventually destroyed by a windstorm. That central city is called Macondo. For ten points, name this novel about the Buendia family by Colombian author Gabriel García Márquez.",
+            "answer": "<i><b><u>One Hundred Years of Solitude</u></b></i> or <i><b><u>Cien años de soledad</u></b></i>",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "647044212576885f91e623ae",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "647044212576885f91e621ff",
+                "name": "2016 BASQT",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2025-07-01T02:55:14.518Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 7,
+            "answer_sanitized": "One Hundred Years of Solitude or Cien anos de soledad",
+            "question_sanitized": "In this novel, the spirit of a man murdered in a duel, Prudencio Aguilar, closes his slit throat with plugs of grass and another character sits on a lit stove after pirates attack her hometown. Mr. Herbert and Mr. Brown bring a banana plantation to the central city of this novel and the (*) third character of one name is the only survivor of a massive strike. Jose Arcadio and Ursula Iguaran leave Riohacha in this novel to found a city \"of mirrors\" eventually destroyed by a windstorm. That central city is called Macondo. For ten points, name this novel about the Buendia family by Colombian author Gabriel Garcia Marquez."
+        }
+    ],
+    "bonuses": [
+        {
+            "_id": "68fd4027a03782f1b657906f",
+            "leadin": "In a short story, a partially blind person with this rank goes with Isabella to bury the corpse of a doctor. For 10 points each:",
+            "leadin_sanitized": "In a short story, a partially blind person with this rank goes with Isabella to bury the corpse of a doctor. For 10 points each:",
+            "parts": [
+                "Name this rank. In a 1967 novel, a character with this rank crafts golden fish and had 17 sons, 16 of whom are murdered over the course of several weeks.",
+                "Those two colonels appear in <i>Leaf Storm</i> and <i>One Hundred Years of Solitude</i>, which were both written by this author.",
+                "This Peruvian author wrote about cadets at the Leoncio Prado <b>(lay-AHN-see-oh PRAH-doh) </b>Military Academy in his novel <i>The Time of the Hero</i>. Soap opera scripts are interspersed into his novel <i>Aunt Julia and the Scriptwriter</i>."
+            ],
+            "parts_sanitized": [
+                "Name this rank. In a 1967 novel, a character with this rank crafts golden fish and had 17 sons, 16 of whom are murdered over the course of several weeks.",
+                "Those two colonels appear in Leaf Storm and One Hundred Years of Solitude, which were both written by this author.",
+                "This Peruvian author wrote about cadets at the Leoncio Prado (lay-AHN-see-oh PRAH-doh) Military Academy in his novel The Time of the Hero. Soap opera scripts are interspersed into his novel Aunt Julia and the Scriptwriter."
+            ],
+            "answers": [
+                "<b><u>colonel</u></b> [or <b><u>Colonel</u></b> Aureliano Buendia]",
+                "Gabriel <b><u>Garcia Marquez</u> </b>",
+                "Mario <b><u>Vargas Llosa</u>(YO-sa)</b>"
+            ],
+            "answers_sanitized": [
+                "colonel [or Colonel Aureliano Buendia]",
+                "Gabriel Garcia Marquez",
+                "Mario Vargas Llosa(YO-sa)"
+            ],
+            "updatedAt": "2025-10-25T21:24:55.482Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Short Fiction",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "number": 21,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68fd4027a03782f1b6579045",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "68fd4026a03782f1b6578fee",
+                "name": "2024 IQBT Regular Season Set #4",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "68b8fc8b3c4c0515ae31d8e0",
+            "leadin": "One character born in this town is eaten by ants. For ten points each:",
+            "leadin_sanitized": "One character born in this town is eaten by ants. For ten points each:",
+            "parts": [
+                "Name this fictional location inspired by the author’s childhood home of Aracataca. While in this town, one character spends his life making tiny fish out of gold.",
+                "Macondo is the setting of this novel by Gabriel García-Márquez that describes the many generations of the Buendía family.",
+                "<i>One Hundred Years of Solitude</i> majorly influenced a novel by this author about Clara de Valle. Rosa the Beautiful is poisoned in that novel by this author, <i>The House of the Spirits</i>."
+            ],
+            "parts_sanitized": [
+                "Name this fictional location inspired by the author's childhood home of Aracataca. While in this town, one character spends his life making tiny fish out of gold.",
+                "Macondo is the setting of this novel by Gabriel Garcia-Marquez that describes the many generations of the Buendia family.",
+                "One Hundred Years of Solitude majorly influenced a novel by this author about Clara de Valle. Rosa the Beautiful is poisoned in that novel by this author, The House of the Spirits."
+            ],
+            "answers": [
+                "<b><u>Macondo</u> </b>",
+                "<i><b><u>One Hundred Years of Solitude</u></b></i> (accept <i><b><u>Cien años de soledad</u></b></i>)",
+                "Isabel <b><u>Allende</u></b>"
+            ],
+            "answers_sanitized": [
+                "Macondo",
+                "One Hundred Years of Solitude (accept Cien anos de soledad)",
+                "Isabel Allende"
+            ],
+            "updatedAt": "2025-09-04T02:42:19.230Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "number": 2,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68b8fc8b3c4c0515ae31d8ca",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "68b8fc893c4c0515ae31d7d3",
+                "name": "2024 CARD",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338d863ef71fce09df80b",
+            "leadin": "This character makes little fish out of gold that he quits selling when he realizes people only buy them because they’re historical relics. For 10 points each:",
+            "leadin_sanitized": "This character makes little fish out of gold that he quits selling when he realizes people only buy them because they're historical relics. For 10 points each:",
+            "parts": [
+                "Name this character who leads the Liberals against the Federalists. While facing a firing squad, this character remembers his father taking him to see ice.",
+                "Colonel Auerliano Buendia faces a firing squad in this author’s novel <i>100 Years of Solitude</i>. This Colombian author also wrote <i>Chronicle of a Death Foretold</i>.",
+                "Another Garcia Marquez novel focuses on the relationship between Florentino Ariza and Fermina Daza, as they escape this disease. Dr. Juvenal Urbino attempts to eradicate this disease in that novel partially titled for it."
+            ],
+            "parts_sanitized": [
+                "Name this character who leads the Liberals against the Federalists. While facing a firing squad, this character remembers his father taking him to see ice.",
+                "Colonel Auerliano Buendia faces a firing squad in this author's novel 100 Years of Solitude. This Colombian author also wrote Chronicle of a Death Foretold.",
+                "Another Garcia Marquez novel focuses on the relationship between Florentino Ariza and Fermina Daza, as they escape this disease. Dr. Juvenal Urbino attempts to eradicate this disease in that novel partially titled for it."
+            ],
+            "answers": [
+                "Colonel <b><u>Aureliano</u></b> Buendía [accept any answer regarding the <b><u>first Aureliano</u></b>; prompt on <u>Buendía</u>; do NOT accept or prompt on “Aureliano Segundo” or “Aureliano Triste”]",
+                "Gabriel Garcia <b><u>Marquez</u></b> [or Gabriel Jose de la Concordia Garcia <b><u>Marquez</u></b>; accept <b><u>G</u></b>abriel <b><u>Garcia</u></b> or Garcia<b><u> Marquez</u></b>; prompt on <u>Garcia</u>]",
+                "<b><u>cholera</u></b> [accept <i><b><u>Love in the Time of Cholera</u></b></i> or <i>El</i> <i><b><u>Amor en los Tiempos del Cólera</u></b></i>]"
+            ],
+            "answers_sanitized": [
+                "Colonel Aureliano Buendia [accept any answer regarding the first Aureliano; prompt on Buendia; do NOT accept or prompt on \"Aureliano Segundo\" or \"Aureliano Triste\"]",
+                "Gabriel Garcia Marquez [or Gabriel Jose de la Concordia Garcia Marquez; accept Gabriel Garcia or Garcia Marquez; prompt on Garcia]",
+                "cholera [accept Love in the Time of Cholera or El Amor en los Tiempos del Colera]"
+            ],
+            "updatedAt": "2025-03-25T23:14:32.980Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "difficultyModifiers": [
+                "h",
+                "e",
+                "m"
+            ],
+            "number": 4,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d863ef71fce09df7f3",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66cd4c3ec5459312fdcc5807",
+            "leadin": "A man trains a rooster for cockfighting while waiting for a piece of mail that’s 15 years late in a novella titled “No One Writes to [a person with this title].” For 10 points each:",
+            "leadin_sanitized": "A man trains a rooster for cockfighting while waiting for a piece of mail that's 15 years late in a novella titled \"No One Writes to [a person with this title].\" For 10 points each:",
+            "parts": [
+                "Give this title of a character who gains telepathic powers from weeping in Úrsula's womb and later creates metal goldfishes.",
+                "Colonel Aureliano Buendia is the first person born in this town. In a magical realist novel, the birth of a child with a pig’s tail foreshadows this town’s destruction in a windstorm.",
+                "The Buendía family and Macondo appear in this Colombian author’s novel<i> One Hundred Years of Solitude</i>."
+            ],
+            "parts_sanitized": [
+                "Give this title of a character who gains telepathic powers from weeping in Ursula's womb and later creates metal goldfishes.",
+                "Colonel Aureliano Buendia is the first person born in this town. In a magical realist novel, the birth of a child with a pig's tail foreshadows this town's destruction in a windstorm.",
+                "The Buendia family and Macondo appear in this Colombian author's novel One Hundred Years of Solitude."
+            ],
+            "answers": [
+                "<b><u>colonel</u></b> [accept <b><u>Colonel</u></b> Aureliano Buendía; accept<i> No One Writes to the</i> <i><b><u>Colonel</u></b></i>]",
+                "<b><u>Macondo</u> </b>",
+                "Gabriel <b><u>García Márquez</u></b> [prompt on <u>Gabo</u> or <u>Gabito</u>]"
+            ],
+            "answers_sanitized": [
+                "colonel [accept Colonel Aureliano Buendia; accept No One Writes to the Colonel]",
+                "Macondo",
+                "Gabriel Garcia Marquez [prompt on Gabo or Gabito]"
+            ],
+            "updatedAt": "2024-08-27T03:47:10.996Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "alternate_subcategory": "Long Fiction",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "difficultyModifiers": [
+                "h",
+                "m",
+                "e"
+            ],
+            "number": 12,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66cd4c3ec5459312fdcc57e7",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "66cd4c3dc5459312fdcc55fa",
+                "name": "2023 SHOW-ME More",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "64c4601ce6811c453d40dce8",
+            "leadin": "This author wrote about the unnamed two-hundred-year-old dictator of a Caribbean island in The Autumn of the Patriarch. For 10 points each:",
+            "parts": [
+                "Name this author. In another work, this author wrote about Pelayo, who keeps the title senile character in a chicken coop.",
+                "This lifelong enemy of Gabriel Garcia Marquez fictionalized the day of Rafael Trujillo’s assassination in his novel The Feast of the Goat. This author also wrote Aunt Julia and the Scriptwriter.",
+                "Vargas Llosa and Garcia Marquez are both authors who blend fantasy with the careful depiction of daily life, a genre known as the “magical” form of this broader style. This style seeks to represent things as they actually are."
+            ],
+            "answers": [
+                "Gabriel <b><u>García Márquez</u></b>",
+                "Mario <b><u>Vargas Llosa</u></b> [prompt on “<u>Llosa</u>” alone]",
+                "<b><u>realism</u></b> [accept magical <b><u>realism</u></b> or magic <b><u>realism</u></b>]"
+            ],
+            "alternate_subcategory": "Long Fiction",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40dcc8",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.608Z",
+            "difficulty": 3,
+            "number": 12,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez",
+                "Mario Vargas Llosa [prompt on \"Llosa\" alone]",
+                "realism [accept magical realism or magic realism]"
+            ],
+            "leadin_sanitized": "This author wrote about the unnamed two-hundred-year-old dictator of a Caribbean island in The Autumn of the Patriarch. For 10 points each:",
+            "parts_sanitized": [
+                "Name this author. In another work, this author wrote about Pelayo, who keeps the title senile character in a chicken coop.",
+                "This lifelong enemy of Gabriel Garcia Marquez fictionalized the day of Rafael Trujillo's assassination in his novel The Feast of the Goat. This author also wrote Aunt Julia and the Scriptwriter.",
+                "Vargas Llosa and Garcia Marquez are both authors who blend fantasy with the careful depiction of daily life, a genre known as the \"magical\" form of this broader style. This style seeks to represent things as they actually are."
+            ],
+            "difficultyModifiers": [
+                "h",
+                "m",
+                "e"
+            ]
+        },
+        {
+            "_id": "6466620aecba4f3099064e9d",
+            "leadin": "This character purportedly “died of fever on the sands of Singapore.” For 10 points each:",
+            "parts": [
+                "Name this traveler who presents various technologies such as a magnet, a telescope, and a magnifying glass to José Arcadio Buendía.",
+                "Melquíades appears in One Hundred Years of Solitude, a novel by this author of many magical realist works. This author also wrote Love in the Time of Cholera.",
+                "Isabel Allende was heavily inspired by One Hundred Years of Solitude to write this novel about the Trueba familia. It centers on the clairvoyant Clara del Valle, her husband Esteban, and their descendants."
+            ],
+            "answers": [
+                "<b><u>Melquíades</u></b>",
+                "Gabriel <b><u>García Márquez</u></b> [do not accept or prompt on “Márquez”]",
+                "<i> The</i> <i><b><u>House of the Spirits</u></b></i> [or<i> La</i> <i><b><u>Casa de los Espiritus</u></b></i>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064e80",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.571Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 9,
+            "answers_sanitized": [
+                "Melquiades",
+                "Gabriel Garcia Marquez [do not accept or prompt on \"Marquez\"]",
+                " The House of the Spirits [or La Casa de los Espiritus]"
+            ],
+            "leadin_sanitized": "This character purportedly \"died of fever on the sands of Singapore.\" For 10 points each:",
+            "parts_sanitized": [
+                "Name this traveler who presents various technologies such as a magnet, a telescope, and a magnifying glass to Jose Arcadio Buendia.",
+                "Melquiades appears in One Hundred Years of Solitude, a novel by this author of many magical realist works. This author also wrote Love in the Time of Cholera.",
+                "Isabel Allende was heavily inspired by One Hundred Years of Solitude to write this novel about the Trueba familia. It centers on the clairvoyant Clara del Valle, her husband Esteban, and their descendants."
+            ],
+            "difficultyModifiers": [
+                "h",
+                "e",
+                "m"
+            ]
+        },
+        {
+            "_id": "62eeaca03c2fca34d39ed99a",
+            "leadin": "This novel opens with the gift of the dog Barabbas, which foreshadows Esteban’s curse that he will die like a dog. For 10 points each:",
+            "parts": [
+                "Name this novel in which the psychic Clara del Valle predicts the accidental poisoning of her sister Rosa the Beautiful.",
+                "This Chilean author of The House of the Spirits frequently included magical realism in her novels, including one in which Rolf guides the title girl Eva Luna to the paradise of La Colonia.",
+                "Allende wrote that this magical realist author “gave us back our history.” This Colombian author chronicled multiple generations of the Buendía family in the city of Macondo in his novel One Hundred Years of Solitude."
+            ],
+            "answers": [
+                "The <b><u>House of the Spirits</u></b> [or La <b><u>Casa de los Espíritus</u></b>]",
+                "Isabel <b><u>Allende</u></b> [or Isabel <b><u>Allende</u></b> Llona]",
+                "Gabriel <b><u>García Márquez</u></b> [prompt on <u>García</u> or <u>Márquez</u> alone; prompt on <u>Gabo</u> or <u>Gabito</u>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62eeaca03c2fca34d39ed980",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "62eeaca03c2fca34d39ed7bc",
+                "name": "2020-2021 Matt Cvijanovich Memorial Tournament",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.288Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 6,
+            "answers_sanitized": [
+                "The House of the Spirits [or La Casa de los Espiritus]",
+                "Isabel Allende [or Isabel Allende Llona]",
+                "Gabriel Garcia Marquez [prompt on Garcia or Marquez alone; prompt on Gabo or Gabito]"
+            ],
+            "leadin_sanitized": "This novel opens with the gift of the dog Barabbas, which foreshadows Esteban's curse that he will die like a dog. For 10 points each:",
+            "parts_sanitized": [
+                "Name this novel in which the psychic Clara del Valle predicts the accidental poisoning of her sister Rosa the Beautiful.",
+                "This Chilean author of The House of the Spirits frequently included magical realism in her novels, including one in which Rolf guides the title girl Eva Luna to the paradise of La Colonia.",
+                "Allende wrote that this magical realist author \"gave us back our history.\" This Colombian author chronicled multiple generations of the Buendia family in the city of Macondo in his novel One Hundred Years of Solitude."
+            ]
+        },
+        {
+            "_id": "62d98019f67c8a6f6e0af195",
+            "leadin": "A character with these features is found lying face down in mud at a courtyard. For ten points each:",
+            "answers": [
+                "<b><u>wings</u></b> [accept “A Very Old Man With Enormous <b><u>Wings</u></b>”]",
+                "Gabriel <b><u>Garcia Marquez</u></b>",
+                "<b><u>Macondo</u></b>"
+            ],
+            "parts": [
+                "Name these “enormous” features of an elderly character who is briefly locked up in a chicken coop by Pelisayo and Elisenda because he is thought to be a religious figure in one short story.",
+                "“A Very Old Man with Enormous Wings” is a short story in Leaf Storm, which is by this Colombian author of One Hundred Years of Solitude.",
+                "Leaf Storm and One Hundred Years of Solitude both take place in this fictional Colombian town founded by the Buendia family."
+            ],
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98019f67c8a6f6e0af17f",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62d98019f67c8a6f6e0af058",
+                "name": "2020 RAFT",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:53:32.677Z",
+            "difficulty": 3,
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "alternate_subcategory": "Short Fiction",
+            "number": 1,
+            "answers_sanitized": [
+                "wings [accept \"A Very Old Man With Enormous Wings\"]",
+                "Gabriel Garcia Marquez",
+                "Macondo"
+            ],
+            "leadin_sanitized": "A character with these features is found lying face down in mud at a courtyard. For ten points each:",
+            "parts_sanitized": [
+                "Name these \"enormous\" features of an elderly character who is briefly locked up in a chicken coop by Pelisayo and Elisenda because he is thought to be a religious figure in one short story.",
+                "\"A Very Old Man with Enormous Wings\" is a short story in Leaf Storm, which is by this Colombian author of One Hundred Years of Solitude.",
+                "Leaf Storm and One Hundred Years of Solitude both take place in this fictional Colombian town founded by the Buendia family."
+            ]
+        },
+        {
+            "_id": "630144195c4c3a62fc3900e9",
+            "leadin": "This author described a 1959 trip to Cuba in I Can't Think of Any Title, one of his many journalistic pieces. For 10 points each:",
+            "parts": [
+                "Name this author. Characters created by this author include Úrsula Iguarán, who lives for over 150 years, and Colonel Aureliano, who fathers seventeen sons that share his name.",
+                "Those characters appear in this novel by García Márquez, in which José Arcadio Buendía founds the town of Macondo.",
+                "In One Hundred Years of Solitude, Úrsula warns her family that their incest will lead to their children haviing this physical feature. When Aureliano sleeps with his cousin Armanta Úrsula, their child has this feature and ultimately is eaten by ants."
+            ],
+            "answers": [
+                "Gabriel <b><u>García Márquez</u></b> [or Gabriel José de la Concordia <b><u>García Márquez</u></b>; accept <b><u>Gabo</u></b> or <b><u>Gabito</u></b>; prompt on <u>García</u> or <u>Márquez</u>]",
+                "<b><u>One Hundred Years of Solitude</u></b> [or <b><u>Cien Años de Soledad</u></b>; do NOT accept or prompt on “A Hundred Years of Solitude”]",
+                "a <b><u>pig’s tail</u></b> [or a <b><u>tail of a pig</u></b>; prompt on <u>tail</u>]"
+            ],
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc3900d0",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "World Literature",
+            "number": 5,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez [or Gabriel Jose de la Concordia Garcia Marquez; accept Gabo or Gabito; prompt on Garcia or Marquez]",
+                "One Hundred Years of Solitude [or Cien Anos de Soledad; do NOT accept or prompt on \"A Hundred Years of Solitude\"]",
+                "a pig's tail [or a tail of a pig; prompt on tail]"
+            ],
+            "leadin_sanitized": "This author described a 1959 trip to Cuba in I Can't Think of Any Title, one of his many journalistic pieces. For 10 points each:",
+            "parts_sanitized": [
+                "Name this author. Characters created by this author include Ursula Iguaran, who lives for over 150 years, and Colonel Aureliano, who fathers seventeen sons that share his name.",
+                "Those characters appear in this novel by Garcia Marquez, in which Jose Arcadio Buendia founds the town of Macondo.",
+                "In One Hundred Years of Solitude, Ursula warns her family that their incest will lead to their children haviing this physical feature. When Aureliano sleeps with his cousin Armanta Ursula, their child has this feature and ultimately is eaten by ants."
+            ]
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52505",
+            "leadin": "A person with this profession is central to Guatemalan author Miguel Asturias' novel El Señor Presidente. For 10 points each:",
+            "parts": [
+                "Identify this occupation held by the protagonist of Augusto Roa Bastos' novel I, the Supreme. This type of person names a specific genre of Latin American novels.",
+                "This author wrote a dictator novel called The General in His Labyrinth. He also wrote One Hundred Years of Solitude.",
+                "This author's novel The Feast of the Goat discusses the impact of the assassination of the dictator Rafael Trujillo (“tru-HEE-yo”). This Peruvian writer portrayed life under the Odria dictatorship in his Conversation in the Cathedral."
+            ],
+            "answers": [
+                "<b><u>dictator</u></b> [or <b><u>dictador</u></b>; accept word forms; do NOT accept synonyms]",
+                "Gabriel <b><u>García Márquez</u></b> [prompt on partial answer]",
+                "Mario <b><u>Vargas Llosa</u></b> (“VAR-gahss YOH-suh”) [prompt on <u>Llosa</u>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b524dd",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b524dc",
+                "name": "2019 CAST",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.400Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 20,
+            "answers_sanitized": [
+                "dictator [or dictador; accept word forms; do NOT accept synonyms]",
+                "Gabriel Garcia Marquez [prompt on partial answer]",
+                "Mario Vargas Llosa (\"VAR-gahss YOH-suh\") [prompt on Llosa]"
+            ],
+            "leadin_sanitized": "A person with this profession is central to Guatemalan author Miguel Asturias' novel El Senor Presidente. For 10 points each:",
+            "parts_sanitized": [
+                "Identify this occupation held by the protagonist of Augusto Roa Bastos' novel I, the Supreme. This type of person names a specific genre of Latin American novels.",
+                "This author wrote a dictator novel called The General in His Labyrinth. He also wrote One Hundred Years of Solitude.",
+                "This author's novel The Feast of the Goat discusses the impact of the assassination of the dictator Rafael Trujillo (\"tru-HEE-yo\"). This Peruvian writer portrayed life under the Odria dictatorship in his Conversation in the Cathedral."
+            ]
+        },
+        {
+            "_id": "639f7290036417219c961d5f",
+            "leadin": "They may not have a magician who says, “Abracadabra,” but that doesn’t mean these literary works lack in magic. For 10 points each:",
+            "parts": [
+                "The exiled sorcerer and Duke of Milan Prospero lives on an island with his daughter Miranda and captured spirit Ariel in this Shakespeare play.",
+                "A child born with a pig’s tail is devoured by ants in this Gabriel Garcia Marquez novel about the Buendia family who lives in the fictional town of Macondo.",
+                "Shiva “of the Knees” and “Parvati-the-witch” are two of the title group of gifted young adults in this Salman Rushdie novel about the independence and partition of India."
+            ],
+            "answers": [
+                "The <b><u>Tempest</u></b>",
+                "<b><u>One Hundred Years of Solitude</u></b>",
+                "<b><u>Midnight’s Children</u></b>"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "639f7290036417219c961d3b",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "639f7290036417219c961c3e",
+                "name": "2017 RMBCT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.504Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Drama",
+            "number": 15,
+            "answers_sanitized": [
+                "The Tempest",
+                "One Hundred Years of Solitude",
+                "Midnight's Children"
+            ],
+            "leadin_sanitized": "They may not have a magician who says, \"Abracadabra,\" but that doesn't mean these literary works lack in magic. For 10 points each:",
+            "parts_sanitized": [
+                "The exiled sorcerer and Duke of Milan Prospero lives on an island with his daughter Miranda and captured spirit Ariel in this Shakespeare play.",
+                "A child born with a pig's tail is devoured by ants in this Gabriel Garcia Marquez novel about the Buendia family who lives in the fictional town of Macondo.",
+                "Shiva \"of the Knees\" and \"Parvati-the-witch\" are two of the title group of gifted young adults in this Salman Rushdie novel about the independence and partition of India."
+            ]
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a5400",
+            "leadin": "This author wrote a novel in which Jose Arcadia dreams about a glass city, leading him to found Macondo. For 10 points each:",
+            "answers": [
+                "Gabriel <b><u>Garcia</u></b> <b><u>Marquez</u></b> [prompt on “Gabo” or “Gabito”]",
+                "<b><u>magic</u></b>al<b><u> realism</u></b> [accept <b><u>marvelous realism</u></b>]",
+                "<i>The</i> <i><b><u>Autumn of the Patriarch</u></b></i>"
+            ],
+            "parts": [
+                "Name this Colombian author who wrote about generations of the Buendia family in <i>One Hundred Years of Solitude</i>.",
+                "<i>One Hundred Years</i> <i>of Solitude</i> is an example of this two word genre for which Garcia Marquez was famous. Popular in Latin America, this genre describes the insertion of supernatural or surreal elements into ordinary settings.",
+                "This Garcia Marquez novel was partially inspired by Francisco Franco and chronicles the reign of a fictional Caribbean dictator as a “poem on the solitude of power”."
+            ],
+            "subcategory": "World Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a53db",
+                "name": "13 - FINALS",
+                "number": 13
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a532e",
+                "name": "2017 GSAC",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-01T23:58:06.104Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez [prompt on \"Gabo\" or \"Gabito\"]",
+                "magical realism [accept marvelous realism]",
+                "The Autumn of the Patriarch"
+            ],
+            "leadin_sanitized": "This author wrote a novel in which Jose Arcadia dreams about a glass city, leading him to found Macondo. For 10 points each:",
+            "parts_sanitized": [
+                "Name this Colombian author who wrote about generations of the Buendia family in One Hundred Years of Solitude.",
+                "One Hundred Years of Solitude is an example of this two word genre for which Garcia Marquez was famous. Popular in Latin America, this genre describes the insertion of supernatural or surreal elements into ordinary settings.",
+                "This Garcia Marquez novel was partially inspired by Francisco Franco and chronicles the reign of a fictional Caribbean dictator as a \"poem on the solitude of power\"."
+            ],
+            "values": [
+                10,
+                10,
+                10
+            ]
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6b8b2",
+            "leadin": "One character in this novel ascends to heaven while sewing sheets, and another has an eating competition with the Elephant. For 10 points each:",
+            "parts": [
+                "Name this novel about the multi-generational Buendía family, penned by Gabriel García Márquez. At one point in this novel, a machine gun kills three thousand people.",
+                "One Hundred Years of Solitude takes place in this city of mirrors, which is eventually destroyed by a hurricane. José Arcadio Buendía founds this city and imagines it to be surrounded by water.",
+                "This daughter of Ursula Iguarán and member of the second generation of the Buendía family wears a black bandage that represents virginity in the novel. She feuds with her adoptive sister Rebeca over Pietro Crespi."
+            ],
+            "answers": [
+                "<b><u>One Hundred Years of Solitude</u></b> [accept <b><u>Cien Años de Soledad</u></b><u>]</u>",
+                "<b><u>Macondo</u></b>",
+                "<b><u>Amaranta</u></b> Ursula [prompt on <b><u>Ursula</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6b89b",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6b89a",
+                "name": "2016 Prison Bowl",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.365Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answers_sanitized": [
+                "One Hundred Years of Solitude [accept Cien Anos de Soledad]",
+                "Macondo",
+                "Amaranta Ursula [prompt on Ursula]"
+            ],
+            "leadin_sanitized": "One character in this novel ascends to heaven while sewing sheets, and another has an eating competition with the Elephant. For 10 points each:",
+            "parts_sanitized": [
+                "Name this novel about the multi-generational Buendia family, penned by Gabriel Garcia Marquez. At one point in this novel, a machine gun kills three thousand people.",
+                "One Hundred Years of Solitude takes place in this city of mirrors, which is eventually destroyed by a hurricane. Jose Arcadio Buendia founds this city and imagines it to be surrounded by water.",
+                "This daughter of Ursula Iguaran and member of the second generation of the Buendia family wears a black bandage that represents virginity in the novel. She feuds with her adoptive sister Rebeca over Pietro Crespi."
+            ]
+        },
+        {
+            "_id": "62f745d63ec41269ea9911e7",
+            "leadin": "This book includes a set of 17 characters all named Aureliano, who are eventually hunted down and identified due to the permanent Ash Wednesday cross they all bear. For 10 points each:",
+            "parts": [
+                "Name this novel, which follows several generations of the Buendia family in the town of Macondo.",
+                "In One Hundred Years of Solitude, a prophecy predicts that “the first of the line is tied to a tree and the last of the line is being eaten by” these creatures. Thoreau observed a battle of these creatures in Walden.",
+                "The Aureliano that was eaten by ants was also born with the tail of this animal. One of these animals named Napoleon defeats his rival Snowball and eventually begins acting like a human in George Orwell’s Animal Farm."
+            ],
+            "answers": [
+                "<b><u>One Hundred Years of Solitude</u></b> [or <b><u>Cien Años de Soledad</u></b>]",
+                "<b><u>ants</u></b>",
+                "<b><u>pig</u></b>"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62f745d63ec41269ea9911c6",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62f745d63ec41269ea99119c",
+                "name": "2015 BASK",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.434Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 13,
+            "answers_sanitized": [
+                "One Hundred Years of Solitude [or Cien Anos de Soledad]",
+                "ants",
+                "pig"
+            ],
+            "leadin_sanitized": "This book includes a set of 17 characters all named Aureliano, who are eventually hunted down and identified due to the permanent Ash Wednesday cross they all bear. For 10 points each:",
+            "parts_sanitized": [
+                "Name this novel, which follows several generations of the Buendia family in the town of Macondo.",
+                "In One Hundred Years of Solitude, a prophecy predicts that \"the first of the line is tied to a tree and the last of the line is being eaten by\" these creatures. Thoreau observed a battle of these creatures in Walden.",
+                "The Aureliano that was eaten by ants was also born with the tail of this animal. One of these animals named Napoleon defeats his rival Snowball and eventually begins acting like a human in George Orwell's Animal Farm."
+            ]
+        },
+        {
+            "_id": "62eec0e50657a21915d9f5ce",
+            "leadin": "Alejo Carpentier viewed this style as “baroque,” with layers of mundane elements obscuring the unbelievability of certain elements. For 10 points each:",
+            "parts": [
+                "Name this genre of fiction prevalent in Latin American fiction that integrates supernatural elements with everyday experience. Texts in this genre include House of the Spirits and The Satanic Verses.",
+                "A critical text in Latin American magical realism is this author’s One Hundred Years of Solitude, which traces the circular history of the Buendia family in the town of Macondo.",
+                "The third generation of the Buendia family has 17 children with this name, all but one of whom are murdered. Those children were all fathered by a Colonel of this name who faces a firing squad at the book’s opening."
+            ],
+            "answers": [
+                "<b><u>magical realism</u></b>",
+                "Gabriel <b><u>Garcia Marquez</u></b>",
+                "<b><u>Aureliano</u></b>"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f5b6",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.364Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 3,
+            "answers_sanitized": [
+                "magical realism",
+                "Gabriel Garcia Marquez",
+                "Aureliano"
+            ],
+            "leadin_sanitized": "Alejo Carpentier viewed this style as \"baroque,\" with layers of mundane elements obscuring the unbelievability of certain elements. For 10 points each:",
+            "parts_sanitized": [
+                "Name this genre of fiction prevalent in Latin American fiction that integrates supernatural elements with everyday experience. Texts in this genre include House of the Spirits and The Satanic Verses.",
+                "A critical text in Latin American magical realism is this author's One Hundred Years of Solitude, which traces the circular history of the Buendia family in the town of Macondo.",
+                "The third generation of the Buendia family has 17 children with this name, all but one of whom are murdered. Those children were all fathered by a Colonel of this name who faces a firing squad at the book's opening."
+            ]
+        },
+        {
+            "_id": "6302ccab3e73f93749c0e0b4",
+            "leadin": "Julio Cortazár and Carlos Fuentes were members of this literary movement. For 10 points each:",
+            "parts": [
+                "Name this flourishing of Latin American literature beginning in the 1960s.",
+                "This Colombian author, who died in 2014, exemplified the Boom in novels like One Hundred Years of Solitude.",
+                "García Márquez, Isabel Allende, and many other Latin American authors, as well as foreigners like Salman Rushdie, embraced this genre: the inclusion of some fantastical elements within an otherwise normal setting."
+            ],
+            "answers": [
+                "Latin American <b><u>Boom</u></b> [or El <b><u>Boom</u></b>]",
+                "Gabriel <b><u>García</u></b> <b><u>Márquez</u></b>",
+                "<b><u>magic</u></b>al <b><u>realism</u></b> [or <b><u>realismo</u></b> <b><u>magico</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0e09e",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0e09d",
+                "name": "2014 BISB",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.477Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 1,
+            "answers_sanitized": [
+                "Latin American Boom [or El Boom]",
+                "Gabriel Garcia Marquez",
+                "magical realism [or realismo magico]"
+            ],
+            "leadin_sanitized": "Julio Cortazar and Carlos Fuentes were members of this literary movement. For 10 points each:",
+            "parts_sanitized": [
+                "Name this flourishing of Latin American literature beginning in the 1960s.",
+                "This Colombian author, who died in 2014, exemplified the Boom in novels like One Hundred Years of Solitude.",
+                "Garcia Marquez, Isabel Allende, and many other Latin American authors, as well as foreigners like Salman Rushdie, embraced this genre: the inclusion of some fantastical elements within an otherwise normal setting."
+            ]
+        },
+        {
+            "_id": "62fe9e9bd9499606df43aa10",
+            "leadin": "This author described an old man with the unusual aspect of having two large wings in the story “A Very Old Man With Enormous Wings.” For 10 points each:",
+            "parts": [
+                "Name this Columbian autho. He wrote about the Buendia family and the town of Macondo in One Hundred Years of Solitude.",
+                "Carpentier is one of the founding members of this Latin America centered literary movement which uses extraordinary events in otherwise ordinary prose. European members include John Fowles and Franz Kafka.",
+                "In another short story by Garcia Marquez, a group of village women discover a very handsome man they name Esteban. Oddly, he has this other title quality."
+            ],
+            "answers": [
+                "Gabriel <b><u>Garcia Marquez</u></b> (do not prompt on or accept partial name)",
+                "<b><u>magical realism</u></b> (accept word forms)",
+                "<b><u>drowned</u></b> (accept word forms; do not accept synonyms)"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a9eb",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 15,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez (do not prompt on or accept partial name)",
+                "magical realism (accept word forms)",
+                "drowned (accept word forms; do not accept synonyms)"
+            ],
+            "leadin_sanitized": "This author described an old man with the unusual aspect of having two large wings in the story \"A Very Old Man With Enormous Wings.\" For 10 points each:",
+            "parts_sanitized": [
+                "Name this Columbian autho. He wrote about the Buendia family and the town of Macondo in One Hundred Years of Solitude.",
+                "Carpentier is one of the founding members of this Latin America centered literary movement which uses extraordinary events in otherwise ordinary prose. European members include John Fowles and Franz Kafka.",
+                "In another short story by Garcia Marquez, a group of village women discover a very handsome man they name Esteban. Oddly, he has this other title quality."
+            ]
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe8aa",
+            "leadin": "It begins with an investigation into the death of the photographer, Jeremiah de Saint-Amour, by the doctor and his friend, Juvenal Urbino. For 10 points each:",
+            "parts": [
+                "Name this novel about Florentino Ariza’s unrequited love for Fermina Daza and his attempts to rekindle it.",
+                "Love in the Time of Cholera is a work by this Colombian author who also wrote about the successive generations of the Buendia family in One Hundred Years of Solitude.",
+                "Garcia Marquez also wrote this novel in which Angela Vicario’s brothers murder Santiago Nasar."
+            ],
+            "answers": [
+                "<b><u>Love in the Time of Cholera</u></b> [accept El <b><u>amor en los tiempos de colera</u></b>]",
+                "Gabriel <b><u>Garcia Marquez</u></b>",
+                "<b><u>Chronicle of a Death Foretold</u></b> [accept <b><u>Cronica de una muerte anunciada</u></b>]"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe88b",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe7b3",
+                "name": "2013 GSAC",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.491Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 10,
+            "answers_sanitized": [
+                "Love in the Time of Cholera [accept El amor en los tiempos de colera]",
+                "Gabriel Garcia Marquez",
+                "Chronicle of a Death Foretold [accept Cronica de una muerte anunciada]"
+            ],
+            "leadin_sanitized": "It begins with an investigation into the death of the photographer, Jeremiah de Saint-Amour, by the doctor and his friend, Juvenal Urbino. For 10 points each:",
+            "parts_sanitized": [
+                "Name this novel about Florentino Ariza's unrequited love for Fermina Daza and his attempts to rekindle it.",
+                "Love in the Time of Cholera is a work by this Colombian author who also wrote about the successive generations of the Buendia family in One Hundred Years of Solitude.",
+                "Garcia Marquez also wrote this novel in which Angela Vicario's brothers murder Santiago Nasar."
+            ]
+        },
+        {
+            "_id": "63059e1543cf020187623481",
+            "leadin": "Firing squads often appear in famous works of literature. For 10 points each:",
+            "parts": [
+                "Colonel Aureliano Buendia faces a firing squad before having a flashback in this Colombian author’s novel One Hundred Years of Solitude.",
+                "While at the beauty salon, this character tells his wife,” To hell with the handkerchief,” before imagining himself in front of a firing squad “erect and motionless, proud and disdainful...inscrutable to the last.”",
+                "This Spanish author was assassinated by one of Franco’s firing squads during the Spanish Civil War. A bloodthirsty moon wants to kill Leonardo, who is killed by the Bride, in this man’s Blood Wedding."
+            ],
+            "answers": [
+                "Gabriel <b><u>Garcia Marquez</u></b> [prompt on “Marquez”]",
+                "<b><u>Walter</u></b> <b><u>Mitty</u></b> [accept either; also accept “The <b><u>Secret Life of Walter Mitty</u></b>”]",
+                "Frederico Garcia <b><u>Lorca</u></b>"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "63059e1543cf020187623457",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "63059e1543cf020187623252",
+                "name": "2013 BISB",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.484Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 21,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez [prompt on \"Marquez\"]",
+                "Walter Mitty [accept either; also accept \"The Secret Life of Walter Mitty\"]",
+                "Frederico Garcia Lorca"
+            ],
+            "leadin_sanitized": "Firing squads often appear in famous works of literature. For 10 points each:",
+            "parts_sanitized": [
+                "Colonel Aureliano Buendia faces a firing squad before having a flashback in this Colombian author's novel One Hundred Years of Solitude.",
+                "While at the beauty salon, this character tells his wife,\" To hell with the handkerchief,\" before imagining himself in front of a firing squad \"erect and motionless, proud and disdainful...inscrutable to the last.\"",
+                "This Spanish author was assassinated by one of Franco's firing squads during the Spanish Civil War. A bloodthirsty moon wants to kill Leonardo, who is killed by the Bride, in this man's Blood Wedding."
+            ]
+        },
+        {
+            "_id": "62fdc240c76481561474a784",
+            "leadin": "The Leoncio Prado Military Academy is the setting of his The Time of the Hero. For 10 points each:",
+            "parts": [
+                "Identify this Peruvian author of The War of the End of the World, Conversation in the Cathedral, and Aunt Julia and the Scriptwriter. He also won the 2010 Nobel Prize in Literature.",
+                "This other author of the “Latin American Boom” hails from Colombia and wrote works like Love in the Time of Cholera and One Hundred Years of Solitude.",
+                "Gabriel Garcia Marquez also wrote this novel, in which the Vicario twins murder Santiago Nasar, despite the fact that he probably didn’t take Angela’s virginity."
+            ],
+            "answers": [
+                "Jorge Mario Pedro <b><u>Vargas Llosa</u></b>",
+                "Gabriel José de la Concordia <b><u>García Márquez</u></b> (do not accept or prompt on just one last name)",
+                "<b><u>Chronicle of a Death Foretold</u></b> (or <b><u>Crónica de una muerte anunciada</u></b>)"
+            ],
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a762",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a761",
+                "name": "2012 LIST",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.435Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Short Fiction",
+            "number": 12,
+            "answers_sanitized": [
+                "Jorge Mario Pedro Vargas Llosa",
+                "Gabriel Jose de la Concordia Garcia Marquez (do not accept or prompt on just one last name)",
+                "Chronicle of a Death Foretold (or Cronica de una muerte anunciada)"
+            ],
+            "leadin_sanitized": "The Leoncio Prado Military Academy is the setting of his The Time of the Hero. For 10 points each:",
+            "parts_sanitized": [
+                "Identify this Peruvian author of The War of the End of the World, Conversation in the Cathedral, and Aunt Julia and the Scriptwriter. He also won the 2010 Nobel Prize in Literature.",
+                "This other author of the \"Latin American Boom\" hails from Colombia and wrote works like Love in the Time of Cholera and One Hundred Years of Solitude.",
+                "Gabriel Garcia Marquez also wrote this novel, in which the Vicario twins murder Santiago Nasar, despite the fact that he probably didn't take Angela's virginity."
+            ]
+        },
+        {
+            "_id": "6531aa9bcde02a8be25ff228",
+            "difficulty": 3,
+            "packet": {
+                "_id": "6531aa9bcde02a8be25ff210",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "6531aa9acde02a8be25ff1ba",
+                "name": "2011 DCCAT",
+                "year": 2011,
+                "standard": true
+            },
+            "leadin": "Identify these other Latin American authors through their place of birth and works.",
+            "parts": [
+                "He was born in Columbia, and is known for his imaginary Macondo and his novel featuring the Buendia family.",
+                "The crossing of the Andes Mountains by this Chilean author inspired his 1950 work Canto General. He also wrote the surrealist collection Residence on Earth in the 1930’s.",
+                "This collection of romantic poems by Pablo Neruda has been criticized for its eroticism."
+            ],
+            "answers": [
+                "Gabriel <b><u>Garcia Marquez</u></b>",
+                "Pablo <b><u>Neruda</u></b>",
+                "<i><b><u>Twenty Love Poems and a Song of Despair</u></b></i> (Accept <i><b><u>Veinte poemas de amor y una cancion desesperada</u></b></i>)"
+            ],
+            "updatedAt": "2023-10-19T22:15:55.986Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "alternate_subcategory": "Short Fiction",
+            "number": 3,
+            "answers_sanitized": [
+                "Gabriel Garcia Marquez",
+                "Pablo Neruda",
+                "Twenty Love Poems and a Song of Despair (Accept Veinte poemas de amor y una cancion desesperada)"
+            ],
+            "leadin_sanitized": "Identify these other Latin American authors through their place of birth and works.",
+            "parts_sanitized": [
+                "He was born in Columbia, and is known for his imaginary Macondo and his novel featuring the Buendia family.",
+                "The crossing of the Andes Mountains by this Chilean author inspired his 1950 work Canto General. He also wrote the surrealist collection Residence on Earth in the 1930's.",
+                "This collection of romantic poems by Pablo Neruda has been criticized for its eroticism."
+            ]
+        },
+        {
+            "_id": "6531aa9ccde02a8be25ff263",
+            "difficulty": 3,
+            "packet": {
+                "_id": "6531aa9ccde02a8be25ff23b",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "6531aa9acde02a8be25ff1ba",
+                "name": "2011 DCCAT",
+                "year": 2011,
+                "standard": true
+            },
+            "leadin": "Identify these other winners of the Nobel Prize in Literature for ten points each:",
+            "parts": [
+                "This 1907 and youngest winner of the Nobel Prize in Literature, this author is best known for The Jungle Book.",
+                "This Colombian-born novelist and short-story writer won in 1982 and is best remembered for a work chronicling the seven generations of the Buendia family, entitled One Hundred Years of Solitude.",
+                "This English playwright and screen-writer won in 2005 and wrote plays such as The Homecoming, The Caretaker, and The Birthday Party."
+            ],
+            "answers": [
+                "Rudyard <b><u>Kipling</u></b>",
+                "Gabriel <b><u>Garcia Marquez</u></b>",
+                "Harold <b><u>Pinter</u></b>"
+            ],
+            "updatedAt": "2023-10-19T22:15:56.377Z",
+            "category": "Literature",
+            "subcategory": "World Literature",
+            "values": [
+                10,
+                10,
+                10
+            ],
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "answers_sanitized": [
+                "Rudyard Kipling",
+                "Gabriel Garcia Marquez",
+                "Harold Pinter"
+            ],
+            "leadin_sanitized": "Identify these other winners of the Nobel Prize in Literature for ten points each:",
+            "parts_sanitized": [
+                "This 1907 and youngest winner of the Nobel Prize in Literature, this author is best known for The Jungle Book.",
+                "This Colombian-born novelist and short-story writer won in 1982 and is best remembered for a work chronicling the seven generations of the Buendia family, entitled One Hundred Years of Solitude.",
+                "This English playwright and screen-writer won in 2005 and wrote plays such as The Homecoming, The Caretaker, and The Birthday Party."
+            ]
+        }
+    ]
+}
