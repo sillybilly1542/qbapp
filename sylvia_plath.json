@@ -1,0 +1,582 @@
+{
+    "tossups": [
+        {
+            "_id": "68d80887f2b1f8e7f39133f2",
+            "question": "<b>This author wrote that “I am aware of my heart: it opens and closes” in a poem titled </b> <b>for flowers in a hospital recovery room. This author noted “What a trash / To annihilate </b> <b>each decade” in a poem that ends “Out of the ash / I rise with my red hair / And I eat (*)</b> men like air.” A poem by this author tells a parent with a “Meinkampf look” “you bastard, I'm through.” For 10 points, name this author of the collection <i>Ariel</i>, which contains “Lady Lazarus” and “Daddy,” who killed herself while married to Ted Hughes in 1963.",
+            "question_sanitized": "This author wrote that \"I am aware of my heart: it opens and closes\" in a poem titled for flowers in a hospital recovery room. This author noted \"What a trash / To annihilate each decade\" in a poem that ends \"Out of the ash / I rise with my red hair / And I eat (*) men like air.\" A poem by this author tells a parent with a \"Meinkampf look\" \"you bastard, I'm through.\" For 10 points, name this author of the collection Ariel, which contains \"Lady Lazarus\" and \"Daddy,\" who killed herself while married to Ted Hughes in 1963.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "answer_sanitized": "Sylvia Plath",
+            "updatedAt": "2025-09-27T15:53:43.057Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 10,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68d80886f2b1f8e7f39133e8",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "68d80884f2b1f8e7f391328f",
+                "name": "2024 IQBT Regular Season Set #3",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "689206ad282b420d4a198b3e",
+            "question": "<b>In one poem, this figure stands “at the blackboard” in a picture where there is “A cleft in (his) chin instead of (his) foot.” The speaker of one poem remembers “being ten” when they “buried” this figure. This figure, who was described as a “Ghastly statue with one gray toe” and big as a “frisco seal” is told that “The villagers never liked you.” After being accused of having a black (*)</b> “stake” in his heart. This title figure is described as a “man in black with a Meinkampf look”, and is told by the speaker that “you bastard, I’m through.” For 10 points, name this title relative addressed in a poem by Sylvia Plath.",
+            "question_sanitized": "In one poem, this figure stands \"at the blackboard\" in a picture where there is \"A cleft in (his) chin instead of (his) foot.\" The speaker of one poem remembers \"being ten\" when they \"buried\" this figure. This figure, who was described as a \"Ghastly statue with one gray toe\" and big as a \"frisco seal\" is told that \"The villagers never liked you.\" After being accused of having a black (*) \"stake\" in his heart. This title figure is described as a \"man in black with a Meinkampf look\", and is told by the speaker that \"you bastard, I'm through.\" For 10 points, name this title relative addressed in a poem by Sylvia Plath.",
+            "answer": "<b><u>Daddy</u></b> [accept Sylvia Plath’s <b><u>dad</u></b> or <b><u>father</u></b>]",
+            "answer_sanitized": "Daddy [accept Sylvia Plath's dad or father]",
+            "updatedAt": "2025-08-05T13:27:09.758Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 17,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689206ad282b420d4a198b2d",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "689206aa282b420d4a198a5f",
+                "name": "2024 FARSI",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "676f7235f56e0dff73abeb1c",
+            "question": "<b>A poet tells one of these people “A blue sky out of the Oresteia / Arches above us” and calls him “Pithy and historical as the Roman forum.” That poet addressed one of these people in “The Colossus” and tells them “I have had to kill you / You died before I had time.” A poem titled for one of these people states “there’s a (*)</b> stake in your fat black heart” and addresses them as “you bastard.” That poem describes one of these people as a “black shoe / In which I have lived like a foot” before describing him as “a man in black with a Meinkampf look.” For 10 points, what <u>relatives</u> are the subject of Sylvia Plath’s poem “<u>Daddy</u>”?",
+            "question_sanitized": "A poet tells one of these people \"A blue sky out of the Oresteia / Arches above us\" and calls him \"Pithy and historical as the Roman forum.\" That poet addressed one of these people in \"The Colossus\" and tells them \"I have had to kill you / You died before I had time.\" A poem titled for one of these people states \"there's a (*) stake in your fat black heart\" and addresses them as \"you bastard.\" That poem describes one of these people as a \"black shoe / In which I have lived like a foot\" before describing him as \"a man in black with a Meinkampf look.\" For 10 points, what relatives are the subject of Sylvia Plath's poem \"Daddy\"?",
+            "answer": "<b><u>father</u></b>s [accept answers mentioning Sylvia Plath and <b><u>father</u></b>s; accept “<b><u>Daddy</u></b>” or <b><u>dad</u></b> before “Daddy”; prompt on <u>dead</u> people; prompt on <u>parent</u>s; prompt on <u>family</u> members or <u>relative</u>s before “relatives”]",
+            "answer_sanitized": "fathers [accept answers mentioning Sylvia Plath and fathers; accept \"Daddy\" or dad before \"Daddy\"; prompt on dead people; prompt on parents; prompt on family members or relatives before \"relatives\"]",
+            "updatedAt": "2024-12-28T03:36:21.726Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 1,
+            "difficulty": 3,
+            "packet": {
+                "_id": "676f7235f56e0dff73abeb1b",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "676f7233f56e0dff73abea76",
+                "name": "2023 SWAMP",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "67e338d863ef71fce09df7d0",
+            "question": "<b>This poet described “fumy</b> <b>spiritous mists” and “the light of the mind, cold and planetary” in “The Moon and the Yew Tree.” This author wrote “The child’s cry / Melts into the wall” in a poem about “God’s lioness” that ends with “the drive” into “the cauldron of morning.” The speaker declares “I rise with my red hair” and “I (*)</b> eat men like air” in another poem by this author. This author commands that “you do not do, you do not do” of a “bastard” with a “fat black heart” in one poem. For 10 points, name this poet of “Lady Lazarus” who addressed “a man in black with a Meinkampf look” in “Daddy.”",
+            "question_sanitized": "This poet described \"fumy spiritous mists\" and \"the light of the mind, cold and planetary\" in \"The Moon and the Yew Tree.\" This author wrote \"The child's cry / Melts into the wall\" in a poem about \"God's lioness\" that ends with \"the drive\" into \"the cauldron of morning.\" The speaker declares \"I rise with my red hair\" and \"I (*) eat men like air\" in another poem by this author. This author commands that \"you do not do, you do not do\" of a \"bastard\" with a \"fat black heart\" in one poem. For 10 points, name this poet of \"Lady Lazarus\" who addressed \"a man in black with a Meinkampf look\" in \"Daddy.\"",
+            "answer": "Sylvia <b><u>Plath</u></b> (The second line clues “Ariel.”)",
+            "answer_sanitized": "Sylvia Plath (The second line clues \"Ariel.\")",
+            "updatedAt": "2025-03-25T23:14:32.830Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "difficulty": 3,
+            "packet": {
+                "_id": "67e338d863ef71fce09df7ca",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "67e338d863ef71fce09df777",
+                "name": "2023 SITH",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "64c4601ce6811c453d40dcf7",
+            "question": "<b>In a work by this poet, the narrator wishes they had “loved a thunderbird instead” and dreams that their lover “sung me moon-struck.” One work by this poet begins “I have done it again. One year in every ten,”while another describes how “the stars go waltzing out in blue and red” and repeats the line “(I think I made you up inside my head.)” This poet described how the title being (*)</b> “rise[s] with [her] red hair and eat[s] men like air” at the end of one poem, and chronicled living while “barely daring to breathe or Achoo” in a poem about a “man in black with a meinkampf look.” For 10 points, name this Confessional poet of “Lady Lazarus” and “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b> (The unnamed poem in the first and third lines is “Mad Girl’s Love Song.”)",
+            "alternate_subcategory": "Poetry",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40dcf1",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.242Z",
+            "difficulty": 3,
+            "number": 6,
+            "answer_sanitized": "Sylvia Plath (The unnamed poem in the first and third lines is \"Mad Girl's Love Song.\")",
+            "question_sanitized": "In a work by this poet, the narrator wishes they had \"loved a thunderbird instead\" and dreams that their lover \"sung me moon-struck.\" One work by this poet begins \"I have done it again. One year in every ten,\"while another describes how \"the stars go waltzing out in blue and red\" and repeats the line \"(I think I made you up inside my head.)\" This poet described how the title being (*) \"rise[s] with [her] red hair and eat[s] men like air\" at the end of one poem, and chronicled living while \"barely daring to breathe or Achoo\" in a poem about a \"man in black with a meinkampf look.\" For 10 points, name this Confessional poet of \"Lady Lazarus\" and \"Daddy.\""
+        },
+        {
+            "_id": "635b5bc633afc95b57f7e697",
+            "question": "One poem by this writer states “This is Number Three. What a trash, to annihilate each decade.” This writer put those lines after stating: “I am only thirty. And like the cat, I have nine times to die.” Another poem by this writer states “I have always been scared of you, with your Luftwaffe [LOOFT-vah-fuh], your gobbledygoo.” A novel by this writer is about an intern at Ladies’ Day magazine who goes through electroconvulsive therapy as treatment for depression. For 10 points, name this poet of “Lady Lazarus” and “Daddy” who wrote about Esther Greenwood in The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "635b5bc633afc95b57f7e685",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "635b5bc633afc95b57f7e58d",
+                "name": "2022 Reinstein",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.495Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 18,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "One poem by this writer states \"This is Number Three. What a trash, to annihilate each decade.\" This writer put those lines after stating: \"I am only thirty. And like the cat, I have nine times to die.\" Another poem by this writer states \"I have always been scared of you, with your Luftwaffe [LOOFT-vah-fuh], your gobbledygoo.\" A novel by this writer is about an intern at Ladies' Day magazine who goes through electroconvulsive therapy as treatment for depression. For 10 points, name this poet of \"Lady Lazarus\" and \"Daddy\" who wrote about Esther Greenwood in The Bell Jar."
+        },
+        {
+            "_id": "64a0ccb31634f2d5eb7deb33",
+            "question": "<b>One poem by this author describes “a cake of soap, a wedding ring, [and] a gold filling.\" That poem describes a woman who claims “dying is an art, like everything else. I do it exceptionally well.\" Another poem by this poet tells the title figure “there’s a stake in your fat black heart” before declaring (*)</b> “you bastard, I’m through.\" This poet of the collection Ariel describes a “man in black with a Meinkampf look” in that poem. For 10 points, name this Confessional poet of “Lady Lazarus” and “Daddy.\"",
+            "answer": "Sylvia <b><u>Plath</u></b> [or Victoria <b><u>Lucas</u></b>]",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "64a0ccb31634f2d5eb7deb25",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "64a0ccb31634f2d5eb7deafb",
+                "name": "2022 KICKOFF",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-05T02:32:32.710Z",
+            "difficulty": 3,
+            "year": 2022,
+            "alternate_subcategory": "Poetry",
+            "number": 14,
+            "answer_sanitized": "Sylvia Plath [or Victoria Lucas]",
+            "question_sanitized": "One poem by this author describes \"a cake of soap, a wedding ring, [and] a gold filling.\" That poem describes a woman who claims \"dying is an art, like everything else. I do it exceptionally well.\" Another poem by this poet tells the title figure \"there's a stake in your fat black heart\" before declaring (*) \"you bastard, I'm through.\" This poet of the collection Ariel describes a \"man in black with a Meinkampf look\" in that poem. For 10 points, name this Confessional poet of \"Lady Lazarus\" and \"Daddy.\""
+        },
+        {
+            "_id": "62f30f3a499e50c9ee5d913b",
+            "question": "<b>In one poem, this poet described unpeeling “dead hands, dead stringencies.” This poet began that poem with \"Stasis in darkness\" before describing themself as \"the arrow / the dew that flies.\" A third poem by this poet describes performing an action \"so it feels like hell\" and as an \"art, like everything else.\" That poem ends with this poet declaring \"I (*)</b> rise with my red hair / And I eat men like air,\" and opens with the line \"I have done it again.\" This poet’s most famous poem states \"Every woman adores a fascist\" to \"A man in black with a Meinkampf look.\" For 10 points, name this Confessional poet whose collection Ariel includes \"Lady Lazarus\" and \"Daddy.\"",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f30f3a499e50c9ee5d913a",
+                "name": "Tiebreaker 1",
+                "number": 10
+            },
+            "set": {
+                "_id": "62f30f3a499e50c9ee5d9088",
+                "name": "2021 MSQB Madness",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2025-08-05T18:25:07.030Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 1,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "In one poem, this poet described unpeeling \"dead hands, dead stringencies.\" This poet began that poem with \"Stasis in darkness\" before describing themself as \"the arrow / the dew that flies.\" A third poem by this poet describes performing an action \"so it feels like hell\" and as an \"art, like everything else.\" That poem ends with this poet declaring \"I (*) rise with my red hair / And I eat men like air,\" and opens with the line \"I have done it again.\" This poet's most famous poem states \"Every woman adores a fascist\" to \"A man in black with a Meinkampf look.\" For 10 points, name this Confessional poet whose collection Ariel includes \"Lady Lazarus\" and \"Daddy.\""
+        },
+        {
+            "_id": "62ec2b2977063e8d403f07a7",
+            "question": "<b>In a novel by this author, the narrator compares her life to a branching fig tree while at the United Nations Headquarters. In a poem by this author, the speaker addresses a figure with a “brute heart” who has “a cleft in [his] chin instead of [his] foot.” A character created by this author befriends Doreen while at an internship with the magazine (*)</b> Ladies’ Day. A poem by this author begins with the repeated phrase “you do not do.” In that poem by this author, the speaker exclaims, “you bastard, I’m through,” to the title man who has a “Meinkampf look.” For 10 points, name this author who depicted Esther Greenwood in The Bell Jar and wrote the poem “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b> [or Victoria <b><u>Lucas</u></b>]",
+            "subcategory": "Other Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f0793",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.295Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 20,
+            "answer_sanitized": "Sylvia Plath [or Victoria Lucas]",
+            "question_sanitized": "In a novel by this author, the narrator compares her life to a branching fig tree while at the United Nations Headquarters. In a poem by this author, the speaker addresses a figure with a \"brute heart\" who has \"a cleft in [his] chin instead of [his] foot.\" A character created by this author befriends Doreen while at an internship with the magazine (*) Ladies' Day. A poem by this author begins with the repeated phrase \"you do not do.\" In that poem by this author, the speaker exclaims, \"you bastard, I'm through,\" to the title man who has a \"Meinkampf look.\" For 10 points, name this author who depicted Esther Greenwood in The Bell Jar and wrote the poem \"Daddy.\""
+        },
+        {
+            "_id": "63080c092e43e86a5be1aac7",
+            "question": "<b>It’s not Seamus Heaney, but this writer described a “blood sisterhood” with fruits “fat / with blue-red juices” in the poem “Blackberrying.” This poet wrote, “peel off the napkin / O my enemy. / Do I terrify?” in a poem that begins, “I have done it again. / One year in every ten.” That poem by this poet ends, “out of the ash / I rise with my red hair / And I eat (*)</b> men like air.” This poet asserted that “every woman adores a Fascist” in a poem about “a man in black with a Meinkampf look.” For 10 points, name this poet of “Lady Lazarus” and “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63080c092e43e86a5be1aab7",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "63080c092e43e86a5be1a8ca",
+                "name": "2020 LONE STAR",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 16,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "It's not Seamus Heaney, but this writer described a \"blood sisterhood\" with fruits \"fat / with blue-red juices\" in the poem \"Blackberrying.\" This poet wrote, \"peel off the napkin / O my enemy. / Do I terrify?\" in a poem that begins, \"I have done it again. / One year in every ten.\" That poem by this poet ends, \"out of the ash / I rise with my red hair / And I eat (*) men like air.\" This poet asserted that \"every woman adores a Fascist\" in a poem about \"a man in black with a Meinkampf look.\" For 10 points, name this poet of \"Lady Lazarus\" and \"Daddy.\""
+        },
+        {
+            "_id": "62e0023a69364e383bef6b5a",
+            "question": "<b>In a poem by this author that begins with the line, “Stasis in darkness,” the speaker claims to be “at one with the drive into the red eye, the cauldron of morning.” The speaker of another poem by this author tells the addressee, “I have always been scared of you, with your (*)</b> Luftwaffe, your gobbledygoo.” This author used the pseudonym Victoria Lucas to publish a novel in which Philomena Guinea pays for the protagonist’s therapy sessions with Dr. Nolan, and claimed that “every woman adores a fascist” in a poem collected in Ariel. For 10 points, name this author of “Daddy,” who wrote about Esther Greenwood in The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e0023a69364e383bef6b45",
+                "name": "RAFT Packet 13",
+                "number": 13
+            },
+            "set": {
+                "_id": "62e0023a69364e383bef694e",
+                "name": "2019 RAFT",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.219Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 21,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "<b>In a poem by this author that begins with the line, \"Stasis in darkness,\" the speaker claims to be \"at one with the drive into the red eye, the cauldron of morning.\" The speaker of another poem by this author tells the addressee, \"I have always been scared of you, with your (*)</b> Luftwaffe, your gobbledygoo.\" This author used the pseudonym Victoria Lucas to publish a novel in which Philomena Guinea pays for the protagonist's therapy sessions with Dr. Nolan, and claimed that \"every woman adores a fascist\" in a poem collected in Ariel. For 10 points, name this author of \"Daddy,\" who wrote about Esther Greenwood in The Bell Jar."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b52921",
+            "question": "<b>One poem by this author describes how “irate Cyrus” split the “River Gyndes” into “three hundred and sixty trickles” during an age “of drafty cells and draftier castles.” In another poem by this author, the narrator calls herself “the arrow” that flies “into the red eye, the cauldron of morning” while riding a (*)</b> horse. This author of “A Lesson in Vengeance” wrote a poem in which she tells the title figure “there’s a stake in your fat black heart.” That poem by this author is about “a man in black with a Meinkampf look.” For 10 points, name this female poet of “Ariel,” who used descriptions of Hitler to talk about her father in the poem “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b52911",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b5274d",
+                "name": "2019 LOGIC",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.397Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "subcategory": "American Literature",
+            "number": 16,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "One poem by this author describes how \"irate Cyrus\" split the \"River Gyndes\" into \"three hundred and sixty trickles\" during an age \"of drafty cells and draftier castles.\" In another poem by this author, the narrator calls herself \"the arrow\" that flies \"into the red eye, the cauldron of morning\" while riding a (*) horse. This author of \"A Lesson in Vengeance\" wrote a poem in which she tells the title figure \"there's a stake in your fat black heart.\" That poem by this author is about \"a man in black with a Meinkampf look.\" For 10 points, name this female poet of \"Ariel,\" who used descriptions of Hitler to talk about her father in the poem \"Daddy.\""
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b521bc",
+            "question": "<b>This author claims \"the box is only temporary\" in a poem that was part of a series about her husband's beekeeping. This author states that \"love set you going like a fat gold watch\" in a poem where her child's \"clear vowels rise like balloons.\" This author of \"Morning Song\" wrote that \"Dying is an art\" in a poem that ends \"Out of the ash / I rise with my red hair / And I (*)</b> eat men like air.\" This author began one poem with the line \"You do not do, you do not do\" before mentioning \"a man in black with a Meinkampf look.\" For 10 points, name this American poet of \"Lady Lazarus,\" \"Daddy,\" and The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b521a9",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b521a8",
+                "name": "2019 ATHENA II",
+                "year": 2019,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.394Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author claims \"the box is only temporary\" in a poem that was part of a series about her husband's beekeeping. This author states that \"love set you going like a fat gold watch\" in a poem where her child's \"clear vowels rise like balloons.\" This author of \"Morning Song\" wrote that \"Dying is an art\" in a poem that ends \"Out of the ash / I rise with my red hair / And I (*) eat men like air.\" This author began one poem with the line \"You do not do, you do not do\" before mentioning \"a man in black with a Meinkampf look.\" For 10 points, name this American poet of \"Lady Lazarus,\" \"Daddy,\" and The Bell Jar."
+        },
+        {
+            "_id": "62d98017f67c8a6f6e0a5362",
+            "question": "<b>The speaker of one poem by this author states, “I shut my eyes and all the world drops dead.” Another poem by this author begins “you do not do, you do not do.” One author included this poet as the subject of his </b><i><b>Birthday Letters</b></i><b>. In another poem this poet claims, “Out of the (*) </b>ash I rise” and “eat men like air,” and also calls dying a theatrical art. This author of “Mad Girl’s Love Song” compares her title relative to “a man in black with a Meinkampf look” in another poem. For 10 points, name this author of “Lady Lazarus,” and “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98017f67c8a6f6e0a535a",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62d98017f67c8a6f6e0a532e",
+                "name": "2017 GSAC",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-01T23:58:04.712Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 8,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "The speaker of one poem by this author states, \"I shut my eyes and all the world drops dead.\" Another poem by this author begins \"you do not do, you do not do.\" One author included this poet as the subject of his Birthday Letters. In another poem this poet claims, \"Out of the (*) ash I rise\" and \"eat men like air,\" and also calls dying a theatrical art. This author of \"Mad Girl's Love Song\" compares her title relative to \"a man in black with a Meinkampf look\" in another poem. For 10 points, name this author of \"Lady Lazarus,\" and \"Daddy.\""
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6bb77",
+            "question": "<b>The speaker of a poem by this author declares “White Godiva, I unpeel dead hands, dead stringencies” in the title poem of a posthumously published collection. This poet declared that “out of the ash, I rise with my red hair, and eat men like air” in one poem. In a different poem, this poet of</b> (*) <i>Ariel</i> says that “every woman adores a Fascist” before declaring “you bastard, I’m through.” This poet wrote about a “man in black with a Meinkampf look” in a poem based on her relationship with her father Otto. For 10 points, name this American poet of “Lady Lazarus” and “Daddy.”",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6bb73",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6baca",
+                "name": "2016 WHAQ",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:34.780Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 4,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "The speaker of a poem by this author declares \"White Godiva, I unpeel dead hands, dead stringencies\" in the title poem of a posthumously published collection. This poet declared that \"out of the ash, I rise with my red hair, and eat men like air\" in one poem. In a different poem, this poet of (*) Ariel says that \"every woman adores a Fascist\" before declaring \"you bastard, I'm through.\" This poet wrote about a \"man in black with a Meinkampf look\" in a poem based on her relationship with her father Otto. For 10 points, name this American poet of \"Lady Lazarus\" and \"Daddy.\""
+        },
+        {
+            "_id": "647044212576885f91e62239",
+            "question": "<b>This author’s children’s book </b><i><b>The It-Doesn’t Matter Suit</b></i><b> was published posthumously. Her marriage to Ted Hughes inspired many of her poems, published in the collection </b><i><b>Ariel. </b></i><b>During a summer break while at Smith College, she held a guest editorship at </b><i><b>Mademoiselle </b></i><b>like the protagonist in her</b> (*) only novel. She wrote to the title character that “I’ve always been scared of <i>you</i> / With your luftwaffe, your gobbledygoo” and that “Every woman adores a fascist” in her confessional poem “Daddy”. For ten points, name this poet who created a semi-autobiographical novel about Esther Greenwood’s time in a mental hospital, <i>The Bell Jar</i>.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "647044212576885f91e6222b",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "647044212576885f91e621ff",
+                "name": "2016 BASQT",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2025-07-01T02:55:08.707Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 14,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author's children's book The It-Doesn't Matter Suit was published posthumously. Her marriage to Ted Hughes inspired many of her poems, published in the collection Ariel. During a summer break while at Smith College, she held a guest editorship at Mademoiselle like the protagonist in her (*) only novel. She wrote to the title character that \"I've always been scared of you / With your luftwaffe, your gobbledygoo\" and that \"Every woman adores a fascist\" in her confessional poem \"Daddy\". For ten points, name this poet who created a semi-autobiographical novel about Esther Greenwood's time in a mental hospital, The Bell Jar."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d20e",
+            "question": "<b>A poem by this author attests, “I have lived like a foot/For thirty years, poor and white/Barely daring to breathe or Achoo.” One of this author’s characters regrets not being able to choose a single fig from a tree, and hears her heart beating “I am I am I am” at Joan’s funeral. That character constantly feels encased in a stifling glass (*)</b> container. This author wrote, “You do not do, you do not do” and “Every woman adores a Fascist” in a poem from Ariel. This author of “Daddy” published a novel under the name Victoria Lucas about a failed writer who attempts suicide several times. For 10 points, name this wife of Ted Hughes, the author of The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d201",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d1ac",
+                "name": "2015 BISB",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 13,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "A poem by this author attests, \"I have lived like a foot/For thirty years, poor and white/Barely daring to breathe or Achoo.\" One of this author's characters regrets not being able to choose a single fig from a tree, and hears her heart beating \"I am I am I am\" at Joan's funeral. That character constantly feels encased in a stifling glass (*) container. This author wrote, \"You do not do, you do not do\" and \"Every woman adores a Fascist\" in a poem from Ariel. This author of \"Daddy\" published a novel under the name Victoria Lucas about a failed writer who attempts suicide several times. For 10 points, name this wife of Ted Hughes, the author of The Bell Jar."
+        },
+        {
+            "_id": "62f745d63ec41269ea991295",
+            "question": "<b>This author described the title people of a poem as “Orange lollies on silver sacks.” That poem by this author, which refers to the title city as a “morgue between Paris and Rome,” is titled “The Munich Mannequins.” A poem by this author ends a stanza with “Ach, du” and calls the title figure, a man in black with a (*)</b> Meinkampf look” before exclaiming, “You bastard, I’m through.” This wife of Ted Hughes committed suicide shortly after publishing a novel centering on Esther Greenwood. For 10 points, name this author of the poem “Daddy” and the novel The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62f745d63ec41269ea991293",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62f745d63ec41269ea99119c",
+                "name": "2015 BASK",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.434Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 2,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author described the title people of a poem as \"Orange lollies on silver sacks.\" That poem by this author, which refers to the title city as a \"morgue between Paris and Rome,\" is titled \"The Munich Mannequins.\" A poem by this author ends a stanza with \"Ach, du\" and calls the title figure, a man in black with a (*) Meinkampf look\" before exclaiming, \"You bastard, I'm through.\" This wife of Ted Hughes committed suicide shortly after publishing a novel centering on Esther Greenwood. For 10 points, name this author of the poem \"Daddy\" and the novel The Bell Jar."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfeaef",
+            "question": "This author describes the title location of one poem as “morgue between Paris and Rome”. A “substanceless blue” is the subject of a poem titling a poetry collection by this author that includes a poem describing a person as “big as a Frisco seal.” This author of “The Munich Mannequins” calls her skin “bright as a Nazi lampshade” in another poem. Esther Greenwood’s experience with psychiatric treatment is the subject of her only novel. For 10 points, identify this author of the collection Ariel, which includes her poems “Lady Lazarus” and “Daddy”, and the novel The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfeae6",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfea0e",
+                "name": "2014 GSAC",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.496Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 9,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author describes the title location of one poem as \"morgue between Paris and Rome\". A \"substanceless blue\" is the subject of a poem titling a poetry collection by this author that includes a poem describing a person as \"big as a Frisco seal.\" This author of \"The Munich Mannequins\" calls her skin \"bright as a Nazi lampshade\" in another poem. Esther Greenwood's experience with psychiatric treatment is the subject of her only novel. For 10 points, identify this author of the collection Ariel, which includes her poems \"Lady Lazarus\" and \"Daddy\", and the novel The Bell Jar."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a1c9",
+            "question": "This author referred to the title location as the “morgue between Paris and Rome” in one poem. The narrator of another of this author’s poems claims to be an arrow flying towards “the red / Eye, the cauldron of morning.” In another poem, this author warned “Herr God, Herr Lucifer / Beware / … I eat men like air.” This author of “Lady Lazarus” admitted “I may be a bit of a Jew” while addressing “a man in black with a Meinkampf look,” “Daddy.” In her only novel, this author wrote of Esther Greenwood’s psychotherapy after an attempted suicide with sleeping pills. For 10 points, name this American author of the collection Ariel and The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b> [or Victoria <b><u>Lucas</u></b>]",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a1b8",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a139",
+                "name": "2014 BELLOCO",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.442Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 17,
+            "answer_sanitized": "Sylvia Plath [or Victoria Lucas]",
+            "question_sanitized": "This author referred to the title location as the \"morgue between Paris and Rome\" in one poem. The narrator of another of this author's poems claims to be an arrow flying towards \"the red / Eye, the cauldron of morning.\" In another poem, this author warned \"Herr God, Herr Lucifer / Beware / ... I eat men like air.\" This author of \"Lady Lazarus\" admitted \"I may be a bit of a Jew\" while addressing \"a man in black with a Meinkampf look,\" \"Daddy.\" In her only novel, this author wrote of Esther Greenwood's psychotherapy after an attempted suicide with sleeping pills. For 10 points, name this American author of the collection Ariel and The Bell Jar."
+        },
+        {
+            "_id": "62fdc240c76481561474a90b",
+            "question": "<b>This author wrote that “Perfection is terrible, it cannot have children” in one poem, while another describes skin “bright as a Nazi lampshade.” In addition to writing “The Munich Mannequins” this author also wrote a poem in which the title character tells her father, “I’m through”. This author of (*)</b> “Lady Lazarus” and “Daddy” wrote a novel in which the main character undergoes shock therapy under the suggestions of Dr. Nolan after multiple attempts at suicide because she feels trapped under the title object. For 10 points, name this author who wrote about Esther Greenwood in The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a8f7",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a761",
+                "name": "2012 LIST",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.435Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 20,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author wrote that \"Perfection is terrible, it cannot have children\" in one poem, while another describes skin \"bright as a Nazi lampshade.\" In addition to writing \"The Munich Mannequins\" this author also wrote a poem in which the title character tells her father, \"I'm through\". This author of (*) \"Lady Lazarus\" and \"Daddy\" wrote a novel in which the main character undergoes shock therapy under the suggestions of Dr. Nolan after multiple attempts at suicide because she feels trapped under the title object. For 10 points, name this author who wrote about Esther Greenwood in The Bell Jar."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe6e6",
+            "question": "This author wrote a poem in which the speaker describes the “silence of astounded souls” in “Crossing the Water.” One speaker by this author states that “I shall never get you put together entirely,” while another claims that “Perfection is terrible, it cannot have children.” This author of “The Colossus” claims to “eat men like air” in one work, while in another, the speaker describes “a man in black with a Meinkampf look” before declaring “you bastard, I’m through.” This author of “Lady Lazarus” and “Daddy” created a character who interns at the Ladies’ Day magazine in New York City, Esther Greenwood. For 10 points, name this author of The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe6dc",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe558",
+                "name": "2012 GSAC",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.518Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 10,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author wrote a poem in which the speaker describes the \"silence of astounded souls\" in \"Crossing the Water.\" One speaker by this author states that \"I shall never get you put together entirely,\" while another claims that \"Perfection is terrible, it cannot have children.\" This author of \"The Colossus\" claims to \"eat men like air\" in one work, while in another, the speaker describes \"a man in black with a Meinkampf look\" before declaring \"you bastard, I'm through.\" This author of \"Lady Lazarus\" and \"Daddy\" created a character who interns at the Ladies' Day magazine in New York City, Esther Greenwood. For 10 points, name this author of The Bell Jar."
+        },
+        {
+            "_id": "6531aa9acde02a8be25ff1c4",
+            "difficulty": 3,
+            "packet": {
+                "_id": "6531aa9acde02a8be25ff1bb",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "6531aa9acde02a8be25ff1ba",
+                "name": "2011 DCCAT",
+                "year": 2011,
+                "standard": true
+            },
+            "question": "This author was prompted to write the poem “Electra on Azalea Path” when she visited the grave of her father. Her only short story collection, Johnny Panic and the Bible of Dreams, was published posthumously, and one of her poems contains the lines “I am nobody; I have nothing to do with explosions”. In addition to writing “I didn’t want any flowers” in the poem “Tulips”, she states “You do not do, you do not do, Any more, black shoe” before remarking “Every woman adores a fascist” in her poem “Daddy”. For ten points, name this author, the wife of Ted Hughes, who committed suicide by putting her head in an oven.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "updatedAt": "2023-10-19T22:15:54.949Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Misc Literature",
+            "number": 9,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "This author was prompted to write the poem \"Electra on Azalea Path\" when she visited the grave of her father. Her only short story collection, Johnny Panic and the Bible of Dreams, was published posthumously, and one of her poems contains the lines \"I am nobody; I have nothing to do with explosions\". In addition to writing \"I didn't want any flowers\" in the poem \"Tulips\", she states \"You do not do, you do not do, Any more, black shoe\" before remarking \"Every woman adores a fascist\" in her poem \"Daddy\". For ten points, name this author, the wife of Ted Hughes, who committed suicide by putting her head in an oven."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfec9c",
+            "question": "<b>Works by this author include the short story collection Johnny Panic and the Bible of Dreams and the anthology Winter Trees. This author refers to a bike accident and claims to “eat men like air” in one work, and another calls the title figure a “bag full of God”, (*)</b> and claims “Every woman adores a fascist”. In addition to “Lady Lazarus” and “Daddy”, poems in her collection Ariel, she wrote a roman a clef novel in which magazine intern Esther Greenwood goes insane. For 10 points, name this wife of Ted Hughes and suicidal author of The Bell Jar.",
+            "answer": "Sylvia <b><u>Plath</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfec95",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfec69",
+                "name": "2010 Ben Cooper",
+                "year": 2010,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.488Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 7,
+            "answer_sanitized": "Sylvia Plath",
+            "question_sanitized": "Works by this author include the short story collection Johnny Panic and the Bible of Dreams and the anthology Winter Trees. This author refers to a bike accident and claims to \"eat men like air\" in one work, and another calls the title figure a \"bag full of God\", (*) and claims \"Every woman adores a fascist\". In addition to \"Lady Lazarus\" and \"Daddy\", poems in her collection Ariel, she wrote a roman a clef novel in which magazine intern Esther Greenwood goes insane. For 10 points, name this wife of Ted Hughes and suicidal author of The Bell Jar."
+        }
+    ],
+    "bonuses": []
+}

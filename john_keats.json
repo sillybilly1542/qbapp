@@ -1,0 +1,509 @@
+{
+    "tossups": [
+        {
+            "_id": "689206b1282b420d4a198c2e",
+            "question": "<b>In a poem, this author tells the title figure to “let me be thy choir” and “ make a moan Upon the midnight hours.” In one poem, this author wrote that “the fancy cannot cheat so well” before describing how “thy plaintive anthem fades / Past the near meadows, over the still stream”. A poem by this man asks “Was it a vision, or a waking dream?” and asks (*)</b> “do I wake or sleep?”. Another poem by this author calls the title object an “unravish’d bride of quietness” and declares “beauty is truth, truth is beauty”. For 10 points, what British poet wrote many odes including “to a Nightingale” and “on Grecian Urn”?",
+            "question_sanitized": "In a poem, this author tells the title figure to \"let me be thy choir\" and \" make a moan Upon the midnight hours.\" In one poem, this author wrote that \"the fancy cannot cheat so well\" before describing how \"thy plaintive anthem fades / Past the near meadows, over the still stream\". A poem by this man asks \"Was it a vision, or a waking dream?\" and asks (*) \"do I wake or sleep?\". Another poem by this author calls the title object an \"unravish'd bride of quietness\" and declares \"beauty is truth, truth is beauty\". For 10 points, what British poet wrote many odes including \"to a Nightingale\" and \"on Grecian Urn\"?",
+            "answer": "John <b><u>Keats</u></b>",
+            "answer_sanitized": "John Keats",
+            "updatedAt": "2025-08-05T13:27:13.267Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 11,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689206b1282b420d4a198c23",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "689206aa282b420d4a198a5f",
+                "name": "2024 FARSI",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66423ff5515f1173a58a283f",
+            "question": "<b>This poet longs to stay “awake for ever in a state of sweet unrest” in a sonnet comparing Fanny Brawne to the title “Bright star.” The speaker of a poem by this author sees “beaded bubbles winking at the brim” of a beaker containing the “draught of vintage” after being pained by a “drowsy numbness.”</b> <b>That poem by this author, which ends “Do I wake or sleep?”, addresses a (*)</b> “light-winged Dryad of the trees.” This poet declared, “heard melodies are sweet, but those unheard are sweeter” in a poem addressed to an “unravish’d bride of quietness” that ends “beauty is truth, truth beauty.” For 10 points, name this British Romantic poet of “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "question_sanitized": "This poet longs to stay \"awake for ever in a state of sweet unrest\" in a sonnet comparing Fanny Brawne to the title \"Bright star.\" The speaker of a poem by this author sees \"beaded bubbles winking at the brim\" of a beaker containing the \"draught of vintage\" after being pained by a \"drowsy numbness.\" That poem by this author, which ends \"Do I wake or sleep?\", addresses a (*) \"light-winged Dryad of the trees.\" This poet declared, \"heard melodies are sweet, but those unheard are sweeter\" in a poem addressed to an \"unravish'd bride of quietness\" that ends \"beauty is truth, truth beauty.\" For 10 points, name this British Romantic poet of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\"",
+            "answer": "John <b><u>Keats</u></b>",
+            "answer_sanitized": "John Keats",
+            "updatedAt": "2024-05-13T16:29:41.138Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 9,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66423ff5515f1173a58a2836",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "66423ff1515f1173a58a2733",
+                "name": "2023 Planetfall",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66f0f7245f18a88258296dc3",
+            "question": "<b>In one poem, this man describes a “knight-at-arms…with anguish moist and fever-dew” who goes to an “Elfin grot.” This poet declares that he has “been half in love with easeful Death” in a poem about a [*] </b>“light-winged Dryad of the trees.” In another ode, this poet claims that “heard melodies are sweet, but those unheard are sweeter” when describing a “still unravish’d bride of quietness.” For ten points, what Romantic poet wrote “Ode to a Nightingale” and “Ode on a Grecian Urn”?",
+            "question_sanitized": "In one poem, this man describes a \"knight-at-arms...with anguish moist and fever-dew\" who goes to an \"Elfin grot.\" This poet declares that he has \"been half in love with easeful Death\" in a poem about a [*] \"light-winged Dryad of the trees.\" In another ode, this poet claims that \"heard melodies are sweet, but those unheard are sweeter\" when describing a \"still unravish'd bride of quietness.\" For ten points, what Romantic poet wrote \"Ode to a Nightingale\" and \"Ode on a Grecian Urn\"?",
+            "answer": "John <b><u>Keats</u></b> (the first poem mentioned is “La Belle Dame Sans Merci”)",
+            "answer_sanitized": "John Keats (the first poem mentioned is \"La Belle Dame Sans Merci\")",
+            "updatedAt": "2024-09-23T05:05:40.051Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 8,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66f0f7245f18a88258296dbb",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "66f0f7225f18a88258296be2",
+                "name": "2023 CARD",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "652ebb778051389c667bd1de",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb778051389c667bd1d8",
+                "name": "Finals_1",
+                "number": 11
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>Note to players: Author and type of work required. The final stanza of one of these works begins “So, ye three Ghosts, adieu!” and addresses Love, Ambition, and Poesy. Another of these works opens by stating “My heart aches, and a drowsy numbness pains”, before proclaiming that its title subject (*)</b> “was not born for Death”. Another work of this type by this author ends with the statement “Beauty is truth, truth beauty”. For 10 points each, name these poems by a British poet that include one “to a Nightingale” and one “on a Grecian Urn.”",
+            "answer": "<b><u>odes</u></b> by <b><u>John Keats</u></b> [accept obvious equivalents]",
+            "updatedAt": "2023-10-17T16:51:03.303Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "answer_sanitized": "odes by John Keats [accept obvious equivalents]",
+            "question_sanitized": "Note to players: Author and type of work required. The final stanza of one of these works begins \"So, ye three Ghosts, adieu!\" and addresses Love, Ambition, and Poesy. Another of these works opens by stating \"My heart aches, and a drowsy numbness pains\", before proclaiming that its title subject (*) \"was not born for Death\". Another work of this type by this author ends with the statement \"Beauty is truth, truth beauty\". For 10 points each, name these poems by a British poet that include one \"to a Nightingale\" and one \"on a Grecian Urn.\""
+        },
+        {
+            "_id": "64d81df703b5396be475922a",
+            "question": "<b>A poem by this author worries about never tracing “shadows with the magic hand of chance.” This poet, who described concerns about his death in “When I Have Fears That I May Cease to Be,” wrote in another poem how he had “been half in love with easeful Death.” That poem by this author ends by asking (*)</b> “Do I wake or sleep?” This author wrote about the “flowery tale” of a “Sylvan historian” in a poem that ends by asserting “Beauty is truth, truth beauty.” For 10 points, name this author of odes “to a Nightingale” and “On a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "64d81df703b5396be475921f",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "64d81df703b5396be47591f3",
+                "name": "2022 IQBT Regular Season Set #1",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-08-13T00:06:27.736Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 11,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "A poem by this author worries about never tracing \"shadows with the magic hand of chance.\" This poet, who described concerns about his death in \"When I Have Fears That I May Cease to Be,\" wrote in another poem how he had \"been half in love with easeful Death.\" That poem by this author ends by asking (*) \"Do I wake or sleep?\" This author wrote about the \"flowery tale\" of a \"Sylvan historian\" in a poem that ends by asserting \"Beauty is truth, truth beauty.\" For 10 points, name this author of odes \"to a Nightingale\" and \"On a Grecian Urn.\""
+        },
+        {
+            "_id": "6466620aecba4f3099064e32",
+            "question": "<b>This author wrote a letter in which he compared life to a “Mansion of Many Apartments.” In one poem, this author compares himself to “some watcher of the skies / when a new planet swims into his ken” and to “stout Cortez” seeing the Pacific Ocean. Another poem by this author ends by asking “do I wake or sleep?” and tells the addressee (*)</b> “thou wast not born for death.” This author of “On First Looking into Chapman’s Homer” wrote a poem addressed to an “unravish’d bride of quietness” that declares “beauty is truth, truth beauty.” For 10 points, name this Romantic poet of “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "6466620aecba4f3099064e2e",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "64666209ecba4f3099064d60",
+                "name": "2021 RAFT",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-08-18T02:45:20.109Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 4,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This author wrote a letter in which he compared life to a \"Mansion of Many Apartments.\" In one poem, this author compares himself to \"some watcher of the skies / when a new planet swims into his ken\" and to \"stout Cortez\" seeing the Pacific Ocean. Another poem by this author ends by asking \"do I wake or sleep?\" and tells the addressee (*) \"thou wast not born for death.\" This author of \"On First Looking into Chapman's Homer\" wrote a poem addressed to an \"unravish'd bride of quietness\" that declares \"beauty is truth, truth beauty.\" For 10 points, name this Romantic poet of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "62e1531ffa61a9ba79f35aa9",
+            "question": "<b>This author discussed an object that would “haunt thy days and chill thy dreaming nights” in “This Living Hand”, and in another poem stated that he saw “a fading rose” and a lily with “anguish moist and fever-dew” on a “knight-at-arms” as well as “pale kings and princes too.” This poet of the ballad “La Belle (*)</b> Dame sans Merci” asked “Was it a vision, or a waking dream?” and ended with the question “Do I wake or sleep?” in a poem about a certain bird. This poet asserted that “Beauty is truth, truth beauty” in his most famous poem. For 10 points, name this British author of “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62e1531ffa61a9ba79f35aa7",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e1531ffa61a9ba79f35aa6",
+                "name": "2021 AQBL February Set",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.272Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 2,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This author discussed an object that would \"haunt thy days and chill thy dreaming nights\" in \"This Living Hand\", and in another poem stated that he saw \"a fading rose\" and a lily with \"anguish moist and fever-dew\" on a \"knight-at-arms\" as well as \"pale kings and princes too.\" This poet of the ballad \"La Belle (*) Dame sans Merci\" asked \"Was it a vision, or a waking dream?\" and ended with the question \"Do I wake or sleep?\" in a poem about a certain bird. This poet asserted that \"Beauty is truth, truth beauty\" in his most famous poem. For 10 points, name this British author of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "630144195c4c3a62fc38ff69",
+            "question": "<b>This author described the “close bosom-friend of the maturing sun” in a poem addressed to a “season of mists and mellow fruitfulness.” A later poet honored this author in a poem in which this author’s “soul… like a star / Beacons from the abode where the eternal are.” This author of (*)</b> “To Autumn” was the dedicatee of an elegy by Percy Shelley called “Adonais.” This author observed that “Heard melodies are sweet, but those unheard / Are sweeter” in a poem addressed to a “foster-child of silence and slow time.” That poem declares that “beauty is truth, truth beauty.” For 10 points, name this British Romantic poet of “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc38ff5f",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.467Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "subcategory": "British Literature",
+            "number": 10,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This author described the \"close bosom-friend of the maturing sun\" in a poem addressed to a \"season of mists and mellow fruitfulness.\" A later poet honored this author in a poem in which this author's \"soul... like a star / Beacons from the abode where the eternal are.\" This author of (*) \"To Autumn\" was the dedicatee of an elegy by Percy Shelley called \"Adonais.\" This author observed that \"Heard melodies are sweet, but those unheard / Are sweeter\" in a poem addressed to a \"foster-child of silence and slow time.\" That poem declares that \"beauty is truth, truth beauty.\" For 10 points, name this British Romantic poet of \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "63d6bd28e96d73a0dccd6057",
+            "question": "<b>A poem by this author asks “To what green altar, O mysterious priest / Lead’st thou that heifer lowing at the skies,” and “what men or gods are these?” In a ballad by this author, the narrator “met a lady in the meads” who took them to “her elfin grot,” and “sojourn here / alone and palely loitering” after dreaming of (*)</b> “pale kings, and princes too.” Another of this author’s poems is addressed to a “still unravish’d bride of quietness” and states “all ye need to know” is that “beauty is truth, truth beauty.” For 10 points, name this author of “La Belle Dame sans Merci” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63d6bd28e96d73a0dccd6054",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63d6bd28e96d73a0dccd5fff",
+                "name": "2020 AQBL October Set",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.558Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 3,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "A poem by this author asks \"To what green altar, O mysterious priest / Lead'st thou that heifer lowing at the skies,\" and \"what men or gods are these?\" In a ballad by this author, the narrator \"met a lady in the meads\" who took them to \"her elfin grot,\" and \"sojourn here / alone and palely loitering\" after dreaming of (*) \"pale kings, and princes too.\" Another of this author's poems is addressed to a \"still unravish'd bride of quietness\" and states \"all ye need to know\" is that \"beauty is truth, truth beauty.\" For 10 points, name this author of \"La Belle Dame sans Merci\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "63167de399ac1f87e75a53b1",
+            "question": "<b>In one poem by this author, a man describes making a garland, bracelets and “fragrant zone” for “a fairy’s child” before being warned by “pale kings and princes too.” This author begins a long mythological poem by stating “A thing of beauty is a joy forever.” This author of (*)</b> Endymion [“en-dim-ee-in”] wrote the ballad “La Belle Dame Sans Merci” and a poem that ends by declaring “beauty is truth; truth beauty, -- that is all / ye know on earth, and all ye need to know.” For 10 points, name this English poet who wrote “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a53ab",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "In one poem by this author, a man describes making a garland, bracelets and \"fragrant zone\" for \"a fairy's child\" before being warned by \"pale kings and princes too.\" This author begins a long mythological poem by stating \"A thing of beauty is a joy forever.\" This author of (*) Endymion [\"en-dim-ee-in\"] wrote the ballad \"La Belle Dame Sans Merci\" and a poem that ends by declaring \"beauty is truth; truth beauty, -- that is all / ye know on earth, and all ye need to know.\" For 10 points, name this English poet who wrote \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "62d98018f67c8a6f6e0a8578",
+            "question": "<b>In a poem, this author imagines “cloudy symbols of a high romance” that the speaker “may never live to trace” with the “magic hand of chance.” This author of “When I Have Fears That I May Cease to Be” stated “a thing of beauty is a joy forever” in a poem that imagines the love of Cynthia for the title Greek shepherd. </b> <b>This author of (*)</b> “Endymion” wrote a ballad which asks “what can ail thee” to a knight-at-arms. In a different poem, this writer of “La Belle Dame Sans Merci” addresses a “still unravish’d bride of quietness” and declares “beauty is truth, truth beauty.” For 10 points, name this poet of “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62d98018f67c8a6f6e0a8577",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "62d98018f67c8a6f6e0a84a0",
+                "name": "2018 HFT",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T17:35:21.756Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 1,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "In a poem, this author imagines \"cloudy symbols of a high romance\" that the speaker \"may never live to trace\" with the \"magic hand of chance.\" This author of \"When I Have Fears That I May Cease to Be\" stated \"a thing of beauty is a joy forever\" in a poem that imagines the love of Cynthia for the title Greek shepherd. This author of (*) \"Endymion\" wrote a ballad which asks \"what can ail thee\" to a knight-at-arms. In a different poem, this writer of \"La Belle Dame Sans Merci\" addresses a \"still unravish'd bride of quietness\" and declares \"beauty is truth, truth beauty.\" For 10 points, name this poet of \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31c46",
+            "question": "<b>A poem by this author mentions a “cider-press” and a “granary floor” and asks “Where are the songs of Spring”? One poem written by this man says “Ah, happy, happy boughs! that cannot shed/Your leaves, nor ever bid the Spring adieu”. Another poem by this poet ends by saying “Fled is that music: --Do I wake or sleep? (*)</b> and describes the title animal as “immortal”. A famous poem by this poet contains the famous line “Beauty is truth, truth beauty” and concerns a vase. For 10 points, identify this Romantic poet who penned “To Autumn”, “Ode to a Nightingale” and “Ode on a Grecian Urn”.",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31c40",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.494Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "A poem by this author mentions a \"cider-press\" and a \"granary floor\" and asks \"Where are the songs of Spring\"? One poem written by this man says \"Ah, happy, happy boughs! that cannot shed/Your leaves, nor ever bid the Spring adieu\". Another poem by this poet ends by saying \"Fled is that music: --Do I wake or sleep? (*) and describes the title animal as \"immortal\". A famous poem by this poet contains the famous line \"Beauty is truth, truth beauty\" and concerns a vase. For 10 points, identify this Romantic poet who penned \"To Autumn\", \"Ode to a Nightingale\" and \"Ode on a Grecian Urn\"."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b53350",
+            "question": "<b>In one of this author’s poems, the speaker promises to the title figure to “be thy priest, and build a fane in some untrodden region of my mind.” In a poem by this author, the speaker biblically alludes to Ruth when “she stood in tears amid the alien corn.” The speaker claims to be “half in love with easeful Death” and tells the title figure (*)</b> “Thou wast not born for death” in one of this author’s poems. Another of his poems is addressed to a “still unravished bride of quietness” who tells mankind that “Beauty is truth, truth beauty.” For 10 points, name this English Romantic poet, whose 1819 odes include ones “to Psyche,” “to a Nightingale,” and “on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "subcategory": "British Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b5333d",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:08.992Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "In one of this author's poems, the speaker promises to the title figure to \"be thy priest, and build a fane in some untrodden region of my mind.\" In a poem by this author, the speaker biblically alludes to Ruth when \"she stood in tears amid the alien corn.\" The speaker claims to be \"half in love with easeful Death\" and tells the title figure (*) \"Thou wast not born for death\" in one of this author's poems. Another of his poems is addressed to a \"still unravished bride of quietness\" who tells mankind that \"Beauty is truth, truth beauty.\" For 10 points, name this English Romantic poet, whose 1819 odes include ones \"to Psyche,\" \"to a Nightingale,\" and \"on a Grecian Urn.\""
+        },
+        {
+            "_id": "647044212576885f91e625e9",
+            "question": "<b>At the start of a work by this man, three figures pass the narrator multiple times like a spinning vase. The title Aeolian shepherd is the subject of this poet’s poem where the speaker notes, “The very music of the name has gone,” “into my being, and each pleasant scene,” and “is growing fresh before me as the green”. (*)</b> The figure of this poet’s most famous work possesses an Attic shape, is “some shape of beauty moves away the pall / From our dark spirits”, and ends by noting that “beauty is truth, truth beauty”. For ten points, name the poet of works such as “Ode to Indolence”, Endymion and “Ode on a Grecian Urn”.",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "647044212576885f91e625dd",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "647044212576885f91e6245a",
+                "name": "2017 BASQT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-05-26T05:32:18.534Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 12,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "At the start of a work by this man, three figures pass the narrator multiple times like a spinning vase. The title Aeolian shepherd is the subject of this poet's poem where the speaker notes, \"The very music of the name has gone,\" \"into my being, and each pleasant scene,\" and \"is growing fresh before me as the green\". (*) The figure of this poet's most famous work possesses an Attic shape, is \"some shape of beauty moves away the pall / From our dark spirits\", and ends by noting that \"beauty is truth, truth beauty\". For ten points, name the poet of works such as \"Ode to Indolence\", Endymion and \"Ode on a Grecian Urn\"."
+        },
+        {
+            "_id": "647044202576885f91e62045",
+            "question": "<b>This author wrote an unfinished epic in which Apollo becomes a god after staring into the eyes of Mnemosyne [na-MOSS-uh-nee] on the beach. This poet of “Hyperion” described “stout Cortez ... with eagle eyes,” in a poem that begins “Much have I travell’d in realms of gold” and he wrote a ballad which asks “Oh, what can ail thee, knight at arms?” In another poem, this man addresses a (*)</b> “still unravish’d bride of quietness,” and states that “beauty is truth, truth beauty,” For 10 points, name this Romantic poet of “On First Looking Into Chapman’s Homer,” “La Belle Dame Sans Merci,” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "647044202576885f91e6203f",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "647044202576885f91e61f9a",
+                "name": "2015 LIMIT",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-05-26T05:32:14.685Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 6,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This author wrote an unfinished epic in which Apollo becomes a god after staring into the eyes of Mnemosyne [na-MOSS-uh-nee] on the beach. This poet of \"Hyperion\" described \"stout Cortez ... with eagle eyes,\" in a poem that begins \"Much have I travell'd in realms of gold\" and he wrote a ballad which asks \"Oh, what can ail thee, knight at arms?\" In another poem, this man addresses a (*) \"still unravish'd bride of quietness,\" and states that \"beauty is truth, truth beauty,\" For 10 points, name this Romantic poet of \"On First Looking Into Chapman's Homer,\" \"La Belle Dame Sans Merci,\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "62eec31bb669367617b8c832",
+            "question": "<b>One poem of this type urges its reader not to cope with the title condition by going to the Lethe or taking the “ruby grape of Proserpine”. Another of these works addresses the title time as the “season of mists and mellow fruitfulness.” In another poem of this type, the narrator tells the title (*)</b> bird that it is not “born for death.” Another of these poems claims that “Heard melodies are sweet, but those unheard / Are sweeter.” For 10 points, name this type of poem by John Keats, examples of which are about a nightingale and a Grecian urn.",
+            "answer": "<b><u>Odes</u></b> [accept more specific answers, like “John Keats’s 1819 <b><u>Odes</u></b>”]",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62eec31bb669367617b8c829",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62eec31bb669367617b8c7d4",
+                "name": "2015 GSAC",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2025-08-01T15:42:51.854Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 9,
+            "answer_sanitized": "Odes [accept more specific answers, like \"John Keats's 1819 Odes\"]",
+            "question_sanitized": "One poem of this type urges its reader not to cope with the title condition by going to the Lethe or taking the \"ruby grape of Proserpine\". Another of these works addresses the title time as the \"season of mists and mellow fruitfulness.\" In another poem of this type, the narrator tells the title (*) bird that it is not \"born for death.\" Another of these poems claims that \"Heard melodies are sweet, but those unheard / Are sweeter.\" For 10 points, name this type of poem by John Keats, examples of which are about a nightingale and a Grecian urn."
+        },
+        {
+            "_id": "62eec0e50657a21915d9f51d",
+            "question": "This poet's soul is “like a star” that “beacons from above where the Eternal are” in an elegy that commands the reader to “weep” for him, Percy Bysshe Shelley’s “Adonais.” In one of his poems, the intoxicated speaker cries “Forlorn!” and wonders “Do I wake or sleep?” after listening to the addressee, who “wast not born for Death”. Another of this poet’s poems imagines the scene depicted by a “foster-child of Silence and slow Time”, “sylvan historian”, and “still unravished bride of quietness”. For 10 points, name this English Romantic poet of “Ode to a Nightingale” and “Ode on a Grecian Urn”, in which he wrote “Beauty is truth / and truth beauty”.",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f50a",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.364Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This poet's soul is \"like a star\" that \"beacons from above where the Eternal are\" in an elegy that commands the reader to \"weep\" for him, Percy Bysshe Shelley's \"Adonais.\" In one of his poems, the intoxicated speaker cries \"Forlorn!\" and wonders \"Do I wake or sleep?\" after listening to the addressee, who \"wast not born for Death\". Another of this poet's poems imagines the scene depicted by a \"foster-child of Silence and slow Time\", \"sylvan historian\", and \"still unravished bride of quietness\". For 10 points, name this English Romantic poet of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn\", in which he wrote \"Beauty is truth / and truth beauty\"."
+        },
+        {
+            "_id": "62fdc23fc76481561474a091",
+            "question": "<b>In one of this writer’s poems, Saturn, who is “quiet as a stone, / Still as the silence round about his lair”, sits in “the shady sadness of a vale”. The speaker asks “Where are the songs of Spring? Ay, where are they?” in another of his poems, which describes a “Season of mists and yellow fruitfulness”. This poet of the unfinished “Hyperion” and “To (*)</b> Autumn” also wrote a poem addressed to a “light-winged Dryad of the trees”. Another one of his poems describes a “foster-child of Silence and slow Time” and concludes by stating that “Beauty is truth, truth Beauty.” For 10 points, name this English poet of “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fdc23fc76481561474a08e",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749fac",
+                "name": "2014 LIST",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-05-20T18:05:01.744Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 3,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "In one of this writer's poems, Saturn, who is \"quiet as a stone, / Still as the silence round about his lair\", sits in \"the shady sadness of a vale\". The speaker asks \"Where are the songs of Spring? Ay, where are they?\" in another of his poems, which describes a \"Season of mists and yellow fruitfulness\". This poet of the unfinished \"Hyperion\" and \"To (*) Autumn\" also wrote a poem addressed to a \"light-winged Dryad of the trees\". Another one of his poems describes a \"foster-child of Silence and slow Time\" and concludes by stating that \"Beauty is truth, truth Beauty.\" For 10 points, name this English poet of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfeace",
+            "question": "This man wrote a poem that asks “What is more gentle than a wind in summer?”, and a sonnet addressed to a “bright star” which “not in lone splendor hung aloft the night” and is “like Nature’s patient, sleeping Eremite”. A poem by this man declares that “heard melodies are sweet, but those unheard are sweeter” and asks “What mad pursuit? What struggle to escape?” This author wrote of a “still unravish’d bride of quietness” in an ode that claims “beauty is truth, truth beauty.” For 10 points, name this English Romantic poet of “Ode on a Grecian Urn” and “Ode to a Nightingale.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfeabb",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfea0e",
+                "name": "2014 GSAC",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.496Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "This man wrote a poem that asks \"What is more gentle than a wind in summer?\", and a sonnet addressed to a \"bright star\" which \"not in lone splendor hung aloft the night\" and is \"like Nature's patient, sleeping Eremite\". A poem by this man declares that \"heard melodies are sweet, but those unheard are sweeter\" and asks \"What mad pursuit? What struggle to escape?\" This author wrote of a \"still unravish'd bride of quietness\" in an ode that claims \"beauty is truth, truth beauty.\" For 10 points, name this English Romantic poet of \"Ode on a Grecian Urn\" and \"Ode to a Nightingale.\""
+        },
+        {
+            "_id": "63e44fc160c522c60cc7af57",
+            "question": "The narrator in one of this man’s poems asks a goddess to “hear these tuneless numbers,” and exclaims, “A bright torch, and a casement ope at night to let the warm Love in!” This author of “Ode to Psyche” wrote about “mists and mellow fruitfulness” in “To Autumn,” and stated that “A thing of beauty is a joy forever” in Endymion. He addressed an “unravished bride of quietness” in a poem which states that “Beauty is truth, truth beauty.” For 10 points, name this Romantic poet who wrote “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "answer": "John <b><u>Keats</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63e44fc160c522c60cc7af44",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63e44fc060c522c60cc7ae97",
+                "name": "2011 GSAC",
+                "year": 2011,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.574Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Poetry",
+            "number": 19,
+            "answer_sanitized": "John Keats",
+            "question_sanitized": "The narrator in one of this man's poems asks a goddess to \"hear these tuneless numbers,\" and exclaims, \"A bright torch, and a casement ope at night to let the warm Love in!\" This author of \"Ode to Psyche\" wrote about \"mists and mellow fruitfulness\" in \"To Autumn,\" and stated that \"A thing of beauty is a joy forever\" in Endymion. He addressed an \"unravished bride of quietness\" in a poem which states that \"Beauty is truth, truth beauty.\" For 10 points, name this Romantic poet who wrote \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\""
+        },
+        {
+            "_id": "6632d7074c1a8347da197c6c",
+            "question": "One work by this author describes the appearance of Porphyro on the title holiday and, in another, Hermes is assisted in his search for a nymph by the titular serpent. In addition to “Eve of St. Agnes” and “Lamia,” this author of “On First Looking into Chapman's Homer” also wrote a poem about a knight abandoned by the titular “La Belle Dame Sans Merci.” The title figure of another of this man's poems “wast not born for death” and another states that “Beauty is truth, truth beauty.” For 10 points, name this British Romantic poet of “Ode to a Nightingale” and “Ode on a Grecian Urn.”",
+            "question_sanitized": "One work by this author describes the appearance of Porphyro on the title holiday and, in another, Hermes is assisted in his search for a nymph by the titular serpent. In addition to \"Eve of St. Agnes\" and \"Lamia,\" this author of \"On First Looking into Chapman's Homer\" also wrote a poem about a knight abandoned by the titular \"La Belle Dame Sans Merci.\" The title figure of another of this man's poems \"wast not born for death\" and another states that \"Beauty is truth, truth beauty.\" For 10 points, name this British Romantic poet of \"Ode to a Nightingale\" and \"Ode on a Grecian Urn.\"",
+            "answer": "John <b><u>Keats</u></b>",
+            "answer_sanitized": "John Keats",
+            "updatedAt": "2024-05-01T23:57:59.461Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Poetry",
+            "number": 9,
+            "difficulty": 3,
+            "packet": {
+                "_id": "6632d7074c1a8347da197c63",
+                "name": "Finals",
+                "number": 11
+            },
+            "set": {
+                "_id": "6632d7054c1a8347da197ab5",
+                "name": "2009 GSAC",
+                "year": 2009,
+                "standard": true
+            }
+        }
+    ],
+    "bonuses": []
+}
