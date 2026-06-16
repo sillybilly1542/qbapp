@@ -1,0 +1,173 @@
+{
+    "tossups": [
+        {
+            "_id": "68d80887f2b1f8e7f3913426",
+            "question": "<b>A character in this novel is withdrawn from school after being hit by a teacher as punishment for trading limes. The protagonists of this novel form the Pickwick club to write a newspaper. A character in this novel inherits Plumfield and marries Frederick (*) </b>Bhaer <b>(BAY-er)</b>. This novel opens with the central family celebrating Christmas and receiving copies of John Bunyan's <i>The Pilgrim's Progress</i>. Beth dies after contracting scarlet fever in this novel. For 10 points, name this novel about Meg, Jo, Beth, and Amy March, by Louisa May Alcott.",
+            "question_sanitized": "A character in this novel is withdrawn from school after being hit by a teacher as punishment for trading limes. The protagonists of this novel form the Pickwick club to write a newspaper. A character in this novel inherits Plumfield and marries Frederick (*) Bhaer (BAY-er). This novel opens with the central family celebrating Christmas and receiving copies of John Bunyan's The Pilgrim's Progress. Beth dies after contracting scarlet fever in this novel. For 10 points, name this novel about Meg, Jo, Beth, and Amy March, by Louisa May Alcott.",
+            "answer": "<i><b><u>Little Women</u></b></i>",
+            "answer_sanitized": "Little Women",
+            "updatedAt": "2025-09-27T15:53:43.337Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 19,
+            "difficulty": 3,
+            "packet": {
+                "_id": "68d80887f2b1f8e7f3913413",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "68d80884f2b1f8e7f391328f",
+                "name": "2024 IQBT Regular Season Set #3",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66cd4c3ec5459312fdcc57cd",
+            "question": "<b>A character in this novel who travels to Europe with Aunt Carrol was based on the author’s sister, who was a copyist of JMW Turner. Characters in this novel discover copies of</b><i><b> The Pilgrim’s Progress</b></i><b> under their pillows on Christmas morning instead of their father, who serves as a chaplain. In this novel, the Laurence family builds the Parnassus estate near (*)</b> Plumfield. To spite fans, this novel’s author married a governess to Professor Bhaer in its second section, which is titled<i> Good Wives</i>. In this novel, Beth dies of scarlet fever shortly before Laurie marries Amy. The March sisters are the title characters of, for 10 points, what novel by Louisa May Alcott?",
+            "question_sanitized": "A character in this novel who travels to Europe with Aunt Carrol was based on the author's sister, who was a copyist of JMW Turner. Characters in this novel discover copies of The Pilgrim's Progress under their pillows on Christmas morning instead of their father, who serves as a chaplain. In this novel, the Laurence family builds the Parnassus estate near (*) Plumfield. To spite fans, this novel's author married a governess to Professor Bhaer in its second section, which is titled Good Wives. In this novel, Beth dies of scarlet fever shortly before Laurie marries Amy. The March sisters are the title characters of, for 10 points, what novel by Louisa May Alcott?",
+            "answer": "<i><b><u>Little Women</u> </b></i>",
+            "answer_sanitized": "Little Women",
+            "updatedAt": "2024-08-27T03:47:10.837Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 15,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66cd4c3ec5459312fdcc57be",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "66cd4c3dc5459312fdcc55fa",
+                "name": "2023 SHOW-ME More",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "63167de399ac1f87e75a53bb",
+            "question": "<b>In this novel, one character contracts scarlet fever after giving food to the Hummel family’s baby. The family patriarch of this novel’s central family serves as a chaplain in the American Civil War and does not return home for Christmas. One character in this novel sets up a school called Plumfield with her husband (*)</b> Professor Bhaer [“BAY-er”]. In one scene of this novel, Mr. Laurence gifts a piano to Beth, who never recovers from her illness. Marmee is the mother of Meg, Jo, Beth, and Amy in, for 10 points, what book about the March sisters, written by Louisa May Alcott?",
+            "answer": "<b><u>Little Women</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a53ab",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answer_sanitized": "Little Women",
+            "question_sanitized": "In this novel, one character contracts scarlet fever after giving food to the Hummel family's baby. The family patriarch of this novel's central family serves as a chaplain in the American Civil War and does not return home for Christmas. One character in this novel sets up a school called Plumfield with her husband (*) Professor Bhaer [\"BAY-er\"]. In one scene of this novel, Mr. Laurence gifts a piano to Beth, who never recovers from her illness. Marmee is the mother of Meg, Jo, Beth, and Amy in, for 10 points, what book about the March sisters, written by Louisa May Alcott?"
+        },
+        {
+            "_id": "630ae7fafb0cd6e790c31b48",
+            "question": "<b>A character in this novel is forced to throw her collection of limes out of a window, and another character in this novel writes stories for a magazine called the Weekly Volcano. A character in this novel receives the gift of a small piano after giving that piano’s owner a pair of slippers. In this novel, which opens with quotations from (*)</b> Pilgrim’s Progress, the central family shows kindness to the Hummel family, and has a father who is serving as a chaplain in the Civil War. Beth dies of scarlet fever in this novel, and Amy weds Laurie near this novel’s conclusion. For 10 points, identify this coming-of-age novel by Louisa May Alcott.",
+            "answer": "<b><u>Little Women</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "630ae7fafb0cd6e790c31b38",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "630ae7fafb0cd6e790c31a5b",
+                "name": "2017 POMMSS",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-09-15T19:42:51.548Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answer_sanitized": "Little Women",
+            "question_sanitized": "A character in this novel is forced to throw her collection of limes out of a window, and another character in this novel writes stories for a magazine called the Weekly Volcano. A character in this novel receives the gift of a small piano after giving that piano's owner a pair of slippers. In this novel, which opens with quotations from (*) Pilgrim's Progress, the central family shows kindness to the Hummel family, and has a father who is serving as a chaplain in the Civil War. Beth dies of scarlet fever in this novel, and Amy weds Laurie near this novel's conclusion. For 10 points, identify this coming-of-age novel by Louisa May Alcott."
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6b8b0",
+            "question": "The protagonists of this novel give up their breakfast on Christmas Day to give it to a poor family, the Hummels, and another character in this novel falls in love with Professor Baehr. One of this novel’s characters struggles to control her anger when her youngest sister burns a book she had written, and nearly allows that sister to drown during an ice-skating accident. In this novel, Demi and Daisy are the twin children of John and Meg, and Jo sells her hair to help finance her mother’s trip to Washington, DC to nurse her sick father. Later, Jo’s little sister Beth catches scarlet fever and dies. For 10 points, name this 19th century novel about the title four March sisters by Louisa May Alcott.",
+            "answer": "<b><u>Little Women</u></b> <RY>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6b89b",
+                "name": "01",
+                "number": 1
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6b89a",
+                "name": "2016 Prison Bowl",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.365Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 21,
+            "answer_sanitized": "Little Women <RY>",
+            "question_sanitized": "The protagonists of this novel give up their breakfast on Christmas Day to give it to a poor family, the Hummels, and another character in this novel falls in love with Professor Baehr. One of this novel's characters struggles to control her anger when her youngest sister burns a book she had written, and nearly allows that sister to drown during an ice-skating accident. In this novel, Demi and Daisy are the twin children of John and Meg, and Jo sells her hair to help finance her mother's trip to Washington, DC to nurse her sick father. Later, Jo's little sister Beth catches scarlet fever and dies. For 10 points, name this 19th century novel about the title four March sisters by Louisa May Alcott."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe8c9",
+            "question": "One character purchases a bottle of cologne for her mother as a Christmas gift. Another of this work’s characters serves as governess for the daughters of Mrs. Kirke, and is later married to a man who starts a school for boys at Plumfield, Professor Friedrich Bhaer. The wealthy Mr. Laurence gifts a piano to a character in this work who contracts scarlet fever, and this work’s protagonists give their breakfast to the Hummel family at the suggestion of Marmee. For 10 points, name this novel featuring Meg, Jo, Beth, and Amy, written by Louisa May Alcott.",
+            "answer": "<b><u>Little Women</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe8b6",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe7b3",
+                "name": "2013 GSAC",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.491Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 19,
+            "answer_sanitized": "Little Women",
+            "question_sanitized": "One character purchases a bottle of cologne for her mother as a Christmas gift. Another of this work's characters serves as governess for the daughters of Mrs. Kirke, and is later married to a man who starts a school for boys at Plumfield, Professor Friedrich Bhaer. The wealthy Mr. Laurence gifts a piano to a character in this work who contracts scarlet fever, and this work's protagonists give their breakfast to the Hummel family at the suggestion of Marmee. For 10 points, name this novel featuring Meg, Jo, Beth, and Amy, written by Louisa May Alcott."
+        },
+        {
+            "_id": "6531aa9ecde02a8be25ff372",
+            "difficulty": 3,
+            "packet": {
+                "_id": "6531aa9ecde02a8be25ff367",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "6531aa9acde02a8be25ff1ba",
+                "name": "2011 DCCAT",
+                "year": 2011,
+                "standard": true
+            },
+            "question": "<b>One character is discouraged by Professor Bhaer from writing sensationalist stories and eventually turns to a more popular, simpler writing style. In the beginning of the novel, the Hummels are generously fed Christmas breakfast. Two characters attend the part of Sally Gardiner, where one of the characters meets (*)</b> Theodore “Laurie” Laurence. Laurie eventually becomes part of the titular character’s Pickwick Club, in which they write a family newspaper headed by their mother, Marmee. The novel opens with the eldest sibling grumbling that “Christmas won’t be Christmas without any presents.” For ten points, in which Louisa May Alcott novel would you find the story of the March sisters, Jo, Meg, Beth, and Amy?",
+            "answer": "<i><b><u>Little Women</u></b></i>",
+            "updatedAt": "2023-10-19T22:15:58.971Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 11,
+            "answer_sanitized": "Little Women",
+            "question_sanitized": "One character is discouraged by Professor Bhaer from writing sensationalist stories and eventually turns to a more popular, simpler writing style. In the beginning of the novel, the Hummels are generously fed Christmas breakfast. Two characters attend the part of Sally Gardiner, where one of the characters meets (*) Theodore \"Laurie\" Laurence. Laurie eventually becomes part of the titular character's Pickwick Club, in which they write a family newspaper headed by their mother, Marmee. The novel opens with the eldest sibling grumbling that \"Christmas won't be Christmas without any presents.\" For ten points, in which Louisa May Alcott novel would you find the story of the March sisters, Jo, Meg, Beth, and Amy?"
+        }
+    ],
+    "bonuses": []
+}

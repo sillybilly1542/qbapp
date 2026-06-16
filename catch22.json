@@ -1,0 +1,485 @@
+{
+    "tossups": [
+        {
+            "_id": "6983ff6febb0dabe802520ad",
+            "question": "<b>In this novel, a Harvard graduate is said to know “everything there was to know about literature, except how to enjoy it.” The C.I.D. investigates censored letters signed with the forged signature “Washington Irving” in this novel. A character in this novel sells Egyptian cotton dipped in chocolate as head of (*)</b> M&M Enterprises. An IBM machine in this novel promotes a man, resulting in his name becoming Major Major Major Major. For 10 points, name this Joseph Heller novel in which Yossarian’s attempts to avoid flying missions are prevented by the title paradoxical rule.",
+            "question_sanitized": "In this novel, a Harvard graduate is said to know \"everything there was to know about literature, except how to enjoy it.\" The C.I.D. investigates censored letters signed with the forged signature \"Washington Irving\" in this novel. A character in this novel sells Egyptian cotton dipped in chocolate as head of (*) M&M Enterprises. An IBM machine in this novel promotes a man, resulting in his name becoming Major Major Major Major. For 10 points, name this Joseph Heller novel in which Yossarian's attempts to avoid flying missions are prevented by the title paradoxical rule.",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "answer_sanitized": "Catch-22",
+            "updatedAt": "2026-02-05T02:24:47.692Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 18,
+            "difficulty": 3,
+            "packet": {
+                "_id": "6983ff6febb0dabe8025209b",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "6983ff6febb0dabe80252071",
+                "name": "2024 SITH",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "689206ae282b420d4a198b92",
+            "question": "<b>A character in this novel is obsessed with figuring out ways to try to win the Sunday parades. Another character in this novel constantly tries to take nude photographs while pretending to work for Life Magazine. In this novel, Kid Sampson is killed by the propeller of McWatt’s plane. Chocolate-covered cotton is sold by (*)</b> M&M enterprises in this novel, a syndicate founded by Milo Minderbinder. An IBM machine named Major Major Major Major is promoted in this novel, where the protagonist is forced to keep flying missions from Pianosa. For 10 points, name this World War II novel by Joseph Heller in which Yossarian is involved in the title paradox.",
+            "question_sanitized": "A character in this novel is obsessed with figuring out ways to try to win the Sunday parades. Another character in this novel constantly tries to take nude photographs while pretending to work for Life Magazine. In this novel, Kid Sampson is killed by the propeller of McWatt's plane. Chocolate-covered cotton is sold by (*) M&M enterprises in this novel, a syndicate founded by Milo Minderbinder. An IBM machine named Major Major Major Major is promoted in this novel, where the protagonist is forced to keep flying missions from Pianosa. For 10 points, name this World War II novel by Joseph Heller in which Yossarian is involved in the title paradox.",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "answer_sanitized": "Catch-22",
+            "updatedAt": "2025-08-05T13:27:10.929Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Short Fiction",
+            "number": 19,
+            "difficulty": 3,
+            "packet": {
+                "_id": "689206ae282b420d4a198b7f",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "689206aa282b420d4a198a5f",
+                "name": "2024 FARSI",
+                "year": 2024,
+                "standard": true
+            }
+        },
+        {
+            "_id": "66f0f7235f18a88258296cf9",
+            "question": "<b>In this novel, McWatt flies too close to the ground and kills Kid Sampson, driving him to commit suicide. A character in this novel is ideal for paperwork because he does not exist. After the death of [*]</b> Snowden in this novel, Doc Daneeka begins to show compassion. In this novel, “everyone has a share” in a syndicate run by Milo Minderbinder, and a major’s name is Major Major Major. Yossarian tries not to die as a pilot in, for ten points, what novel by Joseph Heller?",
+            "question_sanitized": "In this novel, McWatt flies too close to the ground and kills Kid Sampson, driving him to commit suicide. A character in this novel is ideal for paperwork because he does not exist. After the death of [*] Snowden in this novel, Doc Daneeka begins to show compassion. In this novel, \"everyone has a share\" in a syndicate run by Milo Minderbinder, and a major's name is Major Major Major. Yossarian tries not to die as a pilot in, for ten points, what novel by Joseph Heller?",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "answer_sanitized": "Catch-22",
+            "updatedAt": "2024-10-28T16:46:58.830Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "number": 20,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66f0f7235f18a88258296ce5",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "66f0f7225f18a88258296be2",
+                "name": "2023 CARD",
+                "year": 2023,
+                "standard": true
+            },
+            "alternate_subcategory": "Long Fiction"
+        },
+        {
+            "_id": "652ebb738051389c667bd123",
+            "difficulty": 3,
+            "packet": {
+                "_id": "652ebb738051389c667bd11b",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "652ebb728051389c667bd105",
+                "name": "2022 Saucy Invitational",
+                "year": 2022,
+                "standard": true
+            },
+            "question": "<b>One character in this novel answers “Because they have a better shape than horse chestnuts,” when asked why he stuffs crabapples into his cheeks. That character, Orr, later escapes to Sweden. One character in this novel buys the world’s supply of Egyptian cotton, and profits off of buying eggs for seven cents and selling them for five. (*)</b> Milo Minderbender appears in this novel where an IBM machine with a sense of humor promotes a character to the rank of Major. For 10 points, name this Joseph Heller novel that follows the protagonist Yossarian and features characters like Major Major Major.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "updatedAt": "2023-10-17T16:50:59.325Z",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel answers \"Because they have a better shape than horse chestnuts,\" when asked why he stuffs crabapples into his cheeks. That character, Orr, later escapes to Sweden. One character in this novel buys the world's supply of Egyptian cotton, and profits off of buying eggs for seven cents and selling them for five. (*) Milo Minderbender appears in this novel where an IBM machine with a sense of humor promotes a character to the rank of Major. For 10 points, name this Joseph Heller novel that follows the protagonist Yossarian and features characters like Major Major Major."
+        },
+        {
+            "_id": "64c4601ce6811c453d40de8f",
+            "question": "<b>While shooting mice, a character in this novel wakes Hungry Joe before diving into a trench. A character in this novel sits naked in a tree at the funeral of a man who repeated “I’m cold” after being shot. In this novel, a character censoring letters signs them “Washington Irving” while under Doc Daneeka’s care. Chocolate-covered cotton is sold by (*)</b> M&M Enterprises in this novel, in which an IBM machine promotes a man to Major Major Major Major. A character in this novel feigns insanity to get out of bombing raids but is unable due to the title paradox. For 10 points, name this WWII novel featuring Yossarian, by Joseph Heller?",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "alternate_subcategory": "Long Fiction",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "64c4601ce6811c453d40de8b",
+                "name": "14",
+                "number": 14
+            },
+            "set": {
+                "_id": "64c4601ce6811c453d40dc75",
+                "name": "2022 SHOW-ME",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-07-29T00:43:42.242Z",
+            "difficulty": 3,
+            "number": 4,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "While shooting mice, a character in this novel wakes Hungry Joe before diving into a trench. A character in this novel sits naked in a tree at the funeral of a man who repeated \"I'm cold\" after being shot. In this novel, a character censoring letters signs them \"Washington Irving\" while under Doc Daneeka's care. Chocolate-covered cotton is sold by (*) M&M Enterprises in this novel, in which an IBM machine promotes a man to Major Major Major Major. A character in this novel feigns insanity to get out of bombing raids but is unable due to the title paradox. For 10 points, name this WWII novel featuring Yossarian, by Joseph Heller?"
+        },
+        {
+            "_id": "63506cec1b4438a94f2a2ab8",
+            "question": "<b>One character in this novel is named Vice-Shah of Oran, Imam of Damascus, and Caliph of Baghdad. A character in this novel repeats “I’m cold” after he is shot, leading another character to wonder “Where are the Snowdens of yesteryear?” In this novel, an IBM machine promotes a man stationed at (*)</b> Pianosa to Major Major Major Major. In this novel, requests to be removed from bombing raids are denied, since declaring insanity proves one to be sane. Yossarian is caught in the title paradox of, for 10 points, what World War II novel by Joseph Heller?",
+            "answer": "<b><u>Catch-22</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63506cec1b4438a94f2a2ab2",
+                "name": "Packet 1 - MSQB Madness II",
+                "number": 3
+            },
+            "set": {
+                "_id": "63506cec1b4438a94f2a2a87",
+                "name": "2022 MSQB Madness",
+                "year": 2022,
+                "standard": true
+            },
+            "updatedAt": "2023-12-18T05:23:55.643Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 6,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel is named Vice-Shah of Oran, Imam of Damascus, and Caliph of Baghdad. A character in this novel repeats \"I'm cold\" after he is shot, leading another character to wonder \"Where are the Snowdens of yesteryear?\" In this novel, an IBM machine promotes a man stationed at (*) Pianosa to Major Major Major Major. In this novel, requests to be removed from bombing raids are denied, since declaring insanity proves one to be sane. Yossarian is caught in the title paradox of, for 10 points, what World War II novel by Joseph Heller?"
+        },
+        {
+            "_id": "630144195c4c3a62fc390087",
+            "question": "<b>In this novel, a 107-year-old brothel owner asserts “It is better to live on one’s feet than die on one’s knees.” This novel opens with the line “It was love at first sight” in reference to a character’s admiration of a chaplain. A character in this novel paradoxically manages to make a profit by buying (*)</b> eggs for seven cents each and then selling them for five. In this novel, a part-time accomplice of Milo Minderbinder is frustrated by an absurd rule which makes it impossible to be discharged from flying bombing missions. For 10 points, name this novel about Yossarian’s attempts to avoid dying in World War II, by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "630144195c4c3a62fc39007e",
+                "name": "12",
+                "number": 12
+            },
+            "set": {
+                "_id": "630144195c4c3a62fc38feba",
+                "name": "2020 CALISTO",
+                "year": 2020,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.468Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "American Literature",
+            "number": 9,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "In this novel, a 107-year-old brothel owner asserts \"It is better to live on one's feet than die on one's knees.\" This novel opens with the line \"It was love at first sight\" in reference to a character's admiration of a chaplain. A character in this novel paradoxically manages to make a profit by buying (*) eggs for seven cents each and then selling them for five. In this novel, a part-time accomplice of Milo Minderbinder is frustrated by an absurd rule which makes it impossible to be discharged from flying bombing missions. For 10 points, name this novel about Yossarian's attempts to avoid dying in World War II, by Joseph Heller."
+        },
+        {
+            "_id": "63167de399ac1f87e75a53dd",
+            "question": "<b>One character in this novel is asked why he put *anything* in his mouth and responds “because crab apples are better than horse chestnuts.”An IBM machine in this novel promotes a Henry Fonda look-alike, resulting in him being known as (*)</b> Major Major Major Major. In this novel, Colonel Cathcart continues to raise the number of missions needed to be dismissed. Doc Daneeka explains that the title concept of this novel prevents members of the air force from pleading insanity. For 10 points, name this novel centering on the pilot Yossarian, written by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "63167de399ac1f87e75a53d5",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "63167de299ac1f87e75a5302",
+                "name": "2018 WHAQ",
+                "year": 2018,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.500Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel is asked why he put *anything* in his mouth and responds \"because crab apples are better than horse chestnuts.\"An IBM machine in this novel promotes a Henry Fonda look-alike, resulting in him being known as (*) Major Major Major Major. In this novel, Colonel Cathcart continues to raise the number of missions needed to be dismissed. Doc Daneeka explains that the title concept of this novel prevents members of the air force from pleading insanity. For 10 points, name this novel centering on the pilot Yossarian, written by Joseph Heller."
+        },
+        {
+            "_id": "64046cc6de59b8af97422ec2",
+            "question": "<b>One character in this novel repeatedly says “I’m cold” before dying, and the protagonist appears in a tree at that man’s funeral. Another character flees to Sweden at the end of this novel, in which M&M Enterprises buys the entire world’s supply of Egyptian cotton. An </b>(*) IBM machine in this novel promotes Major Major Major to Major, and Colonel Cathcart continues to raise the number of missions the 256th Air Force Squadron must fly. For 10 points, name this novel about Yossarian, who is caught in a paradoxical situation, written by Joseph Heller.",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "64046cc6de59b8af97422ec1",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "64046cc6de59b8af97422d4f",
+                "name": "2017 WHAQ",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:43.031Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel repeatedly says \"I'm cold\" before dying, and the protagonist appears in a tree at that man's funeral. Another character flees to Sweden at the end of this novel, in which M&M Enterprises buys the entire world's supply of Egyptian cotton. An (*) IBM machine in this novel promotes Major Major Major to Major, and Colonel Cathcart continues to raise the number of missions the 256th Air Force Squadron must fly. For 10 points, name this novel about Yossarian, who is caught in a paradoxical situation, written by Joseph Heller."
+        },
+        {
+            "_id": "639f7290036417219c961d67",
+            "question": "<b>In this novel, a thief with a sweet tooth is convinced to steal a bedsheet in exchange for some dates. A doctor who shares a tent with Chief White Halfoat is declared dead after his name is found on McWatt’s flight register. An Anabaptist in this work is interrogated as to whether he signed (*)</b> “Washington Irving” to documents. At the end of this novel, the protagonist is given the idea to escape to Sweden by his tent-mate Orr. For 10 points, name this work set in Pianosa in which Yossarian attempts to get out of flying more missions, written by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "639f7290036417219c961d65",
+                "name": "08",
+                "number": 8
+            },
+            "set": {
+                "_id": "639f7290036417219c961c3e",
+                "name": "2017 RMBCT",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.504Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "In this novel, a thief with a sweet tooth is convinced to steal a bedsheet in exchange for some dates. A doctor who shares a tent with Chief White Halfoat is declared dead after his name is found on McWatt's flight register. An Anabaptist in this work is interrogated as to whether he signed (*) \"Washington Irving\" to documents. At the end of this novel, the protagonist is given the idea to escape to Sweden by his tent-mate Orr. For 10 points, name this work set in Pianosa in which Yossarian attempts to get out of flying more missions, written by Joseph Heller."
+        },
+        {
+            "_id": "62f3ed6a57b6d50239b5333f",
+            "question": "<b>The wife of a doctor in this novel mistakenly receives a form letter lamenting the death of “your husband, son, father or brother.” A businessman in this novel purchases eggs from Malta for seven cents each and sells them for five cents each. The main character of this novel refuses to wear clothing and sits in a tree during Snowden’s funeral. Dr. (*)</b> Daneeka and Milo Minderbinder appear in this novel, in which a computer glitch results in the promotion of Major Major Major Major. The title clause of this novel forces sane and insane people to fly missions on Pianosa. For 10 points, John Yossarian stars in what satirical World War II novel by Joseph Heller?",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "subcategory": "American Literature",
+            "category": "Literature",
+            "packet": {
+                "_id": "62f3ed6a57b6d50239b5333d",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62f3ed6a57b6d50239b53313",
+                "name": "2017 Maryland Fall",
+                "year": 2017,
+                "standard": true
+            },
+            "updatedAt": "2024-05-13T20:50:08.991Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 2,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "The wife of a doctor in this novel mistakenly receives a form letter lamenting the death of \"your husband, son, father or brother.\" A businessman in this novel purchases eggs from Malta for seven cents each and sells them for five cents each. The main character of this novel refuses to wear clothing and sits in a tree during Snowden's funeral. Dr. (*) Daneeka and Milo Minderbinder appear in this novel, in which a computer glitch results in the promotion of Major Major Major Major. The title clause of this novel forces sane and insane people to fly missions on Pianosa. For 10 points, John Yossarian stars in what satirical World War II novel by Joseph Heller?"
+        },
+        {
+            "_id": "62f745d63ec41269ea991396",
+            "question": "<b>The death of a friend causes the protagonist of this novel to conclude that “The spirit gone, the rest is garbage.” That friend dies under a parachute because he says he is cold. The hero of this novel moves a piece of string in order to cancel a mission. Colonel Cathcart offers the protagonist a deal before the latter is stabbed by (*)</b> Nately’s whore. Major deCoverly’s first name in this novel is always replaced with dashes, and that character is the executive assistant of Major Major Major Major. The title of this Pianosa-set work refers to a situation in which one’s claim of insanity paradoxically proves one’s sanity. For 10 points, name this Joseph Heller novel about fighter pilot John Yossarian.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62f745d63ec41269ea991389",
+                "name": "13",
+                "number": 13
+            },
+            "set": {
+                "_id": "62f745d63ec41269ea99119c",
+                "name": "2015 BASK",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.434Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 13,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "The death of a friend causes the protagonist of this novel to conclude that \"The spirit gone, the rest is garbage.\" That friend dies under a parachute because he says he is cold. The hero of this novel moves a piece of string in order to cancel a mission. Colonel Cathcart offers the protagonist a deal before the latter is stabbed by (*) Nately's whore. Major deCoverly's first name in this novel is always replaced with dashes, and that character is the executive assistant of Major Major Major Major. The title of this Pianosa-set work refers to a situation in which one's claim of insanity paradoxically proves one's sanity. For 10 points, name this Joseph Heller novel about fighter pilot John Yossarian."
+        },
+        {
+            "_id": "62eec0e50657a21915d9f597",
+            "question": "A dying character in this novel is covered with a parachute and comforted with the words “there, there”. This novel’s protagonist arbitrarily declares “death to all modifiers” and “a war on articles” while censoring letters, and is stabbed by Nately’s whore. Near the end of the novel, it is revealed Orr had escaped to Sweden. An IBM machine with a sense of humor is responsible for one character’s rank, Major Major Major Major. This novel presents a situation where an insane man can get out of flying missions, but only a sane man would ask to get out at all. For 10 points, name this satirical novel featuring the bombardier Yossarian, written by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62eec0e50657a21915d9f58b",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "62eec0e50657a21915d9f407",
+                "name": "2014 Prison Bowl",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.364Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 12,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "A dying character in this novel is covered with a parachute and comforted with the words \"there, there\". This novel's protagonist arbitrarily declares \"death to all modifiers\" and \"a war on articles\" while censoring letters, and is stabbed by Nately's whore. Near the end of the novel, it is revealed Orr had escaped to Sweden. An IBM machine with a sense of humor is responsible for one character's rank, Major Major Major Major. This novel presents a situation where an insane man can get out of flying missions, but only a sane man would ask to get out at all. For 10 points, name this satirical novel featuring the bombardier Yossarian, written by Joseph Heller."
+        },
+        {
+            "_id": "62fe9e9bd9499606df43a93c",
+            "question": "<b>One character in this book repeatedly says \"Old Aarfy never paid for it\" before murdering a maid. The character Sammy Singer appears in this novel's sequel Closing Time. The C.I.D. investigate the secret agent Washington Irving as the result of some false signatures in this book, which also sees an (*)</b> IBM machine make Major Major a major as a prank. The world's Egyptian cotton supply is bought by the capitalist Milo in it, while everyone in the 256th squadron of the Air Force is forced to constantly fly more deadly air missions. For 10 points, name this novel by Joseph Heller with a title bureaucratic paradox that stars Yossarian.",
+            "answer": "<u>Catch-22</u>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fe9e9bd9499606df43a937",
+                "name": "05",
+                "number": 5
+            },
+            "set": {
+                "_id": "62fe9e9bd9499606df43a882",
+                "name": "2013 JAMES",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.451Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 5,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this book repeatedly says \"Old Aarfy never paid for it\" before murdering a maid. The character Sammy Singer appears in this novel's sequel Closing Time. The C.I.D. investigate the secret agent Washington Irving as the result of some false signatures in this book, which also sees an (*) IBM machine make Major Major a major as a prank. The world's Egyptian cotton supply is bought by the capitalist Milo in it, while everyone in the 256th squadron of the Air Force is forced to constantly fly more deadly air missions. For 10 points, name this novel by Joseph Heller with a title bureaucratic paradox that stars Yossarian."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe96a",
+            "question": "This novel’s protagonist claims to be “Cain, Ulysses,” and “miracle ingredient Z-247,” as well as insisting that he has “Garnett-Fleischaker syndrome.” Earlier, this novel’s protagonist falls in love with a hospital chaplain while suffering from a liver “that fell just short of being jaundice,” and he compares flying a B-25 to being in “a cantilevered goldfish bowl.” This novel’s protagonist is horrified when his friend Snowden is mortally wounded, and his mess officer Milo Minderbinder accidentally corners the world market for Egyptian cotton. For 10 points, name this novel that revolves around the military pilot Yossarian, written by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe962",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe7b3",
+                "name": "2013 GSAC",
+                "year": 2013,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.491Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "This novel's protagonist claims to be \"Cain, Ulysses,\" and \"miracle ingredient Z-247,\" as well as insisting that he has \"Garnett-Fleischaker syndrome.\" Earlier, this novel's protagonist falls in love with a hospital chaplain while suffering from a liver \"that fell just short of being jaundice,\" and he compares flying a B-25 to being in \"a cantilevered goldfish bowl.\" This novel's protagonist is horrified when his friend Snowden is mortally wounded, and his mess officer Milo Minderbinder accidentally corners the world market for Egyptian cotton. For 10 points, name this novel that revolves around the military pilot Yossarian, written by Joseph Heller."
+        },
+        {
+            "_id": "62fdc240c76481561474a79b",
+            "question": "<b>In this novel, one character’s legs wash up on the beach after being killed by McWatt, and another character wears an eye patch after a lecherous old man threw a flower at his eye. Besides Kid Sampson and Major de Coverley, characters in this novel include the atheistic Dunbar, who is “disappeared” by army officials, and Nurse Duckett. (*)</b> Doc Daneeka’s wife receives insurance benefits after her husband’s supposed death, and the black-market Syndicate is created by Milo Minderbinder. The protagonist goes naked in front of Colonel Cathcart after he is unable to save Snowden in, for 10 points, what World War II novel featuring the bombardier Yossarian, a work by Joseph Heller?",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a78f",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a761",
+                "name": "2012 LIST",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.435Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 12,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "In this novel, one character's legs wash up on the beach after being killed by McWatt, and another character wears an eye patch after a lecherous old man threw a flower at his eye. Besides Kid Sampson and Major de Coverley, characters in this novel include the atheistic Dunbar, who is \"disappeared\" by army officials, and Nurse Duckett. (*) Doc Daneeka's wife receives insurance benefits after her husband's supposed death, and the black-market Syndicate is created by Milo Minderbinder. The protagonist goes naked in front of Colonel Cathcart after he is unable to save Snowden in, for 10 points, what World War II novel featuring the bombardier Yossarian, a work by Joseph Heller?"
+        },
+        {
+            "_id": "63d895987a0d8ea074be784f",
+            "question": "<b>One character in this novel is punished for taking a tomato which he was instructed to take by his boss. In this book, one character is unable to take pictures of nude women and pretends to be a photographer for Life magazine. At its end, the main character goes to Sweden like his friend Orr. A businessman in this novel sells (*)</b> chocolate cotton and agrees to let his own camp be bombed. A majority of this work takes place on Pianosa and includes the bombing of Bologna led by the unfortunately named Major Major Major Major. For 10 points, name this WWII novel about the flyer Yossarian written by Joseph Heller.",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63d895987a0d8ea074be784e",
+                "name": "11",
+                "number": 11
+            },
+            "set": {
+                "_id": "63d895987a0d8ea074be769f",
+                "name": "2012 BDAT",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2025-02-22T07:19:00.280Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 1,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel is punished for taking a tomato which he was instructed to take by his boss. In this book, one character is unable to take pictures of nude women and pretends to be a photographer for Life magazine. At its end, the main character goes to Sweden like his friend Orr. A businessman in this novel sells (*) chocolate cotton and agrees to let his own camp be bombed. A majority of this work takes place on Pianosa and includes the bombing of Bologna led by the unfortunately named Major Major Major Major. For 10 points, name this WWII novel about the flyer Yossarian written by Joseph Heller."
+        },
+        {
+            "_id": "62fdc23fc764815614749dfa",
+            "question": "<b>One character in this novel was supposed to be named Caleb, and another character always wants to hold parades, while a third is always trying to stab the protagonist after the death of Nately. In addition to the aforementioned antics of Lieutenant Schiesskopf and Major (*)</b> Major Major Major, this novel sees Captain Cathcart continually raise the number of required missions, much to the chagrin of the Pianosa-based bombardiers. For 10 points, name this novel, in which Yossarian can only get out of flying missions if he is crazy, but wanting to get out of missions proves his sanity, a work of Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "62fdc23fc764815614749de9",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "62fdc23fc764815614749d96",
+                "name": "2011 LIST",
+                "year": 2011,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.438Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 17,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel was supposed to be named Caleb, and another character always wants to hold parades, while a third is always trying to stab the protagonist after the death of Nately. In addition to the aforementioned antics of Lieutenant Schiesskopf and Major (*) Major Major Major, this novel sees Captain Cathcart continually raise the number of required missions, much to the chagrin of the Pianosa-based bombardiers. For 10 points, name this novel, in which Yossarian can only get out of flying missions if he is crazy, but wanting to get out of missions proves his sanity, a work of Joseph Heller."
+        },
+        {
+            "_id": "63e44fc160c522c60cc7aef6",
+            "question": "One character in this novel makes a list of “feathers in his cap” and “black eyes” every night. Kid Sampson is killed by the propeller of a low-flying plane, and a character who claims to be a photographer for Life magazine is named Hungry Joe. Michaela is raped and murdered by Aarfy in this novel, and the world’s entire supply of Egyptian cotton is bought by the M&M Enterprises. The protagonist is deeply affected by the death of Snowden, and a glitch in the IBM machine results in the promotion of Major Major Major Major. For 10 points, name this novel featuring a World War II bombardier named Yossarian, a work by Joseph Heller.",
+            "answer": "<i><b><u>Catch-22</u></b></i>",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63e44fc160c522c60cc7aeee",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63e44fc060c522c60cc7ae97",
+                "name": "2011 GSAC",
+                "year": 2011,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.574Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 8,
+            "answer_sanitized": "Catch-22",
+            "question_sanitized": "One character in this novel makes a list of \"feathers in his cap\" and \"black eyes\" every night. Kid Sampson is killed by the propeller of a low-flying plane, and a character who claims to be a photographer for Life magazine is named Hungry Joe. Michaela is raped and murdered by Aarfy in this novel, and the world's entire supply of Egyptian cotton is bought by the M&M Enterprises. The protagonist is deeply affected by the death of Snowden, and a glitch in the IBM machine results in the promotion of Major Major Major Major. For 10 points, name this novel featuring a World War II bombardier named Yossarian, a work by Joseph Heller."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfedfb",
+            "question": "<b>One of this novel’s characters stuffs crabapples in his cheeks because they are “better than horse chestnuts;” another character sits in a tree naked at Snowden’s funeral. In this novel, whose sequel is Closing Time, M&M Enterprises buys the entire world’s crop of Egyptian (*)</b> cotton, while the protagonist escapes to Sweden in a lifeboat. Characters in this novel, set on the isle of Pianosa, include Colonel Cathcart and Major Major Major Major. For 10 points, name this novel about Yossarian, who struggles against the illogical title ordinance requiring sane World War II bombers to keep flying, written by Joseph Heller.",
+            "answer": "<b><u>Catch-22</u></b> [JoC]",
+            "category": "Literature",
+            "subcategory": "American Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfeded",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfec69",
+                "name": "2010 Ben Cooper",
+                "year": 2010,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.488Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 14,
+            "answer_sanitized": "Catch-22 [JoC]",
+            "question_sanitized": "One of this novel's characters stuffs crabapples in his cheeks because they are \"better than horse chestnuts;\" another character sits in a tree naked at Snowden's funeral. In this novel, whose sequel is Closing Time, M&M Enterprises buys the entire world's crop of Egyptian (*) cotton, while the protagonist escapes to Sweden in a lifeboat. Characters in this novel, set on the isle of Pianosa, include Colonel Cathcart and Major Major Major Major. For 10 points, name this novel about Yossarian, who struggles against the illogical title ordinance requiring sane World War II bombers to keep flying, written by Joseph Heller."
+        }
+    ],
+    "bonuses": []
+}
