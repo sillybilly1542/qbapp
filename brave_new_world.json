@@ -1,0 +1,197 @@
+{
+    "tossups": [
+        {
+            "_id": "66cd4c3ec5459312fdcc5780",
+            "question": "<b>This novel introduces the sport of Centrifugal Bumble-Puppy, a consumerist variant of tetherball. A man in this novel realizes that Linda’s romantic partner Tomakin is actually Thomas, the Director who plans to send him to Iceland. In this novel, hypnopaedic phrases are used to teach children morality after they are born via the (*)</b> Bokanovsky process. Characters in this novel make the sign of the T on their stomachs in reference to the messianic figure Henry Ford. A riot among the Delta caste in this novel begins when their soma is thrown out by John the Savage. For 10 points, Bernard Marx is banished to an island in what dystopian novel by Aldous Huxley?",
+            "question_sanitized": "This novel introduces the sport of Centrifugal Bumble-Puppy, a consumerist variant of tetherball. A man in this novel realizes that Linda's romantic partner Tomakin is actually Thomas, the Director who plans to send him to Iceland. In this novel, hypnopaedic phrases are used to teach children morality after they are born via the (*) Bokanovsky process. Characters in this novel make the sign of the T on their stomachs in reference to the messianic figure Henry Ford. A riot among the Delta caste in this novel begins when their soma is thrown out by John the Savage. For 10 points, Bernard Marx is banished to an island in what dystopian novel by Aldous Huxley?",
+            "answer": "<i><b><u>Brave New World</u> </b></i>",
+            "answer_sanitized": "Brave New World",
+            "updatedAt": "2024-08-27T03:47:10.537Z",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "alternate_subcategory": "Long Fiction",
+            "number": 20,
+            "difficulty": 3,
+            "packet": {
+                "_id": "66cd4c3ec5459312fdcc576c",
+                "name": "10",
+                "number": 10
+            },
+            "set": {
+                "_id": "66cd4c3dc5459312fdcc55fa",
+                "name": "2023 SHOW-ME More",
+                "year": 2023,
+                "standard": true
+            }
+        },
+        {
+            "_id": "62ec2b2977063e8d403f081f",
+            "question": "<b>A character in this novel wastes a fortune by accidentally leaving his Eau de Cologne perfume tap running during a trip. Characters in this novel attend “feelies” with synthetic music, such as Three Weeks in a Helicopter. In this novel, a mother gives her son an old copy of The Complete Works of William Shakespeare while living on a reservation in (*)</b> New Mexico. After a riot in this novel, Mustapha Mond exiles three characters from the World State. Citizens in this novel are born in hatcheries through the Bokanovsky process and regularly consume the drug soma. For 10 points, name this novel in which John the Savage visits a dystopian London, written by Aldous Huxley.",
+            "answer": "<b><u>Brave New World</u></b>",
+            "category": "Literature",
+            "packet": {
+                "_id": "62ec2b2977063e8d403f080e",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62ec2b2977063e8d403f06c5",
+                "name": "2021 CALISTO 2",
+                "year": 2021,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T05:58:55.296Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "subcategory": "British Literature",
+            "number": 17,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "A character in this novel wastes a fortune by accidentally leaving his Eau de Cologne perfume tap running during a trip. Characters in this novel attend \"feelies\" with synthetic music, such as Three Weeks in a Helicopter. In this novel, a mother gives her son an old copy of The Complete Works of William Shakespeare while living on a reservation in (*) New Mexico. After a riot in this novel, Mustapha Mond exiles three characters from the World State. Citizens in this novel are born in hatcheries through the Bokanovsky process and regularly consume the drug soma. For 10 points, name this novel in which John the Savage visits a dystopian London, written by Aldous Huxley."
+        },
+        {
+            "_id": "62e1a301ab47ea79abd6bb59",
+            "question": "<b>A character in this novel is shocked to see students at Eton laughing at footage of Christians who punish themselves with whips. In this novel, people are indoctrinated by hypnopaedia with phrases such as “civilization is sterilization.” This novel describes the people-creating Bokanovsky process and the consumption of </b>(*) soma. In this novel, the World Controller Mustapha Mond exiles Bernard Marx, who introduces John the Savage to civilization. For 10 points, name this dystopian novel set in the year 632 After Ford, which was written by Aldous Huxley.",
+            "answer": "<i><b><u>Brave New World</u></b></i>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62e1a301ab47ea79abd6bb49",
+                "name": "04",
+                "number": 4
+            },
+            "set": {
+                "_id": "62e1a301ab47ea79abd6baca",
+                "name": "2016 WHAQ",
+                "year": 2016,
+                "standard": true
+            },
+            "updatedAt": "2024-11-24T22:47:34.120Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 16,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "A character in this novel is shocked to see students at Eton laughing at footage of Christians who punish themselves with whips. In this novel, people are indoctrinated by hypnopaedia with phrases such as \"civilization is sterilization.\" This novel describes the people-creating Bokanovsky process and the consumption of (*) soma. In this novel, the World Controller Mustapha Mond exiles Bernard Marx, who introduces John the Savage to civilization. For 10 points, name this dystopian novel set in the year 632 After Ford, which was written by Aldous Huxley."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0d750",
+            "question": "In this novel, hatred for Linda is heightened after she partakes in mescal and sleeps with Popé. The protagonist of this novel pursues a relationship with Lenina Crowne, and this novel sees Helmholtz exiled to the Falkland Islands by Mustapha Mond. In this novel, supplies of contraceptives are contained within Malthusian belts, and Podsnap's Technique improves the efficiency of the Bokanovsky Process. This novel details soma-induced orgies, and John the Savage hangs himself at its conclusion. For 10 points, name this dystopian novel taking place in the year 632 After Ford, a work of Aldous Huxley.",
+            "answer": "<b><u>Brave New World</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0d747",
+                "name": "02",
+                "number": 2
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0d71b",
+                "name": "2015 VTACO",
+                "year": 2015,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.477Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "In this novel, hatred for Linda is heightened after she partakes in mescal and sleeps with Pope. The protagonist of this novel pursues a relationship with Lenina Crowne, and this novel sees Helmholtz exiled to the Falkland Islands by Mustapha Mond. In this novel, supplies of contraceptives are contained within Malthusian belts, and Podsnap's Technique improves the efficiency of the Bokanovsky Process. This novel details soma-induced orgies, and John the Savage hangs himself at its conclusion. For 10 points, name this dystopian novel taking place in the year 632 After Ford, a work of Aldous Huxley."
+        },
+        {
+            "_id": "6302ccab3e73f93749c0e179",
+            "question": "<b>In this novel’s final chapter, the protagonist drinks an emetic, then explains, “I ate my own wickedness.” This novel is often published with a tract about it “Revisited.” This novel’s cryptic final sentence describes a hanged man’s dangling feet. Phrases like “ending is better than mending” and “everyone (*)</b> belongs to everyone else” are used in this novel. Helmholtz Watson is sent to the Falkland Islands near this novel’s end. The Shakespeare-spouting protagonist is introduced mid-novel at a New Mexico reservation. Mustapha Mond explains the benefits of soma to John the Savage in this dystopian novel. For 10 points, name this book by Aldous Huxley.",
+            "answer": "<b><u>Brave New World</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "6302ccab3e73f93749c0e170",
+                "name": "06",
+                "number": 6
+            },
+            "set": {
+                "_id": "6302ccab3e73f93749c0e09d",
+                "name": "2014 BISB",
+                "year": 2014,
+                "standard": true
+            },
+            "updatedAt": "2024-01-02T23:21:03.401Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "In this novel's final chapter, the protagonist drinks an emetic, then explains, \"I ate my own wickedness.\" This novel is often published with a tract about it \"Revisited.\" This novel's cryptic final sentence describes a hanged man's dangling feet. Phrases like \"ending is better than mending\" and \"everyone (*) belongs to everyone else\" are used in this novel. Helmholtz Watson is sent to the Falkland Islands near this novel's end. The Shakespeare-spouting protagonist is introduced mid-novel at a New Mexico reservation. Mustapha Mond explains the benefits of soma to John the Savage in this dystopian novel. For 10 points, name this book by Aldous Huxley."
+        },
+        {
+            "_id": "62fdc240c76481561474a8d3",
+            "question": "<b>In this work, one character becomes angry after seeing Three Weeks in a Helicopter, a film which reminds him of his mother’s various affairs with Pope. That mother, Linda, was abandoned in a site in New Mexico after having a child with the Director of Hatcheries, and later dies after being returned. In this novel, one character sends (*)</b> Helmholtz Watson to the Falkland Islands where he can freely express himself after being “corrupted” by the sciences and arts. Another character, Bernard Marx, is also exiled by Mustapha Mond after associating with a character that begs for the right to be unhappy, John the Savage. Set in the year of Our Ford 632, for 10 points, name this dystopian novel written by Aldous Huxley.",
+            "answer": "<b><u>Brave New World</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "62fdc240c76481561474a8ca",
+                "name": "09",
+                "number": 9
+            },
+            "set": {
+                "_id": "62fdc240c76481561474a761",
+                "name": "2012 LIST",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.435Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 9,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "In this work, one character becomes angry after seeing Three Weeks in a Helicopter, a film which reminds him of his mother's various affairs with Pope. That mother, Linda, was abandoned in a site in New Mexico after having a child with the Director of Hatcheries, and later dies after being returned. In this novel, one character sends (*) Helmholtz Watson to the Falkland Islands where he can freely express himself after being \"corrupted\" by the sciences and arts. Another character, Bernard Marx, is also exiled by Mustapha Mond after associating with a character that begs for the right to be unhappy, John the Savage. Set in the year of Our Ford 632, for 10 points, name this dystopian novel written by Aldous Huxley."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfe65d",
+            "question": "In this novel, Fifi Bradlaugh and Morgana Rothschild are introduced following a comment on the efficiency of a crematorium made by Henry Foster. Podsnap’s Technique and the Bokanovsky Process are utilized in a hatchery in this novel to streamline human reproduction. The majority of the world’s population is addicted to the drug soma, and Bernard Marx is exiled by World Controller Mustapha Mond for inviting two characters to London. For 10 points, name this novel that sees Lenina attempt to seduce John the Savage, written by Aldus Huxley.",
+            "answer": "<b><u>Brave New World</u></b>",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfe65b",
+                "name": "07",
+                "number": 7
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfe558",
+                "name": "2012 GSAC",
+                "year": 2012,
+                "standard": true
+            },
+            "updatedAt": "2023-04-09T06:00:05.518Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Misc Literature",
+            "number": 2,
+            "answer_sanitized": "Brave New World",
+            "question_sanitized": "In this novel, Fifi Bradlaugh and Morgana Rothschild are introduced following a comment on the efficiency of a crematorium made by Henry Foster. Podsnap's Technique and the Bokanovsky Process are utilized in a hatchery in this novel to streamline human reproduction. The majority of the world's population is addicted to the drug soma, and Bernard Marx is exiled by World Controller Mustapha Mond for inviting two characters to London. For 10 points, name this novel that sees Lenina attempt to seduce John the Savage, written by Aldus Huxley."
+        },
+        {
+            "_id": "63829f6fe2cbd63208bfecca",
+            "question": "<b>Characters in this novel compete in unusual games like Riemann Surface Tennis and Obstacle Golf, and two characters cross the Atlantic in the Red Rocket. It opens with a description of the Bokanovsky process, and one character is threatened with exile to Iceland by (*)</b> Mustapha Mond, an Alpha Double-Plus. The protagonist’s mother is seduced by Popé, who offers her Mescal to replace Soma, and that protagonist hangs himself at the end of the novel, in the year 632 After Ford. For 10 points, name this dystopian novel about Bernard Marx and John the Savage, named for a line from The Tempest and written by Aldous Huxley.",
+            "answer": "<b><u>Brave New World</u></b> [JoC]",
+            "category": "Literature",
+            "subcategory": "British Literature",
+            "packet": {
+                "_id": "63829f6fe2cbd63208bfecc0",
+                "name": "03",
+                "number": 3
+            },
+            "set": {
+                "_id": "63829f6fe2cbd63208bfec69",
+                "name": "2010 Ben Cooper",
+                "year": 2010,
+                "standard": true
+            },
+            "updatedAt": "2024-01-02T00:41:49.470Z",
+            "difficulty": 3,
+            "alternate_subcategory": "Long Fiction",
+            "number": 10,
+            "answer_sanitized": "Brave New World [JoC]",
+            "question_sanitized": "Characters in this novel compete in unusual games like Riemann Surface Tennis and Obstacle Golf, and two characters cross the Atlantic in the Red Rocket. It opens with a description of the Bokanovsky process, and one character is threatened with exile to Iceland by (*) Mustapha Mond, an Alpha Double-Plus. The protagonist's mother is seduced by Pope, who offers her Mescal to replace Soma, and that protagonist hangs himself at the end of the novel, in the year 632 After Ford. For 10 points, name this dystopian novel about Bernard Marx and John the Savage, named for a line from The Tempest and written by Aldous Huxley."
+        }
+    ],
+    "bonuses": []
+}
