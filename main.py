@@ -16,7 +16,7 @@ from difflib import SequenceMatcher
 
 # ── Data directory ───────────────────────────────────────────────────────────
 SCRIPT_DIR = Path(__file__).parent.resolve()
-DATA_DIR = Path.home() / ".qbreader_game"
+DATA_DIR = SCRIPT_DIR / "data"
 SETTINGS_FILE = DATA_DIR / "settings.json"
 
 DEFAULT_SETTINGS = {

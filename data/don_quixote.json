@@ -1,0 +1,372 @@
+{
+  "tossups": {
+    "count": 15,
+    "questionArray": [
+      {
+        "_id": "697ffb6a55785d7f5ce38b98",
+        "question": "<b>In one scene, a companion of this character is told that he must whip himself 3,300 times in order to break a disenchantment. The novel that this character appears in is supposedly based on a manuscript from the Arabic writer Cide Hamete Benengeli. This character leaves an inn without paying, resulting in his companion being thrown up in the air several times with a blanket. This character dies of a fever after being defeated by the (*)</b> Knight of the White Moon. This character, who fantasizes about the princess Dulcinea del Toboso, is accompanied by the squire Sancho Panza. For 10 points, name this character, a knight from La Mancha created by Miguel de Cervantes.",
+        "question_sanitized": "In one scene, a companion of this character is told that he must whip himself 3,300 times in order to break a disenchantment. The novel that this character appears in is supposedly based on a manuscript from the Arabic writer Cide Hamete Benengeli. This character leaves an inn without paying, resulting in his companion being thrown up in the air several times with a blanket. This character dies of a fever after being defeated by the (*) Knight of the White Moon. This character, who fantasizes about the princess Dulcinea del Toboso, is accompanied by the squire Sancho Panza. For 10 points, name this character, a knight from La Mancha created by Miguel de Cervantes.",
+        "answer": "<b><u>Don Quixote</u></b> [or <b><u>Don Quijote</u></b>]",
+        "answer_sanitized": "Don Quixote [or Don Quijote]",
+        "updatedAt": "2026-02-02T01:24:20.007Z",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "alternate_subcategory": "Long Fiction",
+        "number": 16,
+        "difficulty": 5,
+        "packet": {
+          "_id": "697ffb6a55785d7f5ce38b88",
+          "name": "09",
+          "number": 9
+        },
+        "set": {
+          "_id": "697ffb6755785d7f5ce38a3f",
+          "name": "2024 Maryland Spring",
+          "year": 2024,
+          "standard": true
+        }
+      },
+      {
+        "_id": "648938e130bd7ab56b095bb3",
+        "question": "<b>A character in this novel is said to have read this novel in a 1952 essay titled for the “Partial Magic” in it. In this novel, a servant dressed as Merlin tells a character to whip himself at the behest of two aristocrats. This novel’s second section, which was written a decade after its first section to counter a spurious “Second Part,” describes the “Third Sally.” This novel is supposedly based on an Arabic manuscript by (*)</b> Cide Hamete Benengeli (“SEE-day hah-MAY-tay ben-en-GEH-lee”). This novel’s protagonist fights the Knight of the White Moon after a companion rides the donkey Dapple while searching for Dulcinea del Toboso (“DOOL-see-NAY-ah del toh-BOH-soh”). For 10 points, Sancho Panza accompanies the title character of what novel by Miguel de Cervantes (“mee-GHEL day sair-VAN-tez”)?",
+        "answer": "<i><b><u>Don Quixote</u></b></i> [or <i>The Ingenious Gentleman</i> <i><b><u>Don Quixote</u></b> of La Mancha</i>; or <i>El</i> <i>ingenioso hidalgo</i> <i><b><u>don Quijote</u></b> de la Mancha</i>; accept Part 2 of <i><b><u>Don Quixote</u></b></i>; prompt on “Partial Magic in the <i><u>Quixote</u></i>”] (“Partial Magic in the <i>Quixote</i>” is by Jorge Luis Borges.)",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "648938e130bd7ab56b095b9f",
+          "name": "10",
+          "number": 10
+        },
+        "set": {
+          "_id": "648938e130bd7ab56b095a1b",
+          "name": "2023 PACE NSC",
+          "year": 2023,
+          "standard": true
+        },
+        "updatedAt": "2023-06-14T03:50:29.666Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 20,
+        "answer_sanitized": "Don Quixote [or The Ingenious Gentleman Don Quixote of La Mancha; or El ingenioso hidalgo don Quijote de la Mancha; accept Part 2 of Don Quixote; prompt on \"Partial Magic in the Quixote\"] (\"Partial Magic in the Quixote\" is by Jorge Luis Borges.)",
+        "question_sanitized": "A character in this novel is said to have read this novel in a 1952 essay titled for the \"Partial Magic\" in it. In this novel, a servant dressed as Merlin tells a character to whip himself at the behest of two aristocrats. This novel's second section, which was written a decade after its first section to counter a spurious \"Second Part,\" describes the \"Third Sally.\" This novel is supposedly based on an Arabic manuscript by (*) Cide Hamete Benengeli (\"SEE-day hah-MAY-tay ben-en-GEH-lee\"). This novel's protagonist fights the Knight of the White Moon after a companion rides the donkey Dapple while searching for Dulcinea del Toboso (\"DOOL-see-NAY-ah del toh-BOH-soh\"). For 10 points, Sancho Panza accompanies the title character of what novel by Miguel de Cervantes (\"mee-GHEL day sair-VAN-tez\")?"
+      },
+      {
+        "_id": "62d98019f67c8a6f6e0b173e",
+        "question": "<b>This character’s lifestyle is compared to that of a monk by another character who reads the poem “The Song of Despair” at a funeral. That character, Vivaldo, accompanies this character to the funeral of a man who died from his love for Marcela, Chrysostom. This character is the subject of works by Cide Hammete Benengeli, in which this character uses the (*) </b>Balm of Fierabras to heal injuries. The Knight of the White Moon defeats this character, who earlier promises governorship to the squire Sancho Panza. For 10 points, name this character from La Mancha who is the title character of a Miguel de Cervantes novel.",
+        "answer": "<b><u>Don Quixote</u></b>",
+        "subcategory": "European Literature",
+        "category": "Literature",
+        "packet": {
+          "_id": "62d98019f67c8a6f6e0b172c",
+          "name": "Finals",
+          "number": 13
+        },
+        "set": {
+          "_id": "62d98019f67c8a6f6e0b1683",
+          "name": "2021 DART",
+          "year": 2021,
+          "standard": true
+        },
+        "updatedAt": "2024-11-03T16:14:03.388Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 18,
+        "answer_sanitized": "Don Quixote",
+        "question_sanitized": "This character's lifestyle is compared to that of a monk by another character who reads the poem \"The Song of Despair\" at a funeral. That character, Vivaldo, accompanies this character to the funeral of a man who died from his love for Marcela, Chrysostom. This character is the subject of works by Cide Hammete Benengeli, in which this character uses the (*) Balm of Fierabras to heal injuries. The Knight of the White Moon defeats this character, who earlier promises governorship to the squire Sancho Panza. For 10 points, name this character from La Mancha who is the title character of a Miguel de Cervantes novel."
+      },
+      {
+        "_id": "62d98019f67c8a6f6e0adc53",
+        "question": "<b>A story within a story from this novel is entitled “The Man Who Was Recklessly Curious” and involves Lothario seducing Anselmo’s wife, Camilla. In this novel, the Duke and Duchess make one character the governor of Barataria; earlier, Ginés de Pasamonte had stolen that character’s donkey, Dapple. A character in this novel tries to acquire a (*) </b>barber’s basin that he believes is the Helmet of Mambrino. This novel’s protagonist rides the horse Rocinante and loves a woman he calls Dulcinea del Toboso. Sancho Panza aids the title chivalry-obsessed nobleman in—for 10 points—what novel by Miguel de Cervantes?",
+        "answer": "<i><b><u>Don Quixote</u></b></i>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "62d98019f67c8a6f6e0adc3f",
+          "name": "06",
+          "number": 6
+        },
+        "set": {
+          "_id": "62d98019f67c8a6f6e0ada90",
+          "name": "2020 BHSAT",
+          "year": 2020,
+          "standard": true
+        },
+        "updatedAt": "2024-05-13T21:58:01.601Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 20,
+        "answer_sanitized": "Don Quixote",
+        "question_sanitized": "A story within a story from this novel is entitled \"The Man Who Was Recklessly Curious\" and involves Lothario seducing Anselmo's wife, Camilla. In this novel, the Duke and Duchess make one character the governor of Barataria; earlier, Gines de Pasamonte had stolen that character's donkey, Dapple. A character in this novel tries to acquire a (*) barber's basin that he believes is the Helmet of Mambrino. This novel's protagonist rides the horse Rocinante and loves a woman he calls Dulcinea del Toboso. Sancho Panza aids the title chivalry-obsessed nobleman in-for 10 points-what novel by Miguel de Cervantes?"
+      },
+      {
+        "_id": "62f2c8e7e2ddc83d7b7537b3",
+        "question": "<b>In the second part of this novel, the author uses the story of a madman who shoves a pipe reed up a dog's hindquarters and inflates the dog into a ball to criticize an author who wrote a \"false\" work depicting this novel's title character. The two parts of this novel were published ten years apart; the second part opens by depicting the \"third sally\" of the title character, after which he is tricked by a duke and a duchess. A fictional Moorish historian named Cide Hamete (*)</b> Benengeli is said to be the author of this novel, which ends with the protagonist promising to disinherit his niece if she ever reads works of chivalry. After being beaten by the \"Knight of the White Moon.\" the title character becomes ill, and dies at the end of, for 10 points, what novel by Miguel de Cervantes?",
+        "answer": "<b><u>Don Quixote</u></b>",
+        "subcategory": "European Literature",
+        "category": "Literature",
+        "packet": {
+          "_id": "62f2c8e7e2ddc83d7b7537ab",
+          "name": "22 - Finals 1",
+          "number": 22
+        },
+        "set": {
+          "_id": "62f2c8e7e2ddc83d7b753423",
+          "name": "2019 PACE NSC",
+          "year": 2019,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.404Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 8,
+        "answer_sanitized": "Don Quixote",
+        "question_sanitized": "In the second part of this novel, the author uses the story of a madman who shoves a pipe reed up a dog's hindquarters and inflates the dog into a ball to criticize an author who wrote a \"false\" work depicting this novel's title character. The two parts of this novel were published ten years apart; the second part opens by depicting the \"third sally\" of the title character, after which he is tricked by a duke and a duchess. A fictional Moorish historian named Cide Hamete (*) Benengeli is said to be the author of this novel, which ends with the protagonist promising to disinherit his niece if she ever reads works of chivalry. After being beaten by the \"Knight of the White Moon.\" the title character becomes ill, and dies at the end of, for 10 points, what novel by Miguel de Cervantes?"
+      },
+      {
+        "_id": "62f85b0cdbfff7f0b54ae2e0",
+        "question": "<b>This character is convinced that he is flying through the air when he is blindfolded and put on a wooden horse stuffed with firecrackers. This character encounters a man who had cut out his friend's heart during a vision he has while hanging from a rope in Montesinos's Cave. After attempting to free some galley slaves, this character meets a wild man driven mad by Luscinda's marriage, Cardenio. This character's library is (*)</b> burned by a barber and the priest Dr. Perez. He fights Samson Carrasco in the guises of the Knight of the Wood and the Knight of the White Moon, and he searches for his idealized love Dulcinea. For 10 points, name this \"ingenious gentleman\" who tilts at windmills and adventures with Sancho Panza in a Miguel de Cervantes novel.",
+        "answer": "Don <b><u>Quixote</u></b>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "62f85b0cdbfff7f0b54ae2cb",
+          "name": "13",
+          "number": 13
+        },
+        "set": {
+          "_id": "62f85b0cdbfff7f0b54ae0c6",
+          "name": "2016 PACE NSC",
+          "year": 2016,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.449Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 21,
+        "answer_sanitized": "Don Quixote",
+        "question_sanitized": "This character is convinced that he is flying through the air when he is blindfolded and put on a wooden horse stuffed with firecrackers. This character encounters a man who had cut out his friend's heart during a vision he has while hanging from a rope in Montesinos's Cave. After attempting to free some galley slaves, this character meets a wild man driven mad by Luscinda's marriage, Cardenio. This character's library is (*) burned by a barber and the priest Dr. Perez. He fights Samson Carrasco in the guises of the Knight of the Wood and the Knight of the White Moon, and he searches for his idealized love Dulcinea. For 10 points, name this \"ingenious gentleman\" who tilts at windmills and adventures with Sancho Panza in a Miguel de Cervantes novel."
+      },
+      {
+        "_id": "62d98017f67c8a6f6e0a39f5",
+        "question": "<b>The protagonist of a work in this language tricks a blind man by telling him to jump over a nonexistent ditch, leading that man to smash his head against a pillar. A poet used this language to satirize the </b> <b>“superlative nose” of his rival, whose “cultaranism” contrasted with his “conceptism.” The residents of the town of (*)</b> “Sheep Well” murder the Commander in a play written in its Golden Age. The protagonist of a work in this language is defeated by the Knight of the White Moon, champions Dulcinea, rides the horse Rocinante, and tilts at windmills. For 10 points, name this language, whose authors included Calderón de la Barca and Miguel Cervantes.",
+        "answer": "<b><u>Spanish</u></b> (or <b><u>español</u></b>; accept word forms; <i>Ed’s note: the first work mentioned is</i> Lazarillo de Tormes<i>; the</i> <i>two feuding poets are Francisco de Quevedo and Luis de Góngora; the play is</i> Fuenteovejuna<i>; the last work</i> <i>mentioned is</i> Don Quixote)",
+        "subcategory": "European Literature",
+        "category": "Literature",
+        "packet": {
+          "_id": "62d98017f67c8a6f6e0a39e1",
+          "name": "11",
+          "number": 11
+        },
+        "set": {
+          "_id": "62d98017f67c8a6f6e0a398a",
+          "name": "2016 HFT",
+          "year": 2016,
+          "standard": true
+        },
+        "updatedAt": "2024-05-13T17:35:12.528Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 20,
+        "answer_sanitized": "Spanish (or espanol; accept word forms; Ed's note: the first work mentioned is Lazarillo de Tormes; the two feuding poets are Francisco de Quevedo and Luis de Gongora; the play is Fuenteovejuna; the last work mentioned is Don Quixote)",
+        "question_sanitized": "The protagonist of a work in this language tricks a blind man by telling him to jump over a nonexistent ditch, leading that man to smash his head against a pillar. A poet used this language to satirize the \"superlative nose\" of his rival, whose \"cultaranism\" contrasted with his \"conceptism.\" The residents of the town of (*) \"Sheep Well\" murder the Commander in a play written in its Golden Age. The protagonist of a work in this language is defeated by the Knight of the White Moon, champions Dulcinea, rides the horse Rocinante, and tilts at windmills. For 10 points, name this language, whose authors included Calderon de la Barca and Miguel Cervantes."
+      },
+      {
+        "_id": "64046cc6de59b8af974243e1",
+        "question": "In one scene in this novel, a goatherd dresses the protagonist’s wounded ear with a healing poultice. Another character in this novel wanders off into a herd of mares owned by a group of Yanguesans and attempts to mate with them. One character from this novel, Cardenio, is the basis of a lost play by Shakespeare. The protagonist of this novel steals a barber’s basin that he believes is the mythic Mambrino’s helmet and continuously professes his love for Dulcinea of Toboso. Featuring the squire Sancho Panza, for 10 points, name this novel written by Miguel de Cervantes in which a man becomes a knight after reading chivalric romances.",
+        "answer": "<i><b><u>Don Quixote</u></b> de la Mancha</i>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "64046cc6de59b8af974243dc",
+          "name": "04",
+          "number": 4
+        },
+        "set": {
+          "_id": "64046cc6de59b8af9742435a",
+          "name": "2015 Prison Bowl",
+          "year": 2015,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.593Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 5,
+        "answer_sanitized": "Don Quixote de la Mancha",
+        "question_sanitized": "In one scene in this novel, a goatherd dresses the protagonist's wounded ear with a healing poultice. Another character in this novel wanders off into a herd of mares owned by a group of Yanguesans and attempts to mate with them. One character from this novel, Cardenio, is the basis of a lost play by Shakespeare. The protagonist of this novel steals a barber's basin that he believes is the mythic Mambrino's helmet and continuously professes his love for Dulcinea of Toboso. Featuring the squire Sancho Panza, for 10 points, name this novel written by Miguel de Cervantes in which a man becomes a knight after reading chivalric romances."
+      },
+      {
+        "_id": "62d98017f67c8a6f6e0a2ae8",
+        "question": "<b>One character with this occupation is assisted by a man with a huge nose made of pasteboard and has a costume compared to a “Looking Glass.” One character of this occupation is described as having a “Woeful Countenance” and fights another character with this occupation titled (*)</b> “of the White Moon” who is revealed to be Samson Carrasco. A character described as “his wits being quite gone” decides to take up this occupation, after which he swears to protect his neighbor Aldonza Lorenzo and renames his horse Rocinante. For 10 points, what farcical occupation does Don Quixote take up after reading too many books about chivalry?",
+        "answer": "<b><u>knight</u></b>-errant (all the characters are from the novel <i>Don Quixote</i> by Miguel Cervantes, so accept any answer that also includes that information)",
+        "subcategory": "European Literature",
+        "category": "Literature",
+        "packet": {
+          "_id": "62d98017f67c8a6f6e0a2ae6",
+          "name": "07",
+          "number": 7
+        },
+        "set": {
+          "_id": "62d98017f67c8a6f6e0a290c",
+          "name": "2015 HFT",
+          "year": 2015,
+          "standard": true
+        },
+        "updatedAt": "2024-05-13T17:35:01.827Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 2,
+        "answer_sanitized": "knight-errant (all the characters are from the novel Don Quixote by Miguel Cervantes, so accept any answer that also includes that information)",
+        "question_sanitized": "One character with this occupation is assisted by a man with a huge nose made of pasteboard and has a costume compared to a \"Looking Glass.\" One character of this occupation is described as having a \"Woeful Countenance\" and fights another character with this occupation titled (*) \"of the White Moon\" who is revealed to be Samson Carrasco. A character described as \"his wits being quite gone\" decides to take up this occupation, after which he swears to protect his neighbor Aldonza Lorenzo and renames his horse Rocinante. For 10 points, what farcical occupation does Don Quixote take up after reading too many books about chivalry?"
+      },
+      {
+        "_id": "62f85b0cdbfff7f0b54aed65",
+        "question": "<b>This character falls asleep during the thirty minutes he spends in a cave suspended from a rope, dreaming that he was there for three days and three nights. In one scene, he says 320 prayers over a concoction made of oil, wine, salt, and rosemary that he claims to be the balsam of Fierabras. This character frees several galley slaves, including the rascal Gines de Pasamonte. The narrator continuously refers to (*)</b> Cide Hamete Benengeli's history of this man, who promises to make one of his companions the governor of an island and attacks several dozen figures that he thinks are giants, but which turn out to be windmills. For 10 points, name this peasant from La Mancha who ropes Dulcinea and Sancho Panza into his chivalric fantasy in a novel by Cervantes.",
+        "answer": "Don <b><u>Quixote</u></b> [or <b><u>AlonsoQuijano</u></b>, either part being acceptable]",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "62f85b0cdbfff7f0b54aed59",
+          "name": "9",
+          "number": 9
+        },
+        "set": {
+          "_id": "62f85b0cdbfff7f0b54ae8d8",
+          "name": "2013 PACE NSC",
+          "year": 2013,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.421Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 12,
+        "answer_sanitized": "Don Quixote [or AlonsoQuijano, either part being acceptable]",
+        "question_sanitized": "This character falls asleep during the thirty minutes he spends in a cave suspended from a rope, dreaming that he was there for three days and three nights. In one scene, he says 320 prayers over a concoction made of oil, wine, salt, and rosemary that he claims to be the balsam of Fierabras. This character frees several galley slaves, including the rascal Gines de Pasamonte. The narrator continuously refers to (*) Cide Hamete Benengeli's history of this man, who promises to make one of his companions the governor of an island and attacks several dozen figures that he thinks are giants, but which turn out to be windmills. For 10 points, name this peasant from La Mancha who ropes Dulcinea and Sancho Panza into his chivalric fantasy in a novel by Cervantes."
+      },
+      {
+        "_id": "643b8c671bdcc57729e63121",
+        "question": "<b>One character in this novel is condemned to three thousand lashes after pretending that a group of servant girls are under an enchantment. Another character calls himself the Knight of the White Moon, and that man, Samson Carrasco, defeats a man who believes that a barber’s bowl is actually a (*)</b> magical helmet. The protagonist of this work comes from La Mancha and, believing them to be giants, attacks windmills. That title character of this novel names his steed Rocinante and hopes to impress his exalted Dulcinea. For 10 points, name this novel about a friend of Sancho Panza, by Miguel de Cervantes",
+        "answer": "<i><b><u>Don Quixote</u></b> </i> (<i>El ingenioso hidalgo Don Quijote de la Mancha</i>)",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "643b8c671bdcc57729e63115",
+          "name": "02",
+          "number": 2
+        },
+        "set": {
+          "_id": "643b8c671bdcc57729e630eb",
+          "name": "2012 RAVE",
+          "year": 2012,
+          "standard": true
+        },
+        "updatedAt": "2023-04-16T05:52:34.068Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 12,
+        "answer_sanitized": "Don Quixote  (El ingenioso hidalgo Don Quijote de la Mancha)",
+        "question_sanitized": "One character in this novel is condemned to three thousand lashes after pretending that a group of servant girls are under an enchantment. Another character calls himself the Knight of the White Moon, and that man, Samson Carrasco, defeats a man who believes that a barber's bowl is actually a (*) magical helmet. The protagonist of this work comes from La Mancha and, believing them to be giants, attacks windmills. That title character of this novel names his steed Rocinante and hopes to impress his exalted Dulcinea. For 10 points, name this novel about a friend of Sancho Panza, by Miguel de Cervantes"
+      },
+      {
+        "_id": "62ed680be0734022cfa3a7be",
+        "question": "<b>In one part of this novel, salt is sprinkled on a two-pound, ripped-out human heart to preserve it until its delivery to the heartless man’s widow. Just prior to that, a dying marriage proposal from Basilio is ruled valid after he pops back up, having faked his death. The protagonist throws rocks to end the inaccurate puppet show of the monkey-owner Master Pedro, and a sadistic duke and duchess in it are inspired by a manuscript translated by (*)</b> Cide Hamete Benengeli. The bachelor Sansón Carrasco disguises himself as the Knight of the White Moon in, for 10 points, what novel in which the title nobleman rides Rocinante, idealizes Dulcinea, and travels with Sancho Panza by Miguel de Cervantes?",
+        "answer": "The Ingenious Gentleman <b><u>Don Quixote</u></b> de la Mancha [or El ingenioso hidalgo <b><u>Don Quijote</u></b> de la Mancha]",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "62ed680be0734022cfa3a7b5",
+          "name": "9 - Playoffs 4",
+          "number": 9
+        },
+        "set": {
+          "_id": "62ed680be0734022cfa3a34d",
+          "name": "2011 PACE NSC",
+          "year": 2011,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.283Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 9,
+        "answer_sanitized": "The Ingenious Gentleman Don Quixote de la Mancha [or El ingenioso hidalgo Don Quijote de la Mancha]",
+        "question_sanitized": "In one part of this novel, salt is sprinkled on a two-pound, ripped-out human heart to preserve it until its delivery to the heartless man's widow. Just prior to that, a dying marriage proposal from Basilio is ruled valid after he pops back up, having faked his death. The protagonist throws rocks to end the inaccurate puppet show of the monkey-owner Master Pedro, and a sadistic duke and duchess in it are inspired by a manuscript translated by (*) Cide Hamete Benengeli. The bachelor Sanson Carrasco disguises himself as the Knight of the White Moon in, for 10 points, what novel in which the title nobleman rides Rocinante, idealizes Dulcinea, and travels with Sancho Panza by Miguel de Cervantes?"
+      },
+      {
+        "_id": "63bba672874e0ef7dd7b16cf",
+        "question": "This book's protagonist drinks an elixir, believing it to have healing powers, making him so sick that he later feels healthy by comparison. The title character steals a barber's basin which he believes to be mythical helmet. A tail-less ape with prophetic powers belongs to Master Peter, who performs a puppet show. Sampson Carrasco disguises himself as the Knight of the White Moon. The protagonist searches for Dulcinea with his faithful horse Rocinante, and fights windmills with his squire Sancho Panza. For 10 points, name this novel by Miguel de Cervantes.",
+        "answer": "<i>The Ingenious Hidalgo </i><i><b><u>Don Quixote</u></b></i><i> of La Mancha </i>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "63bba672874e0ef7dd7b16ce",
+          "name": "14",
+          "number": 14
+        },
+        "set": {
+          "_id": "63bba672874e0ef7dd7b149e",
+          "name": "2010 Prison Bowl",
+          "year": 2010,
+          "standard": true
+        },
+        "updatedAt": "2023-04-09T06:00:05.537Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 1,
+        "answer_sanitized": "The Ingenious Hidalgo Don Quixote of La Mancha ",
+        "question_sanitized": "This book's protagonist drinks an elixir, believing it to have healing powers, making him so sick that he later feels healthy by comparison. The title character steals a barber's basin which he believes to be mythical helmet. A tail-less ape with prophetic powers belongs to Master Peter, who performs a puppet show. Sampson Carrasco disguises himself as the Knight of the White Moon. The protagonist searches for Dulcinea with his faithful horse Rocinante, and fights windmills with his squire Sancho Panza. For 10 points, name this novel by Miguel de Cervantes."
+      },
+      {
+        "_id": "6451e799d4402ec440c6235f",
+        "question": "Anselmo tests the fidelity of his wife Camilla in an interpolated novella appearing in this novel “The Man Who Was Recklessly Curious”. And minor episodes in this novel include the love triangle between Ferdinand and Cardenio, for the hand of Lucinda. The protagonist wears a wash-basin that he stole from a barber, believing it to be the helmet of Mambrino. More famous episodes from this novel involve the protagonist mistaking a flock of sheep for an army and a windmill for a giant. FTP, the title character dreams of Dulcinea and is accompanied on his adventures by Sancho Panza in what novel by Miguel de Cervantes?",
+        "answer": "<i><b><u>Don Quixote</u></b></i>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "6451e799d4402ec440c6235c",
+          "name": "06",
+          "number": 6
+        },
+        "set": {
+          "_id": "6451e799d4402ec440c62283",
+          "name": "2010 BHSAT",
+          "year": 2010,
+          "standard": true
+        },
+        "updatedAt": "2023-05-03T04:48:57.240Z",
+        "difficulty": 4,
+        "alternate_subcategory": "Long Fiction",
+        "number": 3,
+        "answer_sanitized": "Don Quixote",
+        "question_sanitized": "Anselmo tests the fidelity of his wife Camilla in an interpolated novella appearing in this novel \"The Man Who Was Recklessly Curious\". And minor episodes in this novel include the love triangle between Ferdinand and Cardenio, for the hand of Lucinda. The protagonist wears a wash-basin that he stole from a barber, believing it to be the helmet of Mambrino. More famous episodes from this novel involve the protagonist mistaking a flock of sheep for an army and a windmill for a giant. FTP, the title character dreams of Dulcinea and is accompanied on his adventures by Sancho Panza in what novel by Miguel de Cervantes?"
+      },
+      {
+        "_id": "6435fb853c24c106a984092e",
+        "question": "The protagonist gives a speech on Arms and Letters, and the reader learns about the shepherdess Marcela who does not reciprocate when Grisostomo falls in love with her. At the end, Sanson Carrasco knocks the title character off his horse, though the title character sees Sanson as the Knight of the White Moon and that skinny nag as the powerful Rocinante. For 10 points, name this novel in which the title character travels the countryside with his companion Sancho Panza in search of his love Dulcinea and fights some windmills, the masterpiece of Miguel de Cervantes.",
+        "answer": "<i>The Ingenious Gentleman</i> <i><b><u>Don Quixote</u></b> of la Mancha</i>",
+        "category": "Literature",
+        "subcategory": "European Literature",
+        "packet": {
+          "_id": "6435fb853c24c106a9840916",
+          "name": "09",
+          "number": 9
+        },
+        "set": {
+          "_id": "6435fb853c24c106a984073d",
+          "name": "2005 PACE NSC",
+          "year": 2005,
+          "standard": true
+        },
+        "updatedAt": "2023-04-12T00:32:43.621Z",
+        "difficulty": 5,
+        "alternate_subcategory": "Long Fiction",
+        "number": 24,
+        "answer_sanitized": "The Ingenious Gentleman Don Quixote of la Mancha",
+        "question_sanitized": "The protagonist gives a speech on Arms and Letters, and the reader learns about the shepherdess Marcela who does not reciprocate when Grisostomo falls in love with her. At the end, Sanson Carrasco knocks the title character off his horse, though the title character sees Sanson as the Knight of the White Moon and that skinny nag as the powerful Rocinante. For 10 points, name this novel in which the title character travels the countryside with his companion Sancho Panza in search of his love Dulcinea and fights some windmills, the masterpiece of Miguel de Cervantes."
+      }
+    ]
+  },
+  "bonuses": {
+    "count": 0,
+    "questionArray": []
+  },
+  "queryString": "don quixote"
+}
